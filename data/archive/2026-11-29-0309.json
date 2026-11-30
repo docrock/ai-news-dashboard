@@ -1,0 +1,42 @@
+{
+  "generated_at_iso": "2026-11-29T03:09:16-10:00",
+  "generated_label": "Sunday, November 29 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": []
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "ChatGPT limits will now run out up to 40% sooner after OpenAI fixed a counting mistake, and you get one free reset",
+          "summary": "OpenAI says that since its newest models launched on November 17, a metering bug counted people's usage too low. Now that it's fixed, paid ChatGPT and Codex users will hit their limits about 40% faster on the Astra model and 25% faster on Sol, at the same price, though nobody will be charged for the past undercount.",
+          "why_it_matters": "If you pay for ChatGPT and leaned on it heavily this past week, expect to hit the wall sooner, and know that Go, Plus, Pro and Business accounts each get one banked reset you can redeem in Settings under Usage & billing once you're running low.",
+          "link": "https://www.notebookcheck.net/ChatGPT-users-hit-limits-up-to-40-sooner-after-OpenAI-billing-fix.1460643.0.html",
+          "source": "Notebookcheck",
+          "tag": "Pricing",
+          "opportunity": {
+            "video": 3,
+            "social": 6,
+            "community": 6,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": []
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": []
+    }
+  ]
+}

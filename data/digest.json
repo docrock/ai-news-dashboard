@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-11-29T03:09:16-10:00",
-  "generated_label": "Sunday, November 29 · 3:09 AM HST",
+  "generated_at_iso": "2026-11-30T03:13:10-10:00",
+  "generated_label": "Monday, November 30 · 3:13 AM HST",
   "edition": "morning",
   "categories": [
     {
@@ -11,22 +11,7 @@
     {
       "id": "ai-industry",
       "title": "Wider AI World",
-      "items": [
-        {
-          "headline": "ChatGPT limits will now run out up to 40% sooner after OpenAI fixed a counting mistake, and you get one free reset",
-          "summary": "OpenAI says that since its newest models launched on November 17, a metering bug counted people's usage too low. Now that it's fixed, paid ChatGPT and Codex users will hit their limits about 40% faster on the Astra model and 25% faster on Sol, at the same price, though nobody will be charged for the past undercount.",
-          "why_it_matters": "If you pay for ChatGPT and leaned on it heavily this past week, expect to hit the wall sooner, and know that Go, Plus, Pro and Business accounts each get one banked reset you can redeem in Settings under Usage & billing once you're running low.",
-          "link": "https://www.notebookcheck.net/ChatGPT-users-hit-limits-up-to-40-sooner-after-OpenAI-billing-fix.1460643.0.html",
-          "source": "Notebookcheck",
-          "tag": "Pricing",
-          "opportunity": {
-            "video": 3,
-            "social": 6,
-            "community": 6,
-            "act_now": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "id": "creator-tools",
@@ -36,7 +21,37 @@
     {
       "id": "content-social",
       "title": "Content & Social Media Pulse",
-      "items": []
+      "items": [
+        {
+          "headline": "WhatsApp now lets you schedule messages up to two weeks ahead, no extra app needed",
+          "summary": "WhatsApp began a gradual worldwide rollout of built-in message scheduling on November 25: write your message, press and hold the send button, and pick a time anywhere from 10 minutes to 14 days out. It works for text, links, photos and videos, in one-on-one and group chats, and sends even if your phone is off.",
+          "why_it_matters": "If you run a community or client group chat on WhatsApp, you can line up reminders (like a Saturday call link) in advance, but note the WhatsApp Business app isn't getting it at first and it may not show up on your account yet.",
+          "link": "https://www.socialmediatoday.com/news/whatsapp-adds-message-scheduling/875827/",
+          "source": "Social Media Today",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 3,
+            "social": 5,
+            "community": 7,
+            "act_now": false,
+            "angle": "Stop setting phone alarms to send your group reminders: WhatsApp finally does it for you"
+          }
+        },
+        {
+          "headline": "TikTok is rewarding creators who link their YouTube channel in TikTok Studio",
+          "summary": "TikTok's official creator account is urging people to link a YouTube channel through TikTok Studio, saying it can unlock priority customer support, protection against copycat uploads of your videos, and a faster path to getting paid. A weekly industry roundup reports the perks are aimed at creators with at least 10,000 YouTube subscribers and 1,000 TikTok followers, though TikTok hasn't published exact rules.",
+          "why_it_matters": "If you already have a YouTube audience and have been dabbling on TikTok, linking the two is a free, two-minute step that may get you human support and monetization sooner, and it shows how hard TikTok is courting YouTubers right now.",
+          "link": "https://www.lindseygamble.com/blog/this-week-in-the-creator-economy-november-28-2026",
+          "source": "Lindsey Gamble (weekly platform roundup)",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 4,
+            "social": 6,
+            "community": 6,
+            "act_now": false
+          }
+        }
+      ]
     }
   ]
 }
