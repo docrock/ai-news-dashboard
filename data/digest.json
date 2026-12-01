@@ -1,17 +1,65 @@
 {
-  "generated_at_iso": "2026-11-30T03:13:10-10:00",
-  "generated_label": "Monday, November 30 · 3:13 AM HST",
+  "generated_at_iso": "2026-12-01T03:11:40-10:00",
+  "generated_label": "Tuesday, December 1 · 3:11 AM HST",
   "edition": "morning",
   "categories": [
     {
       "id": "claude-anthropic",
       "title": "Claude & Anthropic",
-      "items": []
+      "items": [
+        {
+          "headline": "Anthropic pushes back its next Claude model by at least six weeks and asks for rules to slow the AI race",
+          "summary": "CEO Dario Amodei said Monday that Anthropic moved the start of training its next big model from November to January to tighten security and safety work, and will wait 14 days after training each new top model before using it to help build the next one. He also backed laws that would let the government step in and halt a model that gets too powerful to safely contain, while saying a general pause on AI is neither realistic nor desirable.",
+          "why_it_matters": "Nothing changes for the Claude you use today, but don't plan around a brand-new Claude model arriving before the new year; the tools you're learning now are the ones you'll be working with for a while.",
+          "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "source": "TechCrunch",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 5,
+            "social": 7,
+            "community": 5,
+            "act_now": false,
+            "angle": "The company behind Claude just hit the brakes on purpose. Here's what that means for you (spoiler: not much, yet)"
+          }
+        },
+        {
+          "headline": "Claude Team plans now combine regular chat and longer 'do the work' tasks into one window by default",
+          "summary": "Starting December 1, businesses on Claude's Team plan get a single, unified Claude where you no longer pick between chat and Cowork (Claude's mode for longer jobs that work with files and run code). You just start chatting, and if the job needs files or code, Claude carries on in the same conversation and hands back the finished work. Owners can switch it off under Organization settings > Capabilities, but the old separate setup goes away for good on February 1, 2027.",
+          "why_it_matters": "If your small team pays for Claude Team, everyone's screen may look different this week, so it's worth a quick heads-up to your team before people get confused.",
+          "link": "https://support.claude.com/en/articles/18342806",
+          "source": "Claude Help Center",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 6,
+            "social": 4,
+            "community": 7,
+            "act_now": true,
+            "action_note": "If your business uses a Claude Team plan, open Organization settings > Capabilities today, confirm 'Chat and Cowork unified' is set the way you want, and give your team a heads-up since it switched on by default December 1.",
+            "angle": "Claude just merged chat and Cowork into one window. Here's how to use it without getting lost"
+          }
+        }
+      ]
     },
     {
       "id": "ai-industry",
       "title": "Wider AI World",
-      "items": []
+      "items": [
+        {
+          "headline": "Google now lets you keep your Search history but stop it from being used to train Google's AI",
+          "summary": "Google announced a new switch on the Search Services History page that keeps your Search, Maps and Shopping history saved for you while opting your future activity out of training Google's AI models. Before this, the only way to keep your searches out of AI training was to turn history off entirely. It only covers activity after you flip the switch, it's rolling out gradually worldwide over the coming months, and it does not turn off AI Overviews.",
+          "why_it_matters": "If you search for client names, business plans or personal stuff on Google and don't love the idea of it feeding AI training, you'll soon have a simple privacy switch without losing your handy search history.",
+          "link": "https://www.unite.ai/google-adds-ai-training-opt-out-for-search-services-history/",
+          "source": "Unite.AI",
+          "tag": "Privacy",
+          "opportunity": {
+            "video": 3,
+            "social": 6,
+            "community": 7,
+            "act_now": false,
+            "angle": "Google finally added the AI training off-switch you've been asking for. Here's where it lives"
+          }
+        }
+      ]
     },
     {
       "id": "creator-tools",
@@ -21,37 +69,7 @@
     {
       "id": "content-social",
       "title": "Content & Social Media Pulse",
-      "items": [
-        {
-          "headline": "WhatsApp now lets you schedule messages up to two weeks ahead, no extra app needed",
-          "summary": "WhatsApp began a gradual worldwide rollout of built-in message scheduling on November 25: write your message, press and hold the send button, and pick a time anywhere from 10 minutes to 14 days out. It works for text, links, photos and videos, in one-on-one and group chats, and sends even if your phone is off.",
-          "why_it_matters": "If you run a community or client group chat on WhatsApp, you can line up reminders (like a Saturday call link) in advance, but note the WhatsApp Business app isn't getting it at first and it may not show up on your account yet.",
-          "link": "https://www.socialmediatoday.com/news/whatsapp-adds-message-scheduling/875827/",
-          "source": "Social Media Today",
-          "tag": "Platform Change",
-          "opportunity": {
-            "video": 3,
-            "social": 5,
-            "community": 7,
-            "act_now": false,
-            "angle": "Stop setting phone alarms to send your group reminders: WhatsApp finally does it for you"
-          }
-        },
-        {
-          "headline": "TikTok is rewarding creators who link their YouTube channel in TikTok Studio",
-          "summary": "TikTok's official creator account is urging people to link a YouTube channel through TikTok Studio, saying it can unlock priority customer support, protection against copycat uploads of your videos, and a faster path to getting paid. A weekly industry roundup reports the perks are aimed at creators with at least 10,000 YouTube subscribers and 1,000 TikTok followers, though TikTok hasn't published exact rules.",
-          "why_it_matters": "If you already have a YouTube audience and have been dabbling on TikTok, linking the two is a free, two-minute step that may get you human support and monetization sooner, and it shows how hard TikTok is courting YouTubers right now.",
-          "link": "https://www.lindseygamble.com/blog/this-week-in-the-creator-economy-november-28-2026",
-          "source": "Lindsey Gamble (weekly platform roundup)",
-          "tag": "Platform Change",
-          "opportunity": {
-            "video": 4,
-            "social": 6,
-            "community": 6,
-            "act_now": false
-          }
-        }
-      ]
+      "items": []
     }
   ]
 }
