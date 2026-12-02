@@ -1,5 +1,9 @@
 [
   {
+    "file": "data/archive/2026-12-01-0311.json",
+    "label": "Tue Dec 1 \u00b7 3:11 AM HST"
+  },
+  {
     "file": "data/archive/2026-11-30-0313.json",
     "label": "Mon Nov 30 \u00b7 3:13 AM HST"
   },
@@ -114,9 +118,5 @@
   {
     "file": "data/archive/2026-10-26-0320.json",
     "label": "Mon Oct 26 \u00b7 3:20 AM HST"
-  },
-  {
-    "file": "data/archive/2026-10-23-0312.json",
-    "label": "Fri Oct 23 \u00b7 3:12 AM HST"
   }
 ]
