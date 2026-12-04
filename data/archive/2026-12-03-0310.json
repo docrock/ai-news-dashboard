@@ -1,0 +1,118 @@
+{
+  "generated_at_iso": "2026-12-03T03:10:24-10:00",
+  "generated_label": "Thursday, December 3 · 3:10 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "Amazon and Anthropic team up to run Claude inside companies' own buildings",
+          "summary": "At Amazon's big AWS conference this week, Amazon and Anthropic said large organizations can now run Claude on computer hardware inside their own data centers (the server rooms they own), instead of only over the internet. Amazon is also previewing a ready-made way to build Claude-powered helper bots (\"agents\") inside its Bedrock service.",
+          "why_it_matters": "You won't run Claude in a closet, but it means banks, hospitals and government offices that were nervous about the cloud can now use Claude, so expect it to show up in more of the services you already deal with.",
+          "link": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+          "source": "About Amazon",
+          "tag": "Partnership",
+          "opportunity": {
+            "video": 2,
+            "social": 4,
+            "community": 2,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "Anthropic, Apple, Google, OpenAI and others pledge to upgrade the internet's locks before quantum computers arrive",
+          "summary": "Anthropic joined Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle in a joint statement backing U.S. guidance to switch to new 'post-quantum' encryption, meaning security codes designed to hold up against future super-powerful quantum computers. There are no deadlines and nothing for regular users to do yet.",
+          "why_it_matters": "After last week's viral 'AI cracked encryption' rumors, this is the real story: the big tech companies are quietly swapping in stronger locks behind the scenes, and your apps and websites should update automatically.",
+          "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "source": "Anthropic News",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 2,
+            "social": 5,
+            "community": 3,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "ChatGPT's always-on 'Dots' helpers come to the $20 Plus plan",
+          "summary": "OpenAI is opening its Dots agents, AI helpers that keep working on a goal in the background and only check in when they need your OK, to ChatGPT Plus subscribers as a limited, gradual rollout. Until now they were reserved for pricier plans; the ChatGPT mobile app also gets a new view to watch and stop running tasks.",
+          "why_it_matters": "If you pay $20 a month for ChatGPT, you may soon be able to hand off ongoing chores like research or inbox follow-ups, but you should review anything important it does before trusting it.",
+          "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "source": "TechCrunch",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 5,
+            "social": 6,
+            "community": 5,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "Google now lets you keep your search history but stop it from training Google's AI",
+          "summary": "Google is rolling out a new setting on the Search history page that lets you keep your history turned on while opting out of having your future Search, Maps and Shopping activity used to train its AI models. Before, the only way to opt out was to turn history off completely. It reaches everyone over the coming months.",
+          "why_it_matters": "You no longer have to choose between handy search history and privacy, and it's a simple, concrete tip to share with anyone worried about AI using their data.",
+          "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+          "source": "BleepingComputer",
+          "tag": "Privacy",
+          "opportunity": {
+            "video": 4,
+            "social": 7,
+            "community": 7,
+            "act_now": false,
+            "angle": "Google finally lets you say no to AI training without losing your history. Here's the switch."
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": [
+        {
+          "headline": "Google's new Gemini 4 Live talks back almost instantly and translates speech in 70+ languages",
+          "summary": "Google released Gemini 4 Live, a faster voice model that starts answering in about four-tenths of a second, plus Gemini 4 Live Translate for spoken translation across more than 70 languages. It powers voice chats in the Gemini app and Search Live, and developers get 2,000+ preset voices through Google's API (the hook other apps use to plug in).",
+          "why_it_matters": "Snappier voice AI and real-time translation open the door to reaching viewers or customers who don't speak English, and to apps that sound less robotic, without hiring a translator.",
+          "link": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+          "source": "VentureBeat",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 6,
+            "social": 5,
+            "community": 5,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": [
+        {
+          "headline": "Instagram will stop recommending realistic AI posts that aren't labeled as AI",
+          "summary": "Meta says realistic AI-made photos, videos and audio posted to Instagram without an AI label are no longer eligible to be recommended to new people, and accounts that keep doing it can have their whole profile pulled from recommendations. Cartoons, digital art and light AI touch-ups are exempt, and labeled AI posts keep full reach.",
+          "why_it_matters": "If you use AI images or AI voices in your posts, forgetting to tick the AI label can quietly kill your reach with new audiences, while your current followers still see it.",
+          "link": "https://variety.com/2026/digital/news/instagram-bans-unlabeled-realistic-ai-recommendations-1236963227/",
+          "source": "Variety",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 7,
+            "social": 8,
+            "community": 8,
+            "act_now": true,
+            "action_note": "Check your recent Instagram posts and Reels for realistic AI images or voices and add the AI label now, before the new rule limits your reach to new viewers.",
+            "angle": "Instagram just changed the rules on AI posts. Label it or lose your reach."
+          }
+        }
+      ]
+    }
+  ]
+}
