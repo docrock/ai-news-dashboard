@@ -1,0 +1,103 @@
+{
+  "generated_at_iso": "2026-12-04T03:09:28-10:00",
+  "generated_label": "Friday, December 4 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "Anthropic is joining the Nasdaq-100 on December 21, just weeks after going public",
+          "summary": "Nasdaq says Anthropic, the company behind Claude, will be added to the Nasdaq-100 (the list of the 100 biggest non-financial companies on the Nasdaq stock exchange) before the market opens on December 21, using fast-track rules for newly listed companies. Its shares also rose 8% on Thursday, closing above their November debut price.",
+          "why_it_matters": "Nothing changes in the Claude app you use, but it's a sign Anthropic is now treated as one of the big, staying-around tech companies, which is reassuring if you're building your business workflows on Claude.",
+          "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+          "source": "CNBC",
+          "tag": "Business",
+          "opportunity": {
+            "video": 1,
+            "social": 4,
+            "community": 2,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "Google's smarter Gemini 4 Neon model is now an option inside Google Search's AI Mode",
+          "summary": "Google is rolling out Gemini 4 Neon worldwide in AI Mode (the chat-style answer section of Google Search) for people who pay for Google AI Pro or AI Ultra. You pick it from the model menu for tougher, multi-step questions; everyone else stays on the cheaper default model.",
+          "why_it_matters": "If you already pay for Google AI Pro, you can now get stronger answers for research-heavy questions right in Google Search, without opening a separate chatbot.",
+          "link": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html",
+          "source": "Search Engine Roundtable",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 3,
+            "social": 4,
+            "community": 4,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "Report: OpenAI is running about 20% behind its own revenue goals",
+          "summary": "The Wall Street Journal reported that OpenAI ended November bringing in money at a pace of about $50 billion a year, roughly 20% below its internal target for the quarter, and chip and AI cloud stocks fell on the news. The Financial Times separately reported OpenAI shrank its latest fundraising goal.",
+          "why_it_matters": "When AI companies feel money pressure, prices, plan limits and free tiers tend to shift, so don't be surprised if the tools you pay for change their deals in the coming months.",
+          "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+          "source": "CNBC",
+          "tag": "Business",
+          "opportunity": {
+            "video": 2,
+            "social": 5,
+            "community": 3,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": [
+        {
+          "headline": "DaVinci Resolve 21.2.1 is out as a free update, but back up your projects first",
+          "summary": "Blackmagic released DaVinci Resolve 21.2.1 for Mac, Windows and Linux, adding support for its new Ambisonic (360-degree surround) microphone, up to 2,048 audio channels in the Fairlight audio page, Panasonic V-Log photo support, and a batch of bug fixes. Projects opened in 21.2.1 may not open in older versions.",
+          "why_it_matters": "It's a free stability-and-audio update for one of the most popular editors, but if you share projects with someone on an older version, update together or keep a backup so you don't lock yourself out.",
+          "link": "https://www.newsshooter.com/2026/12/02/blackmagic-design-davinci-resolve-21-2-1/",
+          "source": "Newsshooter",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 6,
+            "social": 5,
+            "community": 7,
+            "act_now": true,
+            "action_note": "Export a backup of your Resolve project library, then install 21.2.1 on your editing machine this week so you can tell viewers and Sandbox members whether it's safe to update.",
+            "angle": "Resolve 21.2.1 just dropped. Here's what changed and the one thing to do before you hit update."
+          }
+        }
+      ]
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": [
+        {
+          "headline": "YouTube launches an AI 'Insights' tool that shows advertisers what's trending",
+          "summary": "YouTube is rolling out YouTube Insights, an upgraded version of its Insights Finder that uses Google's AI to help advertisers and agencies spot what topics, trends and creators their audiences are watching. It starts with eligible advertisers and agencies, not regular channels.",
+          "why_it_matters": "Brands are getting better tools to find creators who match trending topics, so keeping your channel clearly focused on a niche makes it easier for sponsors to discover you.",
+          "link": "https://blog.google/products/ads-commerce/youtube-insights-launch",
+          "source": "Google Blog",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 3,
+            "social": 4,
+            "community": 4,
+            "act_now": false
+          }
+        }
+      ]
+    }
+  ]
+}

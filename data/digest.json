@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-04T03:09:28-10:00",
-  "generated_label": "Friday, December 4 · 3:09 AM HST",
+  "generated_at_iso": "2026-12-05T03:09:40-10:00",
+  "generated_label": "Saturday, December 5 · 3:09 AM HST",
   "edition": "morning",
   "categories": [
     {
@@ -8,17 +8,19 @@
       "title": "Claude & Anthropic",
       "items": [
         {
-          "headline": "Anthropic is joining the Nasdaq-100 on December 21, just weeks after going public",
-          "summary": "Nasdaq says Anthropic, the company behind Claude, will be added to the Nasdaq-100 (the list of the 100 biggest non-financial companies on the Nasdaq stock exchange) before the market opens on December 21, using fast-track rules for newly listed companies. Its shares also rose 8% on Thursday, closing above their November debut price.",
-          "why_it_matters": "Nothing changes in the Claude app you use, but it's a sign Anthropic is now treated as one of the big, staying-around tech companies, which is reassuring if you're building your business workflows on Claude.",
-          "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
-          "source": "CNBC",
-          "tag": "Business",
+          "headline": "Claude Design now lives inside regular Claude, and the old claude.ai/design site shuts down December 14",
+          "summary": "Anthropic moved Claude Design (its tool for making slides, mockups and on-brand graphics) into the normal Claude app as a type of artifact (the interactive panel Claude builds next to your chat), available on every plan. The standalone claude.ai/design site closes December 14, and while projects can be moved over with a 'Move to Claude' button or downloaded as a ZIP file, your chats and comments do not come along.",
+          "why_it_matters": "If you built thumbnails, slide decks or brand kits in the old Claude Design site, you have about a week to move or download them before that site goes away.",
+          "link": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
           "opportunity": {
-            "video": 1,
-            "social": 4,
-            "community": 2,
-            "act_now": false
+            "video": 7,
+            "social": 5,
+            "community": 7,
+            "act_now": true,
+            "action_note": "Open claude.ai/design this week and click Move to Claude (or download a ZIP) for every project and design system you want to keep, and copy out any chat notes you need, before the site closes December 14.",
+            "angle": "Claude Design just moved house. Here's how to bring your stuff with you before December 14"
           }
         }
       ]
@@ -28,30 +30,16 @@
       "title": "Wider AI World",
       "items": [
         {
-          "headline": "Google's smarter Gemini 4 Neon model is now an option inside Google Search's AI Mode",
-          "summary": "Google is rolling out Gemini 4 Neon worldwide in AI Mode (the chat-style answer section of Google Search) for people who pay for Google AI Pro or AI Ultra. You pick it from the model menu for tougher, multi-step questions; everyone else stays on the cheaper default model.",
-          "why_it_matters": "If you already pay for Google AI Pro, you can now get stronger answers for research-heavy questions right in Google Search, without opening a separate chatbot.",
-          "link": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html",
-          "source": "Search Engine Roundtable",
+          "headline": "ChatGPT adds a free 'Tax Checkup' that estimates whether you'll owe or get a refund",
+          "summary": "OpenAI launched Tax Checkup for eligible US users on the Free, Go, Plus and Pro plans. You can type in your numbers or upload pay stubs, and ChatGPT estimates your 2026 tax bill or refund and points out deductions and credits you might still grab before year-end; it does not file your return or make payments.",
+          "why_it_matters": "For self-employed creators and small business owners, it's a quick, free way to sanity-check your year before you sit down with your accountant, though you should still double-check its math and think twice before uploading sensitive documents.",
+          "link": "https://www.neowin.net/news/openais-new-chatgpt-tax-checkup-feature-can-help-you-prepare-for-tax-season-for-free/",
+          "source": "Neowin",
           "tag": "Product Update",
           "opportunity": {
-            "video": 3,
-            "social": 4,
-            "community": 4,
-            "act_now": false
-          }
-        },
-        {
-          "headline": "Report: OpenAI is running about 20% behind its own revenue goals",
-          "summary": "The Wall Street Journal reported that OpenAI ended November bringing in money at a pace of about $50 billion a year, roughly 20% below its internal target for the quarter, and chip and AI cloud stocks fell on the news. The Financial Times separately reported OpenAI shrank its latest fundraising goal.",
-          "why_it_matters": "When AI companies feel money pressure, prices, plan limits and free tiers tend to shift, so don't be surprised if the tools you pay for change their deals in the coming months.",
-          "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-          "source": "CNBC",
-          "tag": "Business",
-          "opportunity": {
-            "video": 2,
-            "social": 5,
-            "community": 3,
+            "video": 4,
+            "social": 6,
+            "community": 6,
             "act_now": false
           }
         }
@@ -62,19 +50,17 @@
       "title": "Tools & Tips for Creators and Small Biz",
       "items": [
         {
-          "headline": "DaVinci Resolve 21.2.1 is out as a free update, but back up your projects first",
-          "summary": "Blackmagic released DaVinci Resolve 21.2.1 for Mac, Windows and Linux, adding support for its new Ambisonic (360-degree surround) microphone, up to 2,048 audio channels in the Fairlight audio page, Panasonic V-Log photo support, and a batch of bug fixes. Projects opened in 21.2.1 may not open in older versions.",
-          "why_it_matters": "It's a free stability-and-audio update for one of the most popular editors, but if you share projects with someone on an older version, update together or keep a backup so you don't lock yourself out.",
-          "link": "https://www.newsshooter.com/2026/12/02/blackmagic-design-davinci-resolve-21-2-1/",
-          "source": "Newsshooter",
+          "headline": "CapCut's new AI voice model can create multi-voice clips and split one audio track into separate parts",
+          "summary": "CapCut (the popular video editing app) began rolling out Dola Seed Audio 1.5, an AI audio model, to paid CapCut and Dreamina users on December 2, with US users getting it in the coming weeks. It can generate clips with several distinct voices, separate one audio clip into tracks you can edit on their own, and give you more control over emotion, pacing and accent, and its audio carries an invisible watermark marking it as AI-made.",
+          "why_it_matters": "If you make explainer videos, skits or faceless content, this could cut the time spent recording voiceovers, but it isn't available to US accounts quite yet.",
+          "link": "https://www.capcut.com/newsroom/seed-audio-1-5-launch",
+          "source": "CapCut Newsroom",
           "tag": "Product Update",
           "opportunity": {
-            "video": 6,
-            "social": 5,
-            "community": 7,
-            "act_now": true,
-            "action_note": "Export a backup of your Resolve project library, then install 21.2.1 on your editing machine this week so you can tell viewers and Sandbox members whether it's safe to update.",
-            "angle": "Resolve 21.2.1 just dropped. Here's what changed and the one thing to do before you hit update."
+            "video": 5,
+            "social": 4,
+            "community": 5,
+            "act_now": false
           }
         }
       ]
@@ -84,16 +70,16 @@
       "title": "Content & Social Media Pulse",
       "items": [
         {
-          "headline": "YouTube launches an AI 'Insights' tool that shows advertisers what's trending",
-          "summary": "YouTube is rolling out YouTube Insights, an upgraded version of its Insights Finder that uses Google's AI to help advertisers and agencies spot what topics, trends and creators their audiences are watching. It starts with eligible advertisers and agencies, not regular channels.",
-          "why_it_matters": "Brands are getting better tools to find creators who match trending topics, so keeping your channel clearly focused on a niche makes it easier for sponsors to discover you.",
-          "link": "https://blog.google/products/ads-commerce/youtube-insights-launch",
-          "source": "Google Blog",
+          "headline": "Threads now lets you nominate and vote on new topic communities",
+          "summary": "Meta started rolling out a way for Threads users to suggest a topic for a new community and rally votes to get it created, along with member 'community cards' and replies limited to community members. The tags you vote for show up publicly on your profile, and Meta says rollout began December 1 and may reach accounts at different times.",
+          "why_it_matters": "If your niche doesn't have a Threads community yet, this is a low-effort way to plant a flag where your future audience can gather, and members-only replies make those conversations less spammy.",
+          "link": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/",
+          "source": "Meta Newsroom",
           "tag": "Platform Change",
           "opportunity": {
             "video": 3,
-            "social": 4,
-            "community": 4,
+            "social": 5,
+            "community": 6,
             "act_now": false
           }
         }
