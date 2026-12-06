@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-05T03:09:40-10:00",
-  "generated_label": "Saturday, December 5 · 3:09 AM HST",
+  "generated_at_iso": "2026-12-06T03:09:52-10:00",
+  "generated_label": "Sunday, December 6 · 3:09 AM HST",
   "edition": "morning",
   "categories": [
     {
@@ -8,19 +8,46 @@
       "title": "Claude & Anthropic",
       "items": [
         {
-          "headline": "Claude Design now lives inside regular Claude, and the old claude.ai/design site shuts down December 14",
-          "summary": "Anthropic moved Claude Design (its tool for making slides, mockups and on-brand graphics) into the normal Claude app as a type of artifact (the interactive panel Claude builds next to your chat), available on every plan. The standalone claude.ai/design site closes December 14, and while projects can be moved over with a 'Move to Claude' button or downloaded as a ZIP file, your chats and comments do not come along.",
-          "why_it_matters": "If you built thumbnails, slide decks or brand kits in the old Claude Design site, you have about a week to move or download them before that site goes away.",
-          "link": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+          "headline": "Claude Sonnet 4.6 leaves the model picker on Tuesday, December 8",
+          "summary": "On December 8, the older Sonnet 4.6 model disappears from the model menu in Claude chat and Cowork on the Free, Pro, Max and Ultra plans. Nothing is deleted and most chats move to the newer Sonnet 5.5 on their own, but Anthropic warns that some chats, tasks and scheduled tasks won't switch automatically. Claude Code follows on December 17.",
+          "why_it_matters": "If you have saved chats or scheduled tasks (jobs Claude runs for you on a timer) set to Sonnet 4.6, a couple of minutes switching them to Sonnet 5.5 now keeps them from stalling next week.",
+          "link": "https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector",
           "source": "Claude Changelog",
           "tag": "Product Update",
           "opportunity": {
-            "video": 7,
-            "social": 5,
-            "community": 7,
+            "video": 3,
+            "social": 4,
+            "community": 6,
             "act_now": true,
-            "action_note": "Open claude.ai/design this week and click Move to Claude (or download a ZIP) for every project and design system you want to keep, and copy out any chat notes you need, before the site closes December 14.",
-            "angle": "Claude Design just moved house. Here's how to bring your stuff with you before December 14"
+            "action_note": "Before Tuesday, open each Claude scheduled task and any long-running chat still set to Sonnet 4.6 and switch it to Sonnet 5.5 so nothing quietly stops working on December 8."
+          }
+        },
+        {
+          "headline": "Claude is testing a new look on the web, with a reorganized sidebar you can try or turn off",
+          "summary": "Anthropic started offering some Claude web users a redesigned layout on December 4 as an opt-in beta (an early test version). A welcome prompt lets you try it or keep the old design, and the old look stays one click away in the account menu.",
+          "why_it_matters": "If Claude suddenly looks different when you log in, nothing is broken, and you can switch back if a big screen change would throw off a tutorial or a client walkthrough.",
+          "link": "https://testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web",
+          "source": "TestingCatalog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 5,
+            "social": 5,
+            "community": 5,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "Anthropic and OpenAI say their unreleased AI found old weak spots in some internet security math, but say there's no immediate danger",
+          "summary": "In a joint statement on December 5, Anthropic and OpenAI said researchers testing unreleased models found weaknesses in some of the math that protects internet traffic, weaknesses that 'have always existed.' They reported it to the US government, are keeping the methods private, and say the newer 'post-quantum' security standards are not affected.",
+          "why_it_matters": "You don't need to change passwords or do anything today, but expect the apps and services you use to speed up security upgrades over the next year, and treat scary 'AI broke the internet' headlines with caution.",
+          "link": "https://anthropic.com/news/joint-statement-cryptography",
+          "source": "Anthropic Newsroom",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 3,
+            "social": 6,
+            "community": 3,
+            "act_now": false
           }
         }
       ]
@@ -30,16 +57,16 @@
       "title": "Wider AI World",
       "items": [
         {
-          "headline": "ChatGPT adds a free 'Tax Checkup' that estimates whether you'll owe or get a refund",
-          "summary": "OpenAI launched Tax Checkup for eligible US users on the Free, Go, Plus and Pro plans. You can type in your numbers or upload pay stubs, and ChatGPT estimates your 2026 tax bill or refund and points out deductions and credits you might still grab before year-end; it does not file your return or make payments.",
-          "why_it_matters": "For self-employed creators and small business owners, it's a quick, free way to sanity-check your year before you sit down with your accountant, though you should still double-check its math and think twice before uploading sensitive documents.",
-          "link": "https://www.neowin.net/news/openais-new-chatgpt-tax-checkup-feature-can-help-you-prepare-for-tax-season-for-free/",
-          "source": "Neowin",
+          "headline": "Google's December Android update lets Gemini read and summarize your Gmail while you drive",
+          "summary": "Google's December 'Android Drop' (its monthly batch of new phone features) adds Gemini to Android Auto so drivers can check their inbox, hear long emails summarized and move calendar events by voice. It needs Android 11 or newer, Gmail, and Gemini set as your phone's assistant.",
+          "why_it_matters": "For anyone running a business from the car between appointments, this is a hands-free way to stay on top of client email without picking up the phone.",
+          "link": "https://blog.google/products-and-platforms/platforms/android/Android-Drop-December-2026/",
+          "source": "Google Blog",
           "tag": "Product Update",
           "opportunity": {
-            "video": 4,
-            "social": 6,
-            "community": 6,
+            "video": 3,
+            "social": 4,
+            "community": 5,
             "act_now": false
           }
         }
@@ -50,16 +77,16 @@
       "title": "Tools & Tips for Creators and Small Biz",
       "items": [
         {
-          "headline": "CapCut's new AI voice model can create multi-voice clips and split one audio track into separate parts",
-          "summary": "CapCut (the popular video editing app) began rolling out Dola Seed Audio 1.5, an AI audio model, to paid CapCut and Dreamina users on December 2, with US users getting it in the coming weeks. It can generate clips with several distinct voices, separate one audio clip into tracks you can edit on their own, and give you more control over emotion, pacing and accent, and its audio carries an invisible watermark marking it as AI-made.",
-          "why_it_matters": "If you make explainer videos, skits or faceless content, this could cut the time spent recording voiceovers, but it isn't available to US accounts quite yet.",
-          "link": "https://www.capcut.com/newsroom/seed-audio-1-5-launch",
-          "source": "CapCut Newsroom",
+          "headline": "Kling's AI video maker can now export in Dolby Vision for richer color and contrast",
+          "summary": "Kling, a popular AI video generator, added Dolby Vision (an HDR format that shows brighter highlights and deeper colors on supported TVs and phones) as an option when creating videos. The finished clips play back in Dolby Vision on compatible devices and platforms.",
+          "why_it_matters": "If you use AI-generated B-roll or intro clips, this can help them match the punchier look of footage shot on newer iPhones, though it only pays off if your editor and viewers' screens support HDR.",
+          "link": "https://kling.ai/blog/kling-ai-integrates-dolby-vision-for-ai-video-creation",
+          "source": "Kling AI Blog",
           "tag": "Product Update",
           "opportunity": {
             "video": 5,
-            "social": 4,
-            "community": 5,
+            "social": 3,
+            "community": 4,
             "act_now": false
           }
         }
@@ -70,17 +97,18 @@
       "title": "Content & Social Media Pulse",
       "items": [
         {
-          "headline": "Threads now lets you nominate and vote on new topic communities",
-          "summary": "Meta started rolling out a way for Threads users to suggest a topic for a new community and rally votes to get it created, along with member 'community cards' and replies limited to community members. The tags you vote for show up publicly on your profile, and Meta says rollout began December 1 and may reach accounts at different times.",
-          "why_it_matters": "If your niche doesn't have a Threads community yet, this is a low-effort way to plant a flag where your future audience can gather, and members-only replies make those conversations less spammy.",
-          "link": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/",
-          "source": "Meta Newsroom",
+          "headline": "YouTube will stop paying subscription money to fully AI-generated songs",
+          "summary": "YouTube says songs made entirely by AI (for example, typed into a prompt and downloaded) will no longer earn a share of YouTube Premium and YouTube Music subscription revenue, though they can still earn from ads. Songs that mix human work with AI help are not affected, and artists get a new tool to find and request removal of songs that fake their voice.",
+          "why_it_matters": "If you publish AI music or use AI tracks in your videos, this is the clearest sign yet that YouTube rewards a human hand in the work, so keep a record of what you actually created yourself.",
+          "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "source": "TechCrunch",
           "tag": "Platform Change",
           "opportunity": {
-            "video": 3,
-            "social": 5,
+            "video": 6,
+            "social": 7,
             "community": 6,
-            "act_now": false
+            "act_now": false,
+            "angle": "YouTube just drew a line on AI music. Here's where your channel lands."
           }
         }
       ]
