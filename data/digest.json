@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-06T03:09:52-10:00",
-  "generated_label": "Sunday, December 6 · 3:09 AM HST",
+  "generated_at_iso": "2026-12-07T03:11:38-10:00",
+  "generated_label": "Monday, December 7 · 3:11 AM HST",
   "edition": "morning",
   "categories": [
     {
@@ -8,45 +8,30 @@
       "title": "Claude & Anthropic",
       "items": [
         {
-          "headline": "Claude Sonnet 4.6 leaves the model picker on Tuesday, December 8",
-          "summary": "On December 8, the older Sonnet 4.6 model disappears from the model menu in Claude chat and Cowork on the Free, Pro, Max and Ultra plans. Nothing is deleted and most chats move to the newer Sonnet 5.5 on their own, but Anthropic warns that some chats, tasks and scheduled tasks won't switch automatically. Claude Code follows on December 17.",
-          "why_it_matters": "If you have saved chats or scheduled tasks (jobs Claude runs for you on a timer) set to Sonnet 4.6, a couple of minutes switching them to Sonnet 5.5 now keeps them from stalling next week.",
-          "link": "https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector",
-          "source": "Claude Changelog",
-          "tag": "Product Update",
+          "headline": "Claude had a major outage overnight, and most models are back up",
+          "summary": "Starting around 9:30 PM Hawaii time Sunday (07:30 UTC Monday), Anthropic's status page showed a 'major outage' with elevated errors across claude.ai, the Claude API, Claude Code and Cowork. Anthropic says it found the cause and most models have recovered, though it hasn't said what went wrong.",
+          "why_it_matters": "If a chat, project or Cowork task failed overnight, it probably wasn't your fault. Check the status page and re-run anything that broke before you count on it this morning.",
+          "link": "https://status.claude.com",
+          "source": "Claude Status",
+          "tag": "Service Alert",
           "opportunity": {
-            "video": 3,
+            "video": 1,
             "social": 4,
-            "community": 6,
-            "act_now": true,
-            "action_note": "Before Tuesday, open each Claude scheduled task and any long-running chat still set to Sonnet 4.6 and switch it to Sonnet 5.5 so nothing quietly stops working on December 8."
-          }
-        },
-        {
-          "headline": "Claude is testing a new look on the web, with a reorganized sidebar you can try or turn off",
-          "summary": "Anthropic started offering some Claude web users a redesigned layout on December 4 as an opt-in beta (an early test version). A welcome prompt lets you try it or keep the old design, and the old look stays one click away in the account menu.",
-          "why_it_matters": "If Claude suddenly looks different when you log in, nothing is broken, and you can switch back if a big screen change would throw off a tutorial or a client walkthrough.",
-          "link": "https://testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web",
-          "source": "TestingCatalog",
-          "tag": "Product Update",
-          "opportunity": {
-            "video": 5,
-            "social": 5,
-            "community": 5,
+            "community": 4,
             "act_now": false
           }
         },
         {
-          "headline": "Anthropic and OpenAI say their unreleased AI found old weak spots in some internet security math, but say there's no immediate danger",
-          "summary": "In a joint statement on December 5, Anthropic and OpenAI said researchers testing unreleased models found weaknesses in some of the math that protects internet traffic, weaknesses that 'have always existed.' They reported it to the US government, are keeping the methods private, and say the newer 'post-quantum' security standards are not affected.",
-          "why_it_matters": "You don't need to change passwords or do anything today, but expect the apps and services you use to speed up security upgrades over the next year, and treat scary 'AI broke the internet' headlines with caution.",
-          "link": "https://anthropic.com/news/joint-statement-cryptography",
-          "source": "Anthropic Newsroom",
-          "tag": "Policy",
+          "headline": "Anthropic is testing an 'Auto' setting that picks the right Claude model for you",
+          "summary": "In a private beta for some Claude Enterprise companies, a new 'Auto' option reads the first message of a new chat and sends it to Opus 5.5, Sonnet 5.5 or Haiku 5.5. Those are Claude's heavyweight, everyday and quick-and-cheap models. You can still switch models mid-chat, and it doesn't apply to Claude Code.",
+          "why_it_matters": "Choosing a model is one of the most confusing parts of Claude for beginners. If Auto reaches regular plans, you won't need to know which model fits which job. For now it's business-only and still a test.",
+          "link": "https://www.testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta/",
+          "source": "TestingCatalog",
+          "tag": "Product Update",
           "opportunity": {
-            "video": 3,
+            "video": 4,
             "social": 6,
-            "community": 3,
+            "community": 5,
             "act_now": false
           }
         }
@@ -57,34 +42,14 @@
       "title": "Wider AI World",
       "items": [
         {
-          "headline": "Google's December Android update lets Gemini read and summarize your Gmail while you drive",
-          "summary": "Google's December 'Android Drop' (its monthly batch of new phone features) adds Gemini to Android Auto so drivers can check their inbox, hear long emails summarized and move calendar events by voice. It needs Android 11 or newer, Gmail, and Gemini set as your phone's assistant.",
-          "why_it_matters": "For anyone running a business from the car between appointments, this is a hands-free way to stay on top of client email without picking up the phone.",
-          "link": "https://blog.google/products-and-platforms/platforms/android/Android-Drop-December-2026/",
-          "source": "Google Blog",
-          "tag": "Product Update",
+          "headline": "Microsoft 365 now has weekly limits on its Copilot Cowork and Code helpers",
+          "summary": "Since December 1, Microsoft 365 Premium and Pro subscribers in the US and Canada have a weekly cap on Copilot Cowork, the assistant that works through multi-step tasks for you, and on the upcoming Copilot Code. Regular Copilot in Word, Excel and Outlook isn't affected, and US users can buy extra credits when they hit the cap.",
+          "why_it_matters": "If you pay for Microsoft 365 and lean on Cowork for business chores, you can now run out mid-week. Check Settings > Usage in the Copilot app before a big project, like you would with Claude or ChatGPT limits.",
+          "link": "https://www.neowin.net/news/after-google-anthropic-openai-microsoft-365-subscribers-get-weekly-copilot-usage-limit/",
+          "source": "Neowin",
+          "tag": "Pricing",
           "opportunity": {
-            "video": 3,
-            "social": 4,
-            "community": 5,
-            "act_now": false
-          }
-        }
-      ]
-    },
-    {
-      "id": "creator-tools",
-      "title": "Tools & Tips for Creators and Small Biz",
-      "items": [
-        {
-          "headline": "Kling's AI video maker can now export in Dolby Vision for richer color and contrast",
-          "summary": "Kling, a popular AI video generator, added Dolby Vision (an HDR format that shows brighter highlights and deeper colors on supported TVs and phones) as an option when creating videos. The finished clips play back in Dolby Vision on compatible devices and platforms.",
-          "why_it_matters": "If you use AI-generated B-roll or intro clips, this can help them match the punchier look of footage shot on newer iPhones, though it only pays off if your editor and viewers' screens support HDR.",
-          "link": "https://kling.ai/blog/kling-ai-integrates-dolby-vision-for-ai-video-creation",
-          "source": "Kling AI Blog",
-          "tag": "Product Update",
-          "opportunity": {
-            "video": 5,
+            "video": 2,
             "social": 3,
             "community": 4,
             "act_now": false
@@ -93,25 +58,14 @@
       ]
     },
     {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": []
+    },
+    {
       "id": "content-social",
       "title": "Content & Social Media Pulse",
-      "items": [
-        {
-          "headline": "YouTube will stop paying subscription money to fully AI-generated songs",
-          "summary": "YouTube says songs made entirely by AI (for example, typed into a prompt and downloaded) will no longer earn a share of YouTube Premium and YouTube Music subscription revenue, though they can still earn from ads. Songs that mix human work with AI help are not affected, and artists get a new tool to find and request removal of songs that fake their voice.",
-          "why_it_matters": "If you publish AI music or use AI tracks in your videos, this is the clearest sign yet that YouTube rewards a human hand in the work, so keep a record of what you actually created yourself.",
-          "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-          "source": "TechCrunch",
-          "tag": "Platform Change",
-          "opportunity": {
-            "video": 6,
-            "social": 7,
-            "community": 6,
-            "act_now": false,
-            "angle": "YouTube just drew a line on AI music. Here's where your channel lands."
-          }
-        }
-      ]
+      "items": []
     }
   ]
 }
