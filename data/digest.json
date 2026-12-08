@@ -1,57 +1,28 @@
 {
-  "generated_at_iso": "2026-12-07T03:11:38-10:00",
-  "generated_label": "Monday, December 7 · 3:11 AM HST",
+  "generated_at_iso": "2026-12-08T03:09:54-10:00",
+  "generated_label": "Tuesday, December 8 · 3:09 AM HST",
   "edition": "morning",
   "categories": [
     {
       "id": "claude-anthropic",
       "title": "Claude & Anthropic",
-      "items": [
-        {
-          "headline": "Claude had a major outage overnight, and most models are back up",
-          "summary": "Starting around 9:30 PM Hawaii time Sunday (07:30 UTC Monday), Anthropic's status page showed a 'major outage' with elevated errors across claude.ai, the Claude API, Claude Code and Cowork. Anthropic says it found the cause and most models have recovered, though it hasn't said what went wrong.",
-          "why_it_matters": "If a chat, project or Cowork task failed overnight, it probably wasn't your fault. Check the status page and re-run anything that broke before you count on it this morning.",
-          "link": "https://status.claude.com",
-          "source": "Claude Status",
-          "tag": "Service Alert",
-          "opportunity": {
-            "video": 1,
-            "social": 4,
-            "community": 4,
-            "act_now": false
-          }
-        },
-        {
-          "headline": "Anthropic is testing an 'Auto' setting that picks the right Claude model for you",
-          "summary": "In a private beta for some Claude Enterprise companies, a new 'Auto' option reads the first message of a new chat and sends it to Opus 5.5, Sonnet 5.5 or Haiku 5.5. Those are Claude's heavyweight, everyday and quick-and-cheap models. You can still switch models mid-chat, and it doesn't apply to Claude Code.",
-          "why_it_matters": "Choosing a model is one of the most confusing parts of Claude for beginners. If Auto reaches regular plans, you won't need to know which model fits which job. For now it's business-only and still a test.",
-          "link": "https://www.testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta/",
-          "source": "TestingCatalog",
-          "tag": "Product Update",
-          "opportunity": {
-            "video": 4,
-            "social": 6,
-            "community": 5,
-            "act_now": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "id": "ai-industry",
       "title": "Wider AI World",
       "items": [
         {
-          "headline": "Microsoft 365 now has weekly limits on its Copilot Cowork and Code helpers",
-          "summary": "Since December 1, Microsoft 365 Premium and Pro subscribers in the US and Canada have a weekly cap on Copilot Cowork, the assistant that works through multi-step tasks for you, and on the upcoming Copilot Code. Regular Copilot in Word, Excel and Outlook isn't affected, and US users can buy extra credits when they hit the cap.",
-          "why_it_matters": "If you pay for Microsoft 365 and lean on Cowork for business chores, you can now run out mid-week. Check Settings > Usage in the Copilot app before a big project, like you would with Claude or ChatGPT limits.",
-          "link": "https://www.neowin.net/news/after-google-anthropic-openai-microsoft-365-subscribers-get-weekly-copilot-usage-limit/",
-          "source": "Neowin",
-          "tag": "Pricing",
+          "headline": "AI app builder Anything is shutting down, and its editor turns off Thursday, December 11",
+          "summary": "Anything, a 'vibe coding' service where you describe an app in plain English and AI builds it, has closed new signups and is shutting down. The editor turns off December 11, hosted apps go offline January 4, and you have until early March to export your projects before they're deleted. The company suggests moving to Replit, a similar AI app builder.",
+          "why_it_matters": "If you or a client built a booking page, mini app or internal tool on Anything, download your project as a ZIP now and move any domain you bought through it, or it will go dark in January. It's also a reminder to keep your own copy of anything an AI builder makes for you.",
+          "link": "https://9to5mac.com/2026/12/07/vibe-coding-platform-anything-is-shutting-down-hosted-apps-to-go-offline-soon/",
+          "source": "9to5Mac",
+          "tag": "Shutdown",
           "opportunity": {
-            "video": 2,
-            "social": 3,
-            "community": 4,
+            "video": 3,
+            "social": 5,
+            "community": 6,
             "act_now": false
           }
         }
@@ -65,7 +36,37 @@
     {
       "id": "content-social",
       "title": "Content & Social Media Pulse",
-      "items": []
+      "items": [
+        {
+          "headline": "AI music maker Suno backs YouTube's pay cut for fully AI songs and plans a 'human-authored' badge",
+          "summary": "A few days after YouTube said fully AI-generated songs will no longer earn YouTube Premium and YouTube Music subscription money, Suno's CEO said he agrees and published principles that put human artists first. Suno plans 'Liner Notes' that show how much human work went into a track, plus a badge for songs with enough verified human input, though no streaming service has agreed to display them yet.",
+          "why_it_matters": "If you make background music or jingles with Suno, the money is shifting toward songs where you can prove you did real creative work. Save your lyrics, drafts and edits now so you can show your part later.",
+          "link": "https://www.billboard.com/pro/suno-ceo-agrees-with-youtube-cutting-pay-for-fully-ai-songs/",
+          "source": "Billboard",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 4,
+            "social": 6,
+            "community": 5,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "YouTube's deepfake face scan reportedly moves into the phone app and opens to anyone signed in",
+          "summary": "YouTube's likeness detection, which scans for AI-made videos that use your face after a one-time ID and selfie check, is now in the YouTube mobile app and available to all signed-in adults, even without a channel, according to a YouTube Creator Insider Short reported by PPC Land. YouTube's help page still describes setting it up in Studio on a computer, so the rollout may reach accounts gradually.",
+          "why_it_matters": "If you're the face of your business, you can now check from your phone whether someone is using an AI copy of you to sell things or spread fake videos, and ask YouTube to take it down. It only covers faces, not cloned voices.",
+          "link": "https://ppc.land/youtube-opens-its-deepfake-face-scan-to-anyone-signed-in-channel-or-not/",
+          "source": "PPC Land",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 5,
+            "social": 5,
+            "community": 7,
+            "act_now": false,
+            "angle": "Is someone using an AI copy of your face on YouTube? Here's the free 2-minute check"
+          }
+        }
+      ]
     }
   ]
 }

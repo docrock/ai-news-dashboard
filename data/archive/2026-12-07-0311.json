@@ -1,0 +1,71 @@
+{
+  "generated_at_iso": "2026-12-07T03:11:38-10:00",
+  "generated_label": "Monday, December 7 · 3:11 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "Claude had a major outage overnight, and most models are back up",
+          "summary": "Starting around 9:30 PM Hawaii time Sunday (07:30 UTC Monday), Anthropic's status page showed a 'major outage' with elevated errors across claude.ai, the Claude API, Claude Code and Cowork. Anthropic says it found the cause and most models have recovered, though it hasn't said what went wrong.",
+          "why_it_matters": "If a chat, project or Cowork task failed overnight, it probably wasn't your fault. Check the status page and re-run anything that broke before you count on it this morning.",
+          "link": "https://status.claude.com",
+          "source": "Claude Status",
+          "tag": "Service Alert",
+          "opportunity": {
+            "video": 1,
+            "social": 4,
+            "community": 4,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "Anthropic is testing an 'Auto' setting that picks the right Claude model for you",
+          "summary": "In a private beta for some Claude Enterprise companies, a new 'Auto' option reads the first message of a new chat and sends it to Opus 5.5, Sonnet 5.5 or Haiku 5.5. Those are Claude's heavyweight, everyday and quick-and-cheap models. You can still switch models mid-chat, and it doesn't apply to Claude Code.",
+          "why_it_matters": "Choosing a model is one of the most confusing parts of Claude for beginners. If Auto reaches regular plans, you won't need to know which model fits which job. For now it's business-only and still a test.",
+          "link": "https://www.testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta/",
+          "source": "TestingCatalog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 4,
+            "social": 6,
+            "community": 5,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "Microsoft 365 now has weekly limits on its Copilot Cowork and Code helpers",
+          "summary": "Since December 1, Microsoft 365 Premium and Pro subscribers in the US and Canada have a weekly cap on Copilot Cowork, the assistant that works through multi-step tasks for you, and on the upcoming Copilot Code. Regular Copilot in Word, Excel and Outlook isn't affected, and US users can buy extra credits when they hit the cap.",
+          "why_it_matters": "If you pay for Microsoft 365 and lean on Cowork for business chores, you can now run out mid-week. Check Settings > Usage in the Copilot app before a big project, like you would with Claude or ChatGPT limits.",
+          "link": "https://www.neowin.net/news/after-google-anthropic-openai-microsoft-365-subscribers-get-weekly-copilot-usage-limit/",
+          "source": "Neowin",
+          "tag": "Pricing",
+          "opportunity": {
+            "video": 2,
+            "social": 3,
+            "community": 4,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": []
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": []
+    }
+  ]
+}
