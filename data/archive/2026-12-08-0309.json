@@ -1,0 +1,72 @@
+{
+  "generated_at_iso": "2026-12-08T03:09:54-10:00",
+  "generated_label": "Tuesday, December 8 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": []
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "AI app builder Anything is shutting down, and its editor turns off Thursday, December 11",
+          "summary": "Anything, a 'vibe coding' service where you describe an app in plain English and AI builds it, has closed new signups and is shutting down. The editor turns off December 11, hosted apps go offline January 4, and you have until early March to export your projects before they're deleted. The company suggests moving to Replit, a similar AI app builder.",
+          "why_it_matters": "If you or a client built a booking page, mini app or internal tool on Anything, download your project as a ZIP now and move any domain you bought through it, or it will go dark in January. It's also a reminder to keep your own copy of anything an AI builder makes for you.",
+          "link": "https://9to5mac.com/2026/12/07/vibe-coding-platform-anything-is-shutting-down-hosted-apps-to-go-offline-soon/",
+          "source": "9to5Mac",
+          "tag": "Shutdown",
+          "opportunity": {
+            "video": 3,
+            "social": 5,
+            "community": 6,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": []
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": [
+        {
+          "headline": "AI music maker Suno backs YouTube's pay cut for fully AI songs and plans a 'human-authored' badge",
+          "summary": "A few days after YouTube said fully AI-generated songs will no longer earn YouTube Premium and YouTube Music subscription money, Suno's CEO said he agrees and published principles that put human artists first. Suno plans 'Liner Notes' that show how much human work went into a track, plus a badge for songs with enough verified human input, though no streaming service has agreed to display them yet.",
+          "why_it_matters": "If you make background music or jingles with Suno, the money is shifting toward songs where you can prove you did real creative work. Save your lyrics, drafts and edits now so you can show your part later.",
+          "link": "https://www.billboard.com/pro/suno-ceo-agrees-with-youtube-cutting-pay-for-fully-ai-songs/",
+          "source": "Billboard",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 4,
+            "social": 6,
+            "community": 5,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "YouTube's deepfake face scan reportedly moves into the phone app and opens to anyone signed in",
+          "summary": "YouTube's likeness detection, which scans for AI-made videos that use your face after a one-time ID and selfie check, is now in the YouTube mobile app and available to all signed-in adults, even without a channel, according to a YouTube Creator Insider Short reported by PPC Land. YouTube's help page still describes setting it up in Studio on a computer, so the rollout may reach accounts gradually.",
+          "why_it_matters": "If you're the face of your business, you can now check from your phone whether someone is using an AI copy of you to sell things or spread fake videos, and ask YouTube to take it down. It only covers faces, not cloned voices.",
+          "link": "https://ppc.land/youtube-opens-its-deepfake-face-scan-to-anyone-signed-in-channel-or-not/",
+          "source": "PPC Land",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 5,
+            "social": 5,
+            "community": 7,
+            "act_now": false,
+            "angle": "Is someone using an AI copy of your face on YouTube? Here's the free 2-minute check"
+          }
+        }
+      ]
+    }
+  ]
+}
