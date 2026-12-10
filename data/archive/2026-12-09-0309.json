@@ -1,0 +1,146 @@
+{
+  "generated_at_iso": "2026-12-09T03:09:01-10:00",
+  "generated_label": "Wednesday, December 9 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "Claude can now do bookkeeping chores inside QuickBooks on every plan in the US",
+          "summary": "A new Intuit QuickBooks plugin lets Claude sort your transactions into categories, match them to invoices and bills, reconcile accounts against bank statements, and pull profit-and-loss or cash flow reports. It works on Individual, Team, and Enterprise plans on the web and desktop apps, and you add it from the Plugins page by searching for QuickBooks.",
+          "why_it_matters": "If you run a small business on QuickBooks, this could cut hours of month-end cleanup, and you choose whether Claude has to ask before it changes anything.",
+          "link": "https://claude.com/changelog/intuit-quickbooks-in-claude",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 7,
+            "social": 5,
+            "community": 8,
+            "act_now": true,
+            "action_note": "Add the Intuit QuickBooks plugin under Plugins in Claude, keep the 'ask before changes' setting on, and test it on one month of transactions so you can tell Sandbox members whether it's ready before tax season.",
+            "angle": "I let Claude reconcile a month of my QuickBooks. Here's what it got right and wrong"
+          }
+        },
+        {
+          "headline": "Claude Tag in Slack is now fully launched for Team and Enterprise plans",
+          "summary": "Teams can now tag @Claude on a request in a Slack thread, and Claude posts a checklist there, updates it as it works, and shares the finished result in the same thread. An organization owner has to set it up and add Claude to the channel first.",
+          "why_it_matters": "Small teams that already live in Slack can hand off tasks to Claude without switching apps, but it needs a paid Team or Enterprise plan.",
+          "link": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 3,
+            "social": 3,
+            "community": 4,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "Anthropic now bans using Claude to find new ways of cracking encryption",
+          "summary": "Anthropic updated its usage rules so Claude can't be used to invent new or better ways to break the encryption that protects things like online banking and passwords. This follows last week's joint warning with OpenAI that their unreleased AI found weak spots, and Anthropic expects it to touch fewer than 0.006% of conversations.",
+          "why_it_matters": "Nothing changes for everyday use, including adding normal security to an app or website; it's a safety guardrail, not a feature you need to do anything about.",
+          "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+          "source": "Claude Changelog",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 2,
+            "social": 5,
+            "community": 3,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "ChatGPT's always-on helpers, called Dots, now get their own email address",
+          "summary": "OpenAI is giving each ChatGPT Dot (a helper that works in the background on tasks) a @dotmail.com address, so you can email it, forward it a message, or CC it on a thread to hand it work. It doesn't get access to the rest of your inbox, and it's rolling out to Pro and Business subscribers first, with Plus users promised access later.",
+          "why_it_matters": "Forwarding an email to an assistant is about the simplest way a busy business owner can delegate, and it's a sign of where all the AI apps, Claude included, are heading.",
+          "link": "https://www.neowin.net/news/openais-always-on-chatgpt-dots-now-get-their-own-email-addresses/",
+          "source": "Neowin",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 4,
+            "social": 6,
+            "community": 5,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": [
+        {
+          "headline": "Descript can now turn a highlighted script line into animated on-screen text",
+          "summary": "In Descript (an editor where you cut video by editing its transcript), you can now highlight up to 50 words in your script and pick 'Animate text' to get moving captions-style text on screen. The same update lets you pair different AI voices with avatars, and both use AI credits.",
+          "why_it_matters": "Animated text callouts usually mean a trip into a motion graphics app; this makes them a two-click job for talking-head videos.",
+          "link": "https://descript.canny.io/changelog",
+          "source": "Descript Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 5,
+            "social": 3,
+            "community": 5,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "Logie launches an AI editor that turns raw footage into product review videos",
+          "summary": "Logie's new AI video editor takes the raw footage from a product review and builds a draft edit for YouTube, Amazon, and similar sites, and you ask for changes in plain English. It's on all Logie plans and is billed by the second of finished video.",
+          "why_it_matters": "If you make affiliate or Amazon review videos, it's worth a look as a faster first cut, though it's a brand-new tool from a company's own press release.",
+          "link": "https://menafn.com/1112079814/Logie-Launches-An-AI-Video-Editor-Built-For-Product-Review-Creators",
+          "source": "MENAFN (press release)",
+          "tag": "New Tool",
+          "opportunity": {
+            "video": 3,
+            "social": 2,
+            "community": 4,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": [
+        {
+          "headline": "YouTube's CEO asks Congress to let creator studios get the same tax breaks as film studios",
+          "summary": "In a guest column, YouTube CEO Neal Mohan argued that creator-run studios should qualify for a proposed US film and TV production tax credit worth 20% of qualifying labor costs, and asked governments to recognize 'creator' as an official job category. It's timed to a House hearing on domestic production later this week; nothing has passed yet.",
+          "why_it_matters": "It's only a proposal for now, but if it went anywhere it could mean real tax savings for channels that hire editors and crews, so it's worth knowing the conversation is happening.",
+          "link": "https://variety.com/2026/tv/news/youtube-neal-mohan-creators-incentive-mrbeast-cleo-abram-1236968295/",
+          "source": "Variety",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 5,
+            "social": 7,
+            "community": 6,
+            "act_now": false,
+            "angle": "YouTube wants creators treated like film studios at tax time. Here's what that would actually mean for a small channel"
+          }
+        },
+        {
+          "headline": "Instagram lets teens switch to a feed that only shows accounts they follow",
+          "summary": "Meta is rolling out a 'Following' feed option for Instagram Teen Accounts in most US states, showing posts and Reels only from accounts a 13 to 17 year old follows, in time order. Teens can make it the default, and supervising parents can set it for them.",
+          "why_it_matters": "Parents in your audience will want to know about this setting, and if you reach teens, fewer of your posts may show up for teens who don't already follow you.",
+          "link": "https://www.techrepublic.com/article/news-instagram-us-teen-following-feed/",
+          "source": "TechRepublic",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 2,
+            "social": 4,
+            "community": 4,
+            "act_now": false
+          }
+        }
+      ]
+    }
+  ]
+}
