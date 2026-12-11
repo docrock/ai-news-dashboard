@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-10T03:09:54-10:00",
-  "generated_label": "Thursday, December 10 · 3:09 AM HST",
+  "generated_at_iso": "2026-12-11T03:09:32-10:00",
+  "generated_label": "Friday, December 11 · 3:09 AM HST",
   "edition": "morning",
   "categories": [
     {
@@ -8,25 +8,26 @@
       "title": "Claude & Anthropic",
       "items": [
         {
-          "headline": "Claude's new Explore page lets you browse and copy handy tools other people built",
-          "summary": "Anthropic opened Explore in beta, a page on the web and desktop apps where you can find artifacts (the mini apps Claude builds, like dashboards, calculators and trackers) that others have shared. You can use one as is or hit 'Make your own' to get a private copy you edit with Claude. The company version is for Team and Enterprise plans, and there's also a public Explore page anyone can browse at claude.ai/explore without logging in (not in the EU or UK).",
-          "why_it_matters": "Instead of starting from a blank chat, you can grab a ready-made invoice calculator or content tracker someone else built and tweak it for your own business.",
-          "link": "https://claude.com/changelog/explore-is-now-in-beta",
+          "headline": "Claude Duet, the assistant that works ahead for you, is now open to all paid plans with no waitlist",
+          "summary": "Duet is a 'proactive agent' (a helper that acts without waiting to be asked): it watches the tools you connect, like email and calendar, and picks up tasks on its own. It is now out of preview for Pro, Max, Ultra and Team subscribers on iPhone, Android, Mac and the web, and it checks with you before big moves like sending an email or buying something.",
+          "why_it_matters": "If you run a one-person business, this is the closest thing yet to a digital assistant that keeps an eye on your inbox and calendar while you film or meet clients. Team plans get it switched on automatically December 17 unless the owner turns it off.",
+          "link": "https://claude.com/changelog/claude-duet-out-of-research-preview",
           "source": "Claude Changelog",
           "tag": "Product Update",
           "opportunity": {
-            "video": 7,
-            "social": 5,
-            "community": 7,
-            "act_now": false,
-            "angle": "I went shopping in Claude's new Explore page for free tools you can steal for your business"
+            "video": 8,
+            "social": 7,
+            "community": 8,
+            "act_now": true,
+            "action_note": "Turn on Claude Duet this week, connect only your calendar and one inbox, and log what it does on its own for a few days before deciding whether it earns a video or a Saturday Sandbox demo.",
+            "angle": "I let Claude Duet run my inbox for a week. Here's what it actually did"
           }
         },
         {
-          "headline": "Claude's Microsoft 365 'write' tools are switching on for older Team and Enterprise setups",
-          "summary": "Starting December 9 and rolling out gradually, Claude's Microsoft 365 connector tools that can change things (like sending email or editing files) turn on for Team and Enterprise organizations that added the connector before November 9. They arrive set to 'Always ask,' so Claude should ask before acting, but any tool someone had set to 'Always allow' could now run without asking, including in scheduled tasks.",
-          "why_it_matters": "If your small team uses Claude with Outlook or OneDrive, take two minutes to check those permission settings so Claude doesn't send or edit anything you didn't expect.",
-          "link": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+          "headline": "You can now accept a shared Claude artifact with the Claude account you already have",
+          "summary": "When someone invites you to a Claude artifact (a small app, page or tool built inside Claude), you can now accept it with your current account, even if the invite went to a different email address than the one you use with Claude.",
+          "why_it_matters": "Sharing a tool you built in Claude with a client, assistant or community member just got less fiddly: no more 'wrong email' dead ends.",
+          "link": "https://claude.com/changelog/accept-artifact-invites-existing-account",
           "source": "Claude Changelog",
           "tag": "Product Update",
           "opportunity": {
@@ -43,30 +44,16 @@
       "title": "Wider AI World",
       "items": [
         {
-          "headline": "Google opens its Gemini 'agent' to businesses everywhere, with Claude available inside it",
-          "summary": "Google rolled out its Gemini agent (an AI helper that carries out multi-step tasks for you) to businesses worldwide, built into Workspace apps like Gmail and Sheets. A new AI Inbox in Gmail can draft replies, pull data into a spreadsheet or juggle schedules with one click, and admins can now pick Anthropic's Claude models inside it, with OpenAI's models said to follow next week. A preview of 'minis,' AI coworkers that can even get their own work email address, is rolling out gradually.",
-          "why_it_matters": "If your business runs on Google Workspace, the AI help you've been paying for elsewhere may start showing up right inside your inbox, so check what your plan includes before adding another subscription.",
-          "link": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
-          "source": "Google Blog",
+          "headline": "Google's CEO confirms a personal AI agent is coming to the Gemini app",
+          "summary": "Sundar Pichai said people now want Gemini to 'do things,' not just know things, and confirmed a personal agent (an AI that carries out tasks for you) is on the way for the regular Gemini app. No launch date was given. It follows Google opening its business version of the agent this week.",
+          "why_it_matters": "Google, OpenAI and Anthropic are all racing to sell you an AI that runs errands in your email and calendar. Hold off on paying for several of these; pick the one tied to the apps your business already lives in.",
+          "link": "https://www.techradar.com/ai-platforms-assistants/gemini/what-were-seeing-is-a-shift-from-wanting-gemini-to-know-things-to-wanting-gemini-to-do-things-googles-ceo-confirms-a-new-personal-ai-agent-is-coming-to-gemini-and-it-sounds-like-bad-news-for-chatgpt-dots",
+          "source": "TechRadar",
           "tag": "Product Update",
           "opportunity": {
-            "video": 5,
+            "video": 4,
             "social": 6,
-            "community": 6,
-            "act_now": false
-          }
-        },
-        {
-          "headline": "ChatGPT will now warn, end chats, or briefly pause accounts in conversations about harming others",
-          "summary": "OpenAI says ChatGPT will step in earlier when a conversation shows a worrying interest in violence toward other people, using in-chat warnings, ending some conversations and, in limited cases, temporarily pausing personal accounts. OpenAI says simply discussing violence (say, for a history lesson or a crime novel) isn't grounds for ending a chat, and Business and Enterprise workspaces aren't covered.",
-          "why_it_matters": "If you write true crime, thrillers or news commentary with ChatGPT, frame your requests clearly as research or fiction so a safety check doesn't interrupt your work.",
-          "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
-          "source": "CNBC",
-          "tag": "Policy",
-          "opportunity": {
-            "video": 2,
-            "social": 5,
-            "community": 3,
+            "community": 4,
             "act_now": false
           }
         }
@@ -77,18 +64,31 @@
       "title": "Tools & Tips for Creators and Small Biz",
       "items": [
         {
-          "headline": "Canva's new AI agent Cora turns one request into a whole matching set of posts, emails and pages",
-          "summary": "Canva began a staged global rollout of Cora, an AI helper that replaces its earlier Canva AI and can build an entire project from one brief, for example turning a product photo into social posts, a landing page and an email campaign that all match. Everything it makes stays editable in Canva, it's coming to Free and Pro users over the next few weeks, and using it counts against your monthly AI allowance.",
-          "why_it_matters": "For a one-person business with no design help, this could turn a full week of making launch graphics into one afternoon of tweaking.",
-          "link": "https://dataphoenix.info/news/canva-cora-creative-agent-rollout",
-          "source": "Data Phoenix",
+          "headline": "Meta's free Edits video app adds a paid plan with more storage and bigger AI limits",
+          "summary": "TechCrunch reports Meta launched 'Edits Plus,' about $4.99 a month for 200GB of cloud storage and higher limits on the app's AI features, plus a new free 'Edits Cloud' tier with 10GB of storage.",
+          "why_it_matters": "If you cut Reels on your phone in Edits, the free version still works; the paid plan mostly matters if you want projects synced across devices or keep hitting the AI usage cap. It puts Edits head to head with CapCut's paid tiers.",
+          "link": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+          "source": "TechCrunch",
+          "tag": "Pricing",
+          "opportunity": {
+            "video": 5,
+            "social": 6,
+            "community": 6,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "Emergent launches an AI 'video ad maker' and social media post drafter for small businesses",
+          "summary": "Emergent's new Video Agent turns a written idea into a finished video ad in four steps (script, characters, scenes, final cut), asking for your OK at each stage. Its Social Media Manager drafts matching posts for Instagram, Facebook, LinkedIn, YouTube and X using your business details.",
+          "why_it_matters": "For a small business with no marketing team, this is a low-effort way to test AI-made ads. Treat the output as a first draft and keep your own face and voice in the mix so it doesn't feel generic.",
+          "link": "https://www.marketminute.com/article/bizwire-2026-12-8-emergent-launches-ai-video-agent-and-social-media-manager-giving-smbs-an-ai-marketing-team-to-build-and-grow-autonomous-businesses",
+          "source": "Business Wire (via MarketMinute)",
           "tag": "Product Update",
           "opportunity": {
-            "video": 7,
-            "social": 6,
-            "community": 8,
-            "act_now": false,
-            "angle": "I gave Canva's new AI one product photo and asked for a whole launch. Here's what came back"
+            "video": 5,
+            "social": 4,
+            "community": 6,
+            "act_now": false
           }
         }
       ]
@@ -96,24 +96,7 @@
     {
       "id": "content-social",
       "title": "Content & Social Media Pulse",
-      "items": [
-        {
-          "headline": "YouTube is rolling out dynamic thumbnails, so one video can show different covers to different viewers",
-          "summary": "YouTube CEO Neal Mohan announced that creators can now upload up to three thumbnails per video, and YouTube will pick which one each type of viewer sees, so first-time visitors and longtime subscribers might see different covers. It works on new and existing long videos and past livestreams (not Shorts or live streams in progress), shows up on the Home feed and Watch Next, and is reaching channels gradually.",
-          "why_it_matters": "Instead of guessing which thumbnail wins, you can give YouTube a few options and let it match the right one to new viewers versus your regulars.",
-          "link": "https://www.androidheadlines.com/2026/12/youtube-dynamic-thumbnails-rollout-creators.html",
-          "source": "Android Headlines",
-          "tag": "Platform Change",
-          "opportunity": {
-            "video": 9,
-            "social": 8,
-            "community": 8,
-            "act_now": true,
-            "action_note": "Check YouTube Studio for the dynamic thumbnails option this week and add two extra thumbnails to your next upload and one recent livestream replay so you have real results to report before the holiday slowdown.",
-            "angle": "YouTube now shows new viewers and subscribers different thumbnails. Here's how I set up all three"
-          }
-        }
-      ]
+      "items": []
     }
   ]
 }
