@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-12T03:09:56-10:00",
-  "generated_label": "Saturday, December 12 · 3:09 AM HST",
+  "generated_at_iso": "2026-12-13T03:09:46-10:00",
+  "generated_label": "Sunday, December 13 · 3:09 AM HST",
   "edition": "morning",
   "categories": [
     {
@@ -8,32 +8,16 @@
       "title": "Claude & Anthropic",
       "items": [
         {
-          "headline": "Claude Cowork's Dispatch feature is retired, so save your old Dispatch chats and tasks now",
-          "summary": "Anthropic has switched off Dispatch, the Claude Cowork feature that let you message Claude and run scheduled tasks on your own computer. Its messages and scheduled tasks no longer work, and your Dispatch memory, chats and task list do not move over on their own.",
-          "why_it_matters": "If you used Dispatch for recurring chores, those tasks have quietly stopped; you have at least 30 days to export your data from Settings > Desktop app and rebuild the tasks in Cowork in the cloud, which you can now start and check from your phone.",
-          "link": "https://claude.com/changelog/dispatch-is-now-retired",
-          "source": "Claude Changelog",
+          "headline": "Claude Duet, the assistant that works ahead for you, now shows up on your car's CarPlay screen",
+          "summary": "Anthropic's Claude Duet app now supports Apple CarPlay in its latest App Store version, so there are now two Claude apps on the dashboard: the regular Claude app for voice chats, and Duet, which takes on tasks and keeps working on them after you close it. There's no 'Hey Claude' wake word, so you tap the app on the car screen to start.",
+          "why_it_matters": "If you already use Duet to check your email and calendar, your drive can become time to review what it prepped instead of time to type out new requests.",
+          "link": "https://www.iphonote.com/actu/391283/carplay-claude-duet-agent-ia",
+          "source": "iPhonote",
           "tag": "Product Update",
           "opportunity": {
             "video": 5,
-            "social": 4,
-            "community": 7,
-            "act_now": true,
-            "action_note": "Open Claude Desktop, go to Settings > Desktop app and export your Dispatch memory, chats and task list this week, then recreate any scheduled tasks in Cowork in the cloud before the export window closes.",
-            "angle": "Dispatch is gone. Here's how to save your stuff and move your scheduled tasks in five minutes"
-          }
-        },
-        {
-          "headline": "Claude's status page now shows uptime based on how many requests actually worked",
-          "summary": "Anthropic changed its status page so uptime is now measured by the share of requests that succeed, shown separately for the Claude app, Claude Code, and each family of models developers use.",
-          "why_it_matters": "When Claude feels slow or broken, the status page is now a more honest place to check whether it's you or them, and you can see if just one piece (like Claude Code) is having trouble.",
-          "link": "https://claude.com/changelog/status-page-uptime-from-requests",
-          "source": "Claude Changelog",
-          "tag": "Product Update",
-          "opportunity": {
-            "video": 1,
-            "social": 3,
-            "community": 4,
+            "social": 6,
+            "community": 5,
             "act_now": false
           }
         }
@@ -44,31 +28,31 @@
       "title": "Wider AI World",
       "items": [
         {
-          "headline": "Microsoft Copilot users with personal accounts must sign in to the new app by December 31 or lose old chats",
-          "summary": "Microsoft is moving personal Copilot users to an updated app, and any chats that haven't moved over by December 31, 2026 can't be transferred afterward. You need to sign in with the same Microsoft, Google or Apple login you used before.",
-          "why_it_matters": "If you or your team ever saved useful prompts, drafts or research in Copilot with a personal account, open the app and sign in before the new year so that history doesn't disappear.",
-          "link": "https://support.microsoft.com/microsoft-365-copilot/learning/changes-microsoft-copilot-app",
-          "source": "Microsoft Support",
-          "tag": "Deadline",
+          "headline": "OpenAI's new GPT-6.3 Astra is rolling out in ChatGPT, and it can understand audio and video directly",
+          "summary": "OpenAI released GPT-6.3 Astra, its new top model, to paid ChatGPT plans (Plus, Pro, Business, Edu and Enterprise) and to developers. It can take in sound and video natively, can keep working on one long task for hours, and OpenAI says Plus, Pro and Business users get about three times the usage they had before, at the same price.",
+          "why_it_matters": "If you pay for ChatGPT, you'll likely see a smarter default model and fewer 'you've hit your limit' messages, so it's a good week to retest anything that used to fail, like summarizing a video clip.",
+          "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+          "source": "9to5Mac",
+          "tag": "Product Update",
           "opportunity": {
-            "video": 2,
-            "social": 5,
-            "community": 7,
+            "video": 5,
+            "social": 7,
+            "community": 5,
             "act_now": false,
-            "angle": "Using Copilot on a personal account? You've got until Dec 31 to save your chats"
+            "angle": "ChatGPT just got a new brain. Here's what changes if you're paying $20 a month"
           }
         },
         {
-          "headline": "Instinct, the text-message AI assistant, now works in Google Messages and can order DoorDash for you",
-          "summary": "Instinct, a free AI assistant you talk to by text message, is now live in US Google Messages with nothing to download, and it can place DoorDash orders and handle Fandango tickets after you link your account. It is also getting its own standalone app.",
-          "why_it_matters": "It's a peek at where everyday AI is heading, with assistants that run errands from a plain text thread, but think carefully before linking payment-connected accounts to any new AI service.",
-          "link": "https://androidauthority.com/google-messages-adds-instinct-ai-assistant-3745107",
+          "headline": "Google's free AI checker can now read 'content credentials' to show if a photo, video or audio clip was made or edited with AI",
+          "summary": "Google's SynthID Detector now checks uploads for C2PA Content Credentials (a kind of signed digital receipt attached to a file that records how it was made) alongside Google's own invisible AI watermarks. Clips made with partner tools, now including AI avatar maker HeyGen, can be flagged too.",
+          "why_it_matters": "When a client or follower sends you a too-good-to-be-true image or clip, you have one more free place to check it, though a missing label still doesn't prove something is real.",
+          "link": "https://androidauthority.com/google-synthid-detector-c2pa-update-3745435",
           "source": "Android Authority",
           "tag": "Product Update",
           "opportunity": {
-            "video": 3,
+            "video": 4,
             "social": 5,
-            "community": 4,
+            "community": 6,
             "act_now": false
           }
         }
@@ -79,18 +63,17 @@
       "title": "Tools & Tips for Creators and Small Biz",
       "items": [
         {
-          "headline": "YouTube is testing a chat-style AI editor that builds a first cut of your Shorts from your clips",
-          "summary": "Selected creators in about 14 countries, including the US and Canada, can now try 'Help me edit' in the YouTube Create app: you type what you want and it arranges your clips, adds a title and picks music. You can still jump into the timeline and fix things by hand.",
-          "why_it_matters": "For busy solo creators, this could turn a pile of phone clips into a postable Short in minutes, and it only uses your real footage rather than making up AI visuals.",
-          "link": "https://techbriefly.com/2026/12/11/youtube-tests-conversational-ai-tools-for-video-editing/",
-          "source": "TechBriefly",
+          "headline": "Google launches two new AI transcription models that handle up to 8-hour recordings with word-by-word timestamps",
+          "summary": "Google released Gemini Transcribe 1, for recorded audio up to eight hours long, and Gemini Transcribe Live 1, for real-time speech in dozens of languages. You can try them in the free Google AI Studio website, and they're built for things like more accurate captions and transcripts.",
+          "why_it_matters": "Better transcription means cleaner captions, show notes and blog posts from your videos and podcasts, and the tools you already use will likely start running on models like these.",
+          "link": "https://www.digitaltrends.com/home-theater/gooogles-new-transcription-ai-models-will-make-sure-gemini-hears-you-right-and-youtubes-captions-arent-a-mess/",
+          "source": "Digital Trends",
           "tag": "Product Update",
           "opportunity": {
-            "video": 7,
-            "social": 6,
-            "community": 6,
-            "act_now": false,
-            "angle": "YouTube's new AI editor makes your Short for you. Is it better than doing it yourself?"
+            "video": 5,
+            "social": 4,
+            "community": 5,
+            "act_now": false
           }
         }
       ]
@@ -100,17 +83,18 @@
       "title": "Content & Social Media Pulse",
       "items": [
         {
-          "headline": "Instagram Live gets paid virtual gifts and affiliate links, starting in Brazil",
-          "summary": "Meta launched a package of Instagram Live features in Brazil first: viewers can buy 'Stars' and send themed gifts during a broadcast, and creators can add affiliate links to their Lives and earn commissions.",
-          "why_it_matters": "Brazil is often where Instagram tests money features before wider launches, so if you go live on Instagram, tips and affiliate links during streams may be headed your way.",
-          "link": "https://canaltech.com.br/apps/coxinha-brigadeiro-e-capivara-instagram-ganha-presentes-brasileiros-nas-lives/",
-          "source": "Canaltech",
+          "headline": "YouTube is testing a 'React live' button that lets other creators stream reactions on top of your long videos",
+          "summary": "In a limited test, some creators see a 'React live' option in the Share menu that starts a livestream with your video playing alongside their reaction. Eligible videos are opted in by default, you can turn it off in YouTube Studio, and reports say the original creator doesn't get a share of the reactor's earnings.",
+          "why_it_matters": "Reaction streams can bring you new viewers, but if you'd rather not have your videos used that way, it's worth knowing where the off switch is in Studio.",
+          "link": "https://www.socialsamosa.com/industry-updates/youtube-live-reaction-feature-long-form-videos-12877787",
+          "source": "Social Samosa",
           "tag": "Platform Change",
           "opportunity": {
-            "video": 3,
-            "social": 5,
-            "community": 4,
-            "act_now": false
+            "video": 6,
+            "social": 7,
+            "community": 6,
+            "act_now": false,
+            "angle": "Other creators can now go live reacting to your videos. Should you let them?"
           }
         }
       ]

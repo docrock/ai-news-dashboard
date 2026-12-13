@@ -1,0 +1,119 @@
+{
+  "generated_at_iso": "2026-12-12T03:09:56-10:00",
+  "generated_label": "Saturday, December 12 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "Claude Cowork's Dispatch feature is retired, so save your old Dispatch chats and tasks now",
+          "summary": "Anthropic has switched off Dispatch, the Claude Cowork feature that let you message Claude and run scheduled tasks on your own computer. Its messages and scheduled tasks no longer work, and your Dispatch memory, chats and task list do not move over on their own.",
+          "why_it_matters": "If you used Dispatch for recurring chores, those tasks have quietly stopped; you have at least 30 days to export your data from Settings > Desktop app and rebuild the tasks in Cowork in the cloud, which you can now start and check from your phone.",
+          "link": "https://claude.com/changelog/dispatch-is-now-retired",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 5,
+            "social": 4,
+            "community": 7,
+            "act_now": true,
+            "action_note": "Open Claude Desktop, go to Settings > Desktop app and export your Dispatch memory, chats and task list this week, then recreate any scheduled tasks in Cowork in the cloud before the export window closes.",
+            "angle": "Dispatch is gone. Here's how to save your stuff and move your scheduled tasks in five minutes"
+          }
+        },
+        {
+          "headline": "Claude's status page now shows uptime based on how many requests actually worked",
+          "summary": "Anthropic changed its status page so uptime is now measured by the share of requests that succeed, shown separately for the Claude app, Claude Code, and each family of models developers use.",
+          "why_it_matters": "When Claude feels slow or broken, the status page is now a more honest place to check whether it's you or them, and you can see if just one piece (like Claude Code) is having trouble.",
+          "link": "https://claude.com/changelog/status-page-uptime-from-requests",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 1,
+            "social": 3,
+            "community": 4,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "Microsoft Copilot users with personal accounts must sign in to the new app by December 31 or lose old chats",
+          "summary": "Microsoft is moving personal Copilot users to an updated app, and any chats that haven't moved over by December 31, 2026 can't be transferred afterward. You need to sign in with the same Microsoft, Google or Apple login you used before.",
+          "why_it_matters": "If you or your team ever saved useful prompts, drafts or research in Copilot with a personal account, open the app and sign in before the new year so that history doesn't disappear.",
+          "link": "https://support.microsoft.com/microsoft-365-copilot/learning/changes-microsoft-copilot-app",
+          "source": "Microsoft Support",
+          "tag": "Deadline",
+          "opportunity": {
+            "video": 2,
+            "social": 5,
+            "community": 7,
+            "act_now": false,
+            "angle": "Using Copilot on a personal account? You've got until Dec 31 to save your chats"
+          }
+        },
+        {
+          "headline": "Instinct, the text-message AI assistant, now works in Google Messages and can order DoorDash for you",
+          "summary": "Instinct, a free AI assistant you talk to by text message, is now live in US Google Messages with nothing to download, and it can place DoorDash orders and handle Fandango tickets after you link your account. It is also getting its own standalone app.",
+          "why_it_matters": "It's a peek at where everyday AI is heading, with assistants that run errands from a plain text thread, but think carefully before linking payment-connected accounts to any new AI service.",
+          "link": "https://androidauthority.com/google-messages-adds-instinct-ai-assistant-3745107",
+          "source": "Android Authority",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 3,
+            "social": 5,
+            "community": 4,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": [
+        {
+          "headline": "YouTube is testing a chat-style AI editor that builds a first cut of your Shorts from your clips",
+          "summary": "Selected creators in about 14 countries, including the US and Canada, can now try 'Help me edit' in the YouTube Create app: you type what you want and it arranges your clips, adds a title and picks music. You can still jump into the timeline and fix things by hand.",
+          "why_it_matters": "For busy solo creators, this could turn a pile of phone clips into a postable Short in minutes, and it only uses your real footage rather than making up AI visuals.",
+          "link": "https://techbriefly.com/2026/12/11/youtube-tests-conversational-ai-tools-for-video-editing/",
+          "source": "TechBriefly",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 7,
+            "social": 6,
+            "community": 6,
+            "act_now": false,
+            "angle": "YouTube's new AI editor makes your Short for you. Is it better than doing it yourself?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": [
+        {
+          "headline": "Instagram Live gets paid virtual gifts and affiliate links, starting in Brazil",
+          "summary": "Meta launched a package of Instagram Live features in Brazil first: viewers can buy 'Stars' and send themed gifts during a broadcast, and creators can add affiliate links to their Lives and earn commissions.",
+          "why_it_matters": "Brazil is often where Instagram tests money features before wider launches, so if you go live on Instagram, tips and affiliate links during streams may be headed your way.",
+          "link": "https://canaltech.com.br/apps/coxinha-brigadeiro-e-capivara-instagram-ganha-presentes-brasileiros-nas-lives/",
+          "source": "Canaltech",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 3,
+            "social": 5,
+            "community": 4,
+            "act_now": false
+          }
+        }
+      ]
+    }
+  ]
+}
