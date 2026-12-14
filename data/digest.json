@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-13T03:09:46-10:00",
-  "generated_label": "Sunday, December 13 · 3:09 AM HST",
+  "generated_at_iso": "2026-12-14T03:09:35-10:00",
+  "generated_label": "Monday, December 14 · 3:09 AM HST",
   "edition": "morning",
   "categories": [
     {
@@ -8,17 +8,33 @@
       "title": "Claude & Anthropic",
       "items": [
         {
-          "headline": "Claude Duet, the assistant that works ahead for you, now shows up on your car's CarPlay screen",
-          "summary": "Anthropic's Claude Duet app now supports Apple CarPlay in its latest App Store version, so there are now two Claude apps on the dashboard: the regular Claude app for voice chats, and Duet, which takes on tasks and keeps working on them after you close it. There's no 'Hey Claude' wake word, so you tap the app on the car screen to start.",
-          "why_it_matters": "If you already use Duet to check your email and calendar, your drive can become time to review what it prepped instead of time to type out new requests.",
-          "link": "https://www.iphonote.com/actu/391283/carplay-claude-duet-agent-ia",
-          "source": "iPhonote",
+          "headline": "The old standalone Claude Design website closes today, so move or download any projects still sitting there",
+          "summary": "Claude Design, Anthropic's tool for making mockups, slides and visual designs, now lives inside the regular Claude app on every plan, and the separate site at claude.ai/design closes on December 14. Project owners can click 'Move to Claude' or download a ZIP of their files, but chats and comments don't come along either way.",
+          "why_it_matters": "If you made thumbnails, slide decks or landing-page mockups in the old Design site, today is the day to save them, and going forward you'll find the same tool right inside Claude.",
+          "link": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+          "source": "Claude Changelog",
           "tag": "Product Update",
           "opportunity": {
-            "video": 5,
-            "social": 6,
-            "community": 5,
-            "act_now": false
+            "video": 4,
+            "social": 4,
+            "community": 6,
+            "act_now": true,
+            "action_note": "Open claude.ai/design today and use 'Move to Claude' or download a ZIP for any project you want to keep, because the standalone site closes December 14."
+          }
+        },
+        {
+          "headline": "TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+          "summary": "TIME picked Dario Amodei, who co-founded Anthropic (the company behind Claude) in 2021, as its 2026 Person of the Year, saying the choice recognizes the person with the most influence on the year's events, for better or worse. The cover story is built on two long interviews with him.",
+          "why_it_matters": "It's a sign that AI has moved from a tech-world topic to a mainstream one, so expect more clients, family and followers asking you what Claude is and whether they should be using it.",
+          "link": "https://abc7news.com/story/anthropic-ceo-san-francisco-native-dario-amodei-named-times-2026-person-year/20142185/",
+          "source": "ABC7 News",
+          "tag": "News",
+          "opportunity": {
+            "video": 3,
+            "social": 7,
+            "community": 4,
+            "act_now": false,
+            "angle": "The guy behind the AI I use every day just made the cover of TIME. Here's why that matters to you"
           }
         }
       ]
@@ -26,53 +42,23 @@
     {
       "id": "ai-industry",
       "title": "Wider AI World",
-      "items": [
-        {
-          "headline": "OpenAI's new GPT-6.3 Astra is rolling out in ChatGPT, and it can understand audio and video directly",
-          "summary": "OpenAI released GPT-6.3 Astra, its new top model, to paid ChatGPT plans (Plus, Pro, Business, Edu and Enterprise) and to developers. It can take in sound and video natively, can keep working on one long task for hours, and OpenAI says Plus, Pro and Business users get about three times the usage they had before, at the same price.",
-          "why_it_matters": "If you pay for ChatGPT, you'll likely see a smarter default model and fewer 'you've hit your limit' messages, so it's a good week to retest anything that used to fail, like summarizing a video clip.",
-          "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
-          "source": "9to5Mac",
-          "tag": "Product Update",
-          "opportunity": {
-            "video": 5,
-            "social": 7,
-            "community": 5,
-            "act_now": false,
-            "angle": "ChatGPT just got a new brain. Here's what changes if you're paying $20 a month"
-          }
-        },
-        {
-          "headline": "Google's free AI checker can now read 'content credentials' to show if a photo, video or audio clip was made or edited with AI",
-          "summary": "Google's SynthID Detector now checks uploads for C2PA Content Credentials (a kind of signed digital receipt attached to a file that records how it was made) alongside Google's own invisible AI watermarks. Clips made with partner tools, now including AI avatar maker HeyGen, can be flagged too.",
-          "why_it_matters": "When a client or follower sends you a too-good-to-be-true image or clip, you have one more free place to check it, though a missing label still doesn't prove something is real.",
-          "link": "https://androidauthority.com/google-synthid-detector-c2pa-update-3745435",
-          "source": "Android Authority",
-          "tag": "Product Update",
-          "opportunity": {
-            "video": 4,
-            "social": 5,
-            "community": 6,
-            "act_now": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "id": "creator-tools",
       "title": "Tools & Tips for Creators and Small Biz",
       "items": [
         {
-          "headline": "Google launches two new AI transcription models that handle up to 8-hour recordings with word-by-word timestamps",
-          "summary": "Google released Gemini Transcribe 1, for recorded audio up to eight hours long, and Gemini Transcribe Live 1, for real-time speech in dozens of languages. You can try them in the free Google AI Studio website, and they're built for things like more accurate captions and transcripts.",
-          "why_it_matters": "Better transcription means cleaner captions, show notes and blog posts from your videos and podcasts, and the tools you already use will likely start running on models like these.",
-          "link": "https://www.digitaltrends.com/home-theater/gooogles-new-transcription-ai-models-will-make-sure-gemini-hears-you-right-and-youtubes-captions-arent-a-mess/",
-          "source": "Digital Trends",
+          "headline": "Google's Gemini app can now work with GoDaddy, Read AI, Any.do and more, with Apple Health 'coming soon'",
+          "summary": "Google added seven new connected apps to Gemini starting December 10, including GoDaddy, Hublocal, Read AI, Any.do, Calm, Realtor.com and Cost Plus Drugs, bringing the total to more than 70. You turn them on in Gemini's settings or pull one into a chat by typing @ and the app's name; an Apple Health link was announced but has no date yet.",
+          "why_it_matters": "If your website lives on GoDaddy or you track tasks in Any.do, you can now ask Gemini to help with those chores in plain English instead of hopping between apps.",
+          "link": "https://www.iphoneincanada.ca/2026/12/11/gemini-connected-apps-apple-health/",
+          "source": "iPhone in Canada",
           "tag": "Product Update",
           "opportunity": {
-            "video": 5,
+            "video": 4,
             "social": 4,
-            "community": 5,
+            "community": 6,
             "act_now": false
           }
         }
@@ -81,23 +67,7 @@
     {
       "id": "content-social",
       "title": "Content & Social Media Pulse",
-      "items": [
-        {
-          "headline": "YouTube is testing a 'React live' button that lets other creators stream reactions on top of your long videos",
-          "summary": "In a limited test, some creators see a 'React live' option in the Share menu that starts a livestream with your video playing alongside their reaction. Eligible videos are opted in by default, you can turn it off in YouTube Studio, and reports say the original creator doesn't get a share of the reactor's earnings.",
-          "why_it_matters": "Reaction streams can bring you new viewers, but if you'd rather not have your videos used that way, it's worth knowing where the off switch is in Studio.",
-          "link": "https://www.socialsamosa.com/industry-updates/youtube-live-reaction-feature-long-form-videos-12877787",
-          "source": "Social Samosa",
-          "tag": "Platform Change",
-          "opportunity": {
-            "video": 6,
-            "social": 7,
-            "community": 6,
-            "act_now": false,
-            "angle": "Other creators can now go live reacting to your videos. Should you let them?"
-          }
-        }
-      ]
+      "items": []
     }
   ]
 }
