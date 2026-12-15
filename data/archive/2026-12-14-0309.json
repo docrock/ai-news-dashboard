@@ -1,0 +1,73 @@
+{
+  "generated_at_iso": "2026-12-14T03:09:35-10:00",
+  "generated_label": "Monday, December 14 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "The old standalone Claude Design website closes today, so move or download any projects still sitting there",
+          "summary": "Claude Design, Anthropic's tool for making mockups, slides and visual designs, now lives inside the regular Claude app on every plan, and the separate site at claude.ai/design closes on December 14. Project owners can click 'Move to Claude' or download a ZIP of their files, but chats and comments don't come along either way.",
+          "why_it_matters": "If you made thumbnails, slide decks or landing-page mockups in the old Design site, today is the day to save them, and going forward you'll find the same tool right inside Claude.",
+          "link": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 4,
+            "social": 4,
+            "community": 6,
+            "act_now": true,
+            "action_note": "Open claude.ai/design today and use 'Move to Claude' or download a ZIP for any project you want to keep, because the standalone site closes December 14."
+          }
+        },
+        {
+          "headline": "TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+          "summary": "TIME picked Dario Amodei, who co-founded Anthropic (the company behind Claude) in 2021, as its 2026 Person of the Year, saying the choice recognizes the person with the most influence on the year's events, for better or worse. The cover story is built on two long interviews with him.",
+          "why_it_matters": "It's a sign that AI has moved from a tech-world topic to a mainstream one, so expect more clients, family and followers asking you what Claude is and whether they should be using it.",
+          "link": "https://abc7news.com/story/anthropic-ceo-san-francisco-native-dario-amodei-named-times-2026-person-year/20142185/",
+          "source": "ABC7 News",
+          "tag": "News",
+          "opportunity": {
+            "video": 3,
+            "social": 7,
+            "community": 4,
+            "act_now": false,
+            "angle": "The guy behind the AI I use every day just made the cover of TIME. Here's why that matters to you"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": []
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": [
+        {
+          "headline": "Google's Gemini app can now work with GoDaddy, Read AI, Any.do and more, with Apple Health 'coming soon'",
+          "summary": "Google added seven new connected apps to Gemini starting December 10, including GoDaddy, Hublocal, Read AI, Any.do, Calm, Realtor.com and Cost Plus Drugs, bringing the total to more than 70. You turn them on in Gemini's settings or pull one into a chat by typing @ and the app's name; an Apple Health link was announced but has no date yet.",
+          "why_it_matters": "If your website lives on GoDaddy or you track tasks in Any.do, you can now ask Gemini to help with those chores in plain English instead of hopping between apps.",
+          "link": "https://www.iphoneincanada.ca/2026/12/11/gemini-connected-apps-apple-health/",
+          "source": "iPhone in Canada",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 4,
+            "social": 4,
+            "community": 6,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": []
+    }
+  ]
+}

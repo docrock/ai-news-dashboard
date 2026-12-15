@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-14T03:09:35-10:00",
-  "generated_label": "Monday, December 14 · 3:09 AM HST",
+  "generated_at_iso": "2026-12-15T03:09:24-10:00",
+  "generated_label": "Tuesday, December 15 · 3:09 AM HST",
   "edition": "morning",
   "categories": [
     {
@@ -8,33 +8,34 @@
       "title": "Claude & Anthropic",
       "items": [
         {
-          "headline": "The old standalone Claude Design website closes today, so move or download any projects still sitting there",
-          "summary": "Claude Design, Anthropic's tool for making mockups, slides and visual designs, now lives inside the regular Claude app on every plan, and the separate site at claude.ai/design closes on December 14. Project owners can click 'Move to Claude' or download a ZIP of their files, but chats and comments don't come along either way.",
-          "why_it_matters": "If you made thumbnails, slide decks or landing-page mockups in the old Design site, today is the day to save them, and going forward you'll find the same tool right inside Claude.",
-          "link": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+          "headline": "Claude can now build you a personal Home Screen widget on your phone, just by asking",
+          "summary": "In a beta that started December 14, Pro, Max and Ultra subscribers can ask Claude in a chat to make a widget for their iPhone, iPad or Android Home Screen. Once you allow access, the widget can pull from a connected app or the web and ask Claude for fresh info even when the app is closed.",
+          "why_it_matters": "You could put a glanceable tile on your phone for things like today's to-dos, upload reminders or a sales tally without learning any app-building, though each refresh counts against your Claude usage.",
+          "link": "https://claude.com/changelog/home-screen-widgets-from-claude",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 7,
+            "social": 6,
+            "community": 7,
+            "act_now": true,
+            "action_note": "Update the Claude app on your phone and ask it to build a Home Screen widget for your upload schedule this week, so you can demo it on Saturday's Zoom while it's brand new.",
+            "angle": "I asked Claude to build me a phone widget and it actually worked. Here's how you do it"
+          }
+        },
+        {
+          "headline": "You can finally move old Claude chats into a project",
+          "summary": "Pro, Max and Ultra users can now open a chat's menu, pick 'Move to project,' and file it into one of their private projects (a project is a workspace where Claude remembers your files and instructions). It's in beta, and the move can't be undone.",
+          "why_it_matters": "If your Claude sidebar is a pile of random chats, you can now sort the good ones into folders like 'YouTube scripts' or 'client emails' so Claude has the right background when you pick them back up.",
+          "link": "https://claude.com/changelog/move-chats-into-projects",
           "source": "Claude Changelog",
           "tag": "Product Update",
           "opportunity": {
             "video": 4,
             "social": 4,
-            "community": 6,
-            "act_now": true,
-            "action_note": "Open claude.ai/design today and use 'Move to Claude' or download a ZIP for any project you want to keep, because the standalone site closes December 14."
-          }
-        },
-        {
-          "headline": "TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year",
-          "summary": "TIME picked Dario Amodei, who co-founded Anthropic (the company behind Claude) in 2021, as its 2026 Person of the Year, saying the choice recognizes the person with the most influence on the year's events, for better or worse. The cover story is built on two long interviews with him.",
-          "why_it_matters": "It's a sign that AI has moved from a tech-world topic to a mainstream one, so expect more clients, family and followers asking you what Claude is and whether they should be using it.",
-          "link": "https://abc7news.com/story/anthropic-ceo-san-francisco-native-dario-amodei-named-times-2026-person-year/20142185/",
-          "source": "ABC7 News",
-          "tag": "News",
-          "opportunity": {
-            "video": 3,
-            "social": 7,
-            "community": 4,
+            "community": 7,
             "act_now": false,
-            "angle": "The guy behind the AI I use every day just made the cover of TIME. Here's why that matters to you"
+            "angle": "Clean up your messy Claude sidebar in 10 minutes"
           }
         }
       ]
@@ -42,32 +43,48 @@
     {
       "id": "ai-industry",
       "title": "Wider AI World",
-      "items": []
-    },
-    {
-      "id": "creator-tools",
-      "title": "Tools & Tips for Creators and Small Biz",
       "items": [
         {
-          "headline": "Google's Gemini app can now work with GoDaddy, Read AI, Any.do and more, with Apple Health 'coming soon'",
-          "summary": "Google added seven new connected apps to Gemini starting December 10, including GoDaddy, Hublocal, Read AI, Any.do, Calm, Realtor.com and Cost Plus Drugs, bringing the total to more than 70. You turn them on in Gemini's settings or pull one into a chat by typing @ and the app's name; an Apple Health link was announced but has no date yet.",
-          "why_it_matters": "If your website lives on GoDaddy or you track tasks in Any.do, you can now ask Gemini to help with those chores in plain English instead of hopping between apps.",
-          "link": "https://www.iphoneincanada.ca/2026/12/11/gemini-connected-apps-apple-health/",
-          "source": "iPhone in Canada",
+          "headline": "Google launches a free, always-on Gemini agent that can nudge you, shop for you and work across Gmail and Calendar",
+          "summary": "On December 14 Google rolled out a new 'Gemini agent' tab in the Gemini app: one ongoing conversation that pulls from Gmail, Calendar, Photos and Drive, speaks up when something seems worth flagging, and in the US can buy things with Google Pay within a budget you set. It's free in the US, Canada, Australia and South Korea, asks before sensitive steps like purchases or sending messages, and comes with an upgraded Gemini Live voice mode.",
+          "why_it_matters": "Google, OpenAI, Meta and Anthropic are all now selling the same idea, an assistant that works ahead for you, so expect clients and followers to ask which one to trust with their email and credit card.",
+          "link": "https://9to5google.com/2026/12/14/gemini-app-agent/",
+          "source": "9to5Google",
           "tag": "Product Update",
           "opportunity": {
-            "video": 4,
-            "social": 4,
-            "community": 6,
-            "act_now": false
+            "video": 5,
+            "social": 7,
+            "community": 5,
+            "act_now": false,
+            "angle": "Google, OpenAI and Claude all want to run your day now. Which one gets your inbox?"
           }
         }
       ]
     },
     {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": []
+    },
+    {
       "id": "content-social",
       "title": "Content & Social Media Pulse",
-      "items": []
+      "items": [
+        {
+          "headline": "Twitch now lets you go live straight from your web browser, with no streaming software",
+          "summary": "Twitch opened a free beta where you open the Stream tab in your Creator Dashboard, allow your camera and mic, and click Go Live, with no OBS or other app needed. It's deliberately basic: one camera, one mic, one shared screen and three fixed scenes, and it's still rolling out, so not every account sees it yet.",
+          "why_it_matters": "It's the easiest possible on-ramp for a nervous first-time streamer, though anyone who wants overlays, multiple cameras or a polished show will still want a dedicated app like Ecamm.",
+          "link": "https://beebom.com/twitch-browser-based-streaming-feature-launched/",
+          "source": "Beebom",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 6,
+            "social": 5,
+            "community": 6,
+            "act_now": false
+          }
+        }
+      ]
     }
   ]
 }
