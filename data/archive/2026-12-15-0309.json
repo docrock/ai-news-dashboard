@@ -1,0 +1,90 @@
+{
+  "generated_at_iso": "2026-12-15T03:09:24-10:00",
+  "generated_label": "Tuesday, December 15 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "Claude can now build you a personal Home Screen widget on your phone, just by asking",
+          "summary": "In a beta that started December 14, Pro, Max and Ultra subscribers can ask Claude in a chat to make a widget for their iPhone, iPad or Android Home Screen. Once you allow access, the widget can pull from a connected app or the web and ask Claude for fresh info even when the app is closed.",
+          "why_it_matters": "You could put a glanceable tile on your phone for things like today's to-dos, upload reminders or a sales tally without learning any app-building, though each refresh counts against your Claude usage.",
+          "link": "https://claude.com/changelog/home-screen-widgets-from-claude",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 7,
+            "social": 6,
+            "community": 7,
+            "act_now": true,
+            "action_note": "Update the Claude app on your phone and ask it to build a Home Screen widget for your upload schedule this week, so you can demo it on Saturday's Zoom while it's brand new.",
+            "angle": "I asked Claude to build me a phone widget and it actually worked. Here's how you do it"
+          }
+        },
+        {
+          "headline": "You can finally move old Claude chats into a project",
+          "summary": "Pro, Max and Ultra users can now open a chat's menu, pick 'Move to project,' and file it into one of their private projects (a project is a workspace where Claude remembers your files and instructions). It's in beta, and the move can't be undone.",
+          "why_it_matters": "If your Claude sidebar is a pile of random chats, you can now sort the good ones into folders like 'YouTube scripts' or 'client emails' so Claude has the right background when you pick them back up.",
+          "link": "https://claude.com/changelog/move-chats-into-projects",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 4,
+            "social": 4,
+            "community": 7,
+            "act_now": false,
+            "angle": "Clean up your messy Claude sidebar in 10 minutes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "Google launches a free, always-on Gemini agent that can nudge you, shop for you and work across Gmail and Calendar",
+          "summary": "On December 14 Google rolled out a new 'Gemini agent' tab in the Gemini app: one ongoing conversation that pulls from Gmail, Calendar, Photos and Drive, speaks up when something seems worth flagging, and in the US can buy things with Google Pay within a budget you set. It's free in the US, Canada, Australia and South Korea, asks before sensitive steps like purchases or sending messages, and comes with an upgraded Gemini Live voice mode.",
+          "why_it_matters": "Google, OpenAI, Meta and Anthropic are all now selling the same idea, an assistant that works ahead for you, so expect clients and followers to ask which one to trust with their email and credit card.",
+          "link": "https://9to5google.com/2026/12/14/gemini-app-agent/",
+          "source": "9to5Google",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 5,
+            "social": 7,
+            "community": 5,
+            "act_now": false,
+            "angle": "Google, OpenAI and Claude all want to run your day now. Which one gets your inbox?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": []
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": [
+        {
+          "headline": "Twitch now lets you go live straight from your web browser, with no streaming software",
+          "summary": "Twitch opened a free beta where you open the Stream tab in your Creator Dashboard, allow your camera and mic, and click Go Live, with no OBS or other app needed. It's deliberately basic: one camera, one mic, one shared screen and three fixed scenes, and it's still rolling out, so not every account sees it yet.",
+          "why_it_matters": "It's the easiest possible on-ramp for a nervous first-time streamer, though anyone who wants overlays, multiple cameras or a polished show will still want a dedicated app like Ecamm.",
+          "link": "https://beebom.com/twitch-browser-based-streaming-feature-launched/",
+          "source": "Beebom",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 6,
+            "social": 5,
+            "community": 6,
+            "act_now": false
+          }
+        }
+      ]
+    }
+  ]
+}
