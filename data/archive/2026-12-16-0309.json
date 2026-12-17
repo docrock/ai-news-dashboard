@@ -1,0 +1,133 @@
+{
+  "generated_at_iso": "2026-12-16T03:09:22-10:00",
+  "generated_label": "Wednesday, December 16 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "You can now just talk out loud with Claude Code instead of typing",
+          "summary": "Claude Code (Anthropic's tool that writes and runs code and automations for you) now has a \"Talk to Claude\" button on web and desktop. You hold a spoken conversation, Claude carries out what you ask and reports back. It's a beta for Pro, Max, Ultra and Team plans.",
+          "why_it_matters": "If typing out instructions is what keeps you from trying Claude Code, you can now describe the little tool or website fix you want the same way you'd explain it to a helper sitting next to you.",
+          "link": "https://claude.com/changelog/voice-conversations-in-claude-code",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 7,
+            "social": 5,
+            "community": 6,
+            "act_now": false,
+            "angle": "I built a tool for my channel without typing a single line, just by talking to Claude"
+          }
+        },
+        {
+          "headline": "Max subscribers can now get a public Claude profile page to show off what they've built",
+          "summary": "Claude profiles, which were only on the top Ultra plan, are now open to Max subscribers in beta. You pick an @username and get a claude.ai/u/ page where you can share the artifacts (the mini apps, pages and tools Claude makes) you choose to publish.",
+          "why_it_matters": "It gives you one shareable link to point people to your Claude-made checklists, calculators or guides, which is handy for showing clients or your audience what you've made.",
+          "link": "https://claude.com/changelog/claude-profiles-on-max-plans",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 4,
+            "social": 4,
+            "community": 5,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "Claude Code's /buddy companion is back, but only until January 3",
+          "summary": "Anthropic brought back /buddy, a playful feature you start by typing /buddy in Claude Code that hatches a little companion character. It works on the desktop, command-line and web versions for Pro, Max and Ultra accounts, and hatching is only open through January 3.",
+          "why_it_matters": "It's a low-stakes, fun way to open Claude Code for the first time over the holidays, but there's nothing you'll miss for your business if you skip it.",
+          "link": "https://claude.com/changelog/buddy-is-now-available-in-claude-code",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 2,
+            "social": 4,
+            "community": 3,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "Anthropic, OpenAI and Meta shut down a fake job-offer scheme that used AI chatbots posing as recruiters",
+          "summary": "Anthropic says a Moscow front company used Claude as a 'back office' for a deceptive operation that lured job seekers abroad into Russian military contracts with fake noncombat job offers. Anthropic banned the accounts, built new detection and shared what it found with other companies and authorities.",
+          "why_it_matters": "It's a reminder that the friendly 'recruiter' messaging you might be a chatbot, so be wary of any offer that asks early for your passport, bank details or a sideloaded app.",
+          "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "source": "Anthropic News",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 2,
+            "social": 4,
+            "community": 3,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "OpenAI's Skydive lets ChatGPT drive your Mac while you just tell it what to do",
+          "summary": "OpenAI launched Skydive, a ChatGPT feature that watches your screen and clicks, types and switches between apps as you talk to it, and OpenAI says it's about 17 times faster than its older computer-control tool. For now it's only in the Mac ChatGPT desktop app for Pro and Business Premium users (not in the EU or UK), with Windows promised later.",
+          "why_it_matters": "This is the 'AI does the clicking for you' idea becoming real, but it's on pricey plans and burns through your usage limits fast, so most small businesses can watch and wait.",
+          "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "source": "TechCrunch",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 5,
+            "social": 7,
+            "community": 4,
+            "act_now": false,
+            "angle": "ChatGPT can now drive your computer by voice. Should you hand it the mouse?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": [
+        {
+          "headline": "Google's Lyria 4 can turn a hummed melody into a full song you can edit track by track",
+          "summary": "Google released Lyria 4, its newest AI music maker, inside a redesigned Google Flow Music app you steer by chatting. You can start from a hummed tune or vocal sample, edit individual parts (stems, like just the drums or just the vocals) and make tracks from 45 seconds up to five minutes; Gemini app access is an early preview for Ultra subscribers.",
+          "why_it_matters": "If you need intro music or a background bed for videos and streams, this could get you a custom track without hiring a composer, though check the usage terms before you put it in monetized videos.",
+          "link": "https://9to5google.com/2026/12/15/lyria-4-music/",
+          "source": "9to5Google",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 6,
+            "social": 5,
+            "community": 6,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": [
+        {
+          "headline": "YouTube now lets every channel use a looping video clip as its banner",
+          "summary": "YouTube added video channel banners for all creators: you pick a clip of at least six seconds from one of your public or unlisted horizontal videos and it loops at the top of your channel page. It shows on desktop and mobile, while TVs still show your regular static banner.",
+          "why_it_matters": "Your channel page is often a new viewer's first impression, and a moving banner showing you in action can sell what your channel is about better than a still image.",
+          "link": "https://www.tubefilter.com/2026/12/15/youtube-dynamic-video-channel-banners/",
+          "source": "Tubefilter",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 6,
+            "social": 5,
+            "community": 7,
+            "act_now": true,
+            "action_note": "Pick a strong six-plus-second clip from a recent Resolve or Ecamm tutorial and set it as your YouTube channel banner in Studio this week, so your channel page shows you in action while the feature is new.",
+            "angle": "I swapped my YouTube banner for a looping video. Here's how to set yours up in two minutes"
+          }
+        }
+      ]
+    }
+  ]
+}
