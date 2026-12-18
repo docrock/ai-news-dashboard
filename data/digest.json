@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-17T03:09:16-10:00",
-  "generated_label": "Thursday, December 17 · 3:09 AM HST",
+  "generated_at_iso": "2026-12-18T03:09:25-10:00",
+  "generated_label": "Friday, December 18 · 3:09 AM HST",
   "edition": "morning",
   "categories": [
     {
@@ -8,31 +8,61 @@
       "title": "Claude & Anthropic",
       "items": [
         {
-          "headline": "You can now log in to Descript, vidIQ, Zapier, Runway and 18 other tools with your Claude account",
-          "summary": "Anthropic launched \"Sign in with Claude\" in beta: supported plugins (add-ons that connect Claude to other apps) now let you sign up or log in using your Claude account instead of making yet another username and password. The launch list includes Descript, vidIQ, Runway, Zapier, WordPress.com, Wix, Evernote and monday.com, with HubSpot coming soon.",
-          "why_it_matters": "Fewer passwords to juggle when you hook Claude up to the video, SEO and automation tools you already use; it only handles the login, so it does not spend your Claude usage or bill you through Claude.",
-          "link": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+          "headline": "Claude can now build real spreadsheets you edit together, and it's free for everyone",
+          "summary": "Claude Sheets is out of beta and rolling out on every plan, including Free. Ask for a budget, tracker or sponsor-rate sheet in any chat and Claude builds a working spreadsheet with tabs and formulas that you, your team and Claude can all edit.",
+          "why_it_matters": "If you've been copying Claude's tables into Google Sheets or Excel by hand, you can now skip that step and keep your numbers, formulas and charts in one place.",
+          "link": "https://claude.com/changelog/claude-sheets-is-generally-available",
           "source": "Claude Changelog",
           "tag": "Product Update",
           "opportunity": {
-            "video": 6,
-            "social": 5,
-            "community": 7,
-            "act_now": false,
-            "angle": "Claude is now your key to Descript and vidIQ, here's how to connect them in two minutes"
+            "video": 8,
+            "social": 6,
+            "community": 8,
+            "act_now": true,
+            "action_note": "Open Claude this week and ask it to build your 2027 content calendar or sponsor-rate sheet in Claude Sheets, so you can test it before your Saturday Zoom.",
+            "angle": "I asked Claude to build my whole 2027 content budget in one chat. Here's what came back"
           }
         },
         {
-          "headline": "Claude for PowerPoint now builds several slides at once, so full decks come back faster",
-          "summary": "The Claude add-in inside PowerPoint now creates multiple slides in parallel instead of one at a time. It also follows the look of the deck or template you start from and picks a chart type that fits your numbers. It works on Pro, Max, Team and Enterprise plans on web, Windows and Mac.",
-          "why_it_matters": "If you build workshop, webinar or client pitch decks, you can get a full on-brand first draft in less time and spend your effort polishing instead of formatting.",
-          "link": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
+          "headline": "Talk instead of type: Claude Desktop can now dictate into any app on your computer",
+          "summary": "A new beta called Quick write lets you hold a key (Right Command on Mac, Right Ctrl on Windows and Linux) and speak, and your words appear wherever your cursor is: an email, a doc, a video description. Claude tidies up your ums and self-corrections unless you switch that off.",
+          "why_it_matters": "For anyone who'd rather talk than type, this turns Claude Desktop into a free dictation tool for emails, captions and show notes on Free, Pro, Max and Ultra plans.",
+          "link": "https://claude.com/changelog/dictate-with-quick-write",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 7,
+            "social": 6,
+            "community": 8,
+            "act_now": false,
+            "angle": "Stop typing your YouTube descriptions. Hold one key and talk"
+          }
+        },
+        {
+          "headline": "Claude Whiteboards leaves beta, so you can brainstorm with Claude on a shared board",
+          "summary": "Claude Whiteboards, a shared board for sticky-note style brainstorming, is now generally available on all plans. Claude can sort everyone's notes by theme, map out a plan, or turn the board into a doc or slide deck. Free users can't share boards by link.",
+          "why_it_matters": "Good for planning a launch or a video series: dump ideas on a board, let Claude group them, then turn the result into an outline you can actually use.",
+          "link": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
           "source": "Claude Changelog",
           "tag": "Product Update",
           "opportunity": {
             "video": 5,
             "social": 4,
             "community": 6,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "Claude Motion, which animates your charts and text, is now official for business plans",
+          "summary": "Claude Motion is out of beta on Team and Enterprise plans. It turns your charts, text, shapes and images into short animations, and because Claude writes them as code you can change any word, number or timing afterward.",
+          "why_it_matters": "If you're on a Team plan, this is a quick way to make animated stats or title cards for videos and presentations without opening an animation app.",
+          "link": "https://claude.com/changelog/claude-motion-is-now-generally-available",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 5,
+            "social": 4,
+            "community": 4,
             "act_now": false
           }
         }
@@ -43,30 +73,16 @@
       "title": "Wider AI World",
       "items": [
         {
-          "headline": "Four US states sue Anthropic, OpenAI, Google, Meta and others to pause the most powerful AI models",
-          "summary": "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire asked a federal court to stop the biggest AI labs from releasing new top-tier models until an independent party confirms they are safe. They want no money, just court-appointed safety monitors and a pause. Anthropic said it supports strong government oversight but disagrees with the lawsuit's claims.",
-          "why_it_matters": "Nothing changes in the tools you use today, but if a judge grants a fast injunction, new model releases from Claude, ChatGPT and Gemini could slow down in 2027, so don't plan your business around a specific upcoming model.",
-          "link": "https://www.nbcnews.com/tech/tech-news/four-states-sue-halt-major-tech-companies-developing-dangerous-ai-rcna614484",
-          "source": "NBC News",
-          "tag": "Policy",
-          "opportunity": {
-            "video": 3,
-            "social": 6,
-            "community": 4,
-            "act_now": false
-          }
-        },
-        {
-          "headline": "ChatGPT is merging its Chat and Work tabs into one, and Plus users are getting it now",
-          "summary": "OpenAI is removing the separate Chat and Work tabs so the heavier-duty Work tools are available in any ChatGPT conversation, rolling out from Pro to Plus and Business this week. ChatGPT and Codex (OpenAI's coding tool) now share one usage allowance, though quick text replies in Instant mode don't count against it.",
-          "why_it_matters": "If you pay for ChatGPT Plus, the screen you're used to is changing, and heavy use of the work tools could eat into one shared limit faster, so keep an eye on your usage meter.",
-          "link": "https://www.digitaltrends.com/computing/chatgpt-is-combining-chat-and-work-so-you-wont-need-to-switch-tabs-anymore/",
-          "source": "Digital Trends",
+          "headline": "ChatGPT can now edit spreadsheets right in the chat, too",
+          "summary": "OpenAI's official release notes say ChatGPT now lets you change cells and formulas directly, or ask ChatGPT to make the edits, for Plus, Pro, Business and Enterprise users. Sheets are view-only on phones for now.",
+          "why_it_matters": "Claude and ChatGPT both shipped spreadsheet editing on the same day, so whichever assistant you already pay for, you can now try it for budgets and trackers without leaving the chat.",
+          "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source": "OpenAI Help Center",
           "tag": "Product Update",
           "opportunity": {
-            "video": 4,
-            "social": 5,
-            "community": 6,
+            "video": 5,
+            "social": 6,
+            "community": 5,
             "act_now": false
           }
         }
@@ -77,32 +93,18 @@
       "title": "Tools & Tips for Creators and Small Biz",
       "items": [
         {
-          "headline": "Adobe adds a single switch to turn off generative AI in Photoshop and Lightroom",
-          "summary": "A new preference, \"Enable generative AI features,\" lets you switch off tools like Generative Fill, Generative Remove and Prompt to Edit in Photoshop 28.1, Lightroom 10.1 and Lightroom Classic 16.1. Helpful non-generative tools like Select Subject and masking keep working, and AI stays on by default.",
-          "why_it_matters": "If a client, publication or contest requires no AI-generated content in your photos, you can now guarantee it with one checkbox instead of hoping you didn't click the wrong tool.",
-          "link": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
-          "source": "Adobe Blog",
+          "headline": "Canva relaunches Dream Lab with 15+ AI models for images, video and audio in one place",
+          "summary": "Canva's Dream Lab now lets you make images from text, turn still photos into short videos, and create music and sound effects, choosing between more than 15 AI models from companies like OpenAI, ByteDance and ElevenLabs. It's available on Canva Free, Pro and Business.",
+          "why_it_matters": "If you already make thumbnails and social graphics in Canva, you can now make B-roll clips and background music in the same place and compare results side by side, though how credits work per plan isn't spelled out yet.",
+          "link": "https://www.analyticsinsight.net/press-release/canva-upgrades-dream-lab-with-15-ai-models-for-image-video-and-audio-creation",
+          "source": "Analytics Insight (Canva press release)",
           "tag": "Product Update",
           "opportunity": {
-            "video": 5,
-            "social": 7,
-            "community": 6,
-            "act_now": false,
-            "angle": "Adobe finally gave you an AI off switch, here's when you should actually flip it"
-          }
-        },
-        {
-          "headline": "Google's Flow can now plan, shoot, score and edit a full 60-second video from one chat",
-          "summary": "Google's Flow video tool got a redesigned AI agent that builds multi-shot videos up to a minute long, adds narration timed to the cuts and a music bed, and lets you swap a single shot without redoing the whole thing. It's in early access for Google AI Ultra subscribers on desktop, with a wider rollout planned for early 2027.",
-          "why_it_matters": "It's a preview of where quick promo and explainer videos are heading, but it's limited to Google's top-priced plan and uses credits per clip, so most small businesses can watch and wait.",
-          "link": "https://www.androidauthority.com/google-flow-agent-multi-shot-videos-3746988/",
-          "source": "Android Authority",
-          "tag": "Product Update",
-          "opportunity": {
-            "video": 6,
+            "video": 7,
             "social": 5,
-            "community": 4,
-            "act_now": false
+            "community": 7,
+            "act_now": false,
+            "angle": "I made a thumbnail, a B-roll clip and an intro sting without leaving Canva"
           }
         }
       ]
@@ -112,19 +114,17 @@
       "title": "Content & Social Media Pulse",
       "items": [
         {
-          "headline": "YouTube Create gets a built-in teleprompter and camera, plus GIFs arrive in mobile comments",
-          "summary": "YouTube CEO Neal Mohan says the free YouTube Create app now has a built-in camera and teleprompter, so you can script, film and edit in one app. GIF replies are also rolling out in comments on mobile across videos, Shorts and Posts. Rollout is staged, so you may not see it yet.",
-          "why_it_matters": "A free teleprompter-to-edit workflow on your phone makes talking-head Shorts much easier for anyone who freezes up on camera or hates memorizing lines.",
-          "link": "https://www.socialmediatoday.com/news/youtube-adds-gifs-in-comments-on-mobile/877177/",
+          "headline": "TikTok adds Autocut highlight videos, a 2026 Recap clip and Close Friends for Stories",
+          "summary": "TikTok added holiday features including Autocut, which builds a highlight video from your photos and clips, a 2026 Recap clip of your uploads, and a Close Friends option so a Story only goes to people you pick.",
+          "why_it_matters": "Autocut is a quick way to turn a year of photos into a shareable recap post, and Close Friends Stories gives you a place for behind-the-scenes content for your most loyal followers.",
+          "link": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/",
           "source": "Social Media Today",
           "tag": "Platform Change",
           "opportunity": {
-            "video": 7,
+            "video": 4,
             "social": 5,
-            "community": 7,
-            "act_now": true,
-            "action_note": "Update the YouTube Create app this week and test the new teleprompter on one Short so you can demo it for the Sandbox at Saturday's Zoom.",
-            "angle": "I filmed a Short with YouTube's free built-in teleprompter, here's how it stacks up"
+            "community": 5,
+            "act_now": false
           }
         }
       ]

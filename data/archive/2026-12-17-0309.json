@@ -1,0 +1,133 @@
+{
+  "generated_at_iso": "2026-12-17T03:09:16-10:00",
+  "generated_label": "Thursday, December 17 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "You can now log in to Descript, vidIQ, Zapier, Runway and 18 other tools with your Claude account",
+          "summary": "Anthropic launched \"Sign in with Claude\" in beta: supported plugins (add-ons that connect Claude to other apps) now let you sign up or log in using your Claude account instead of making yet another username and password. The launch list includes Descript, vidIQ, Runway, Zapier, WordPress.com, Wix, Evernote and monday.com, with HubSpot coming soon.",
+          "why_it_matters": "Fewer passwords to juggle when you hook Claude up to the video, SEO and automation tools you already use; it only handles the login, so it does not spend your Claude usage or bill you through Claude.",
+          "link": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 6,
+            "social": 5,
+            "community": 7,
+            "act_now": false,
+            "angle": "Claude is now your key to Descript and vidIQ, here's how to connect them in two minutes"
+          }
+        },
+        {
+          "headline": "Claude for PowerPoint now builds several slides at once, so full decks come back faster",
+          "summary": "The Claude add-in inside PowerPoint now creates multiple slides in parallel instead of one at a time. It also follows the look of the deck or template you start from and picks a chart type that fits your numbers. It works on Pro, Max, Team and Enterprise plans on web, Windows and Mac.",
+          "why_it_matters": "If you build workshop, webinar or client pitch decks, you can get a full on-brand first draft in less time and spend your effort polishing instead of formatting.",
+          "link": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 5,
+            "social": 4,
+            "community": 6,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "Four US states sue Anthropic, OpenAI, Google, Meta and others to pause the most powerful AI models",
+          "summary": "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire asked a federal court to stop the biggest AI labs from releasing new top-tier models until an independent party confirms they are safe. They want no money, just court-appointed safety monitors and a pause. Anthropic said it supports strong government oversight but disagrees with the lawsuit's claims.",
+          "why_it_matters": "Nothing changes in the tools you use today, but if a judge grants a fast injunction, new model releases from Claude, ChatGPT and Gemini could slow down in 2027, so don't plan your business around a specific upcoming model.",
+          "link": "https://www.nbcnews.com/tech/tech-news/four-states-sue-halt-major-tech-companies-developing-dangerous-ai-rcna614484",
+          "source": "NBC News",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 3,
+            "social": 6,
+            "community": 4,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "ChatGPT is merging its Chat and Work tabs into one, and Plus users are getting it now",
+          "summary": "OpenAI is removing the separate Chat and Work tabs so the heavier-duty Work tools are available in any ChatGPT conversation, rolling out from Pro to Plus and Business this week. ChatGPT and Codex (OpenAI's coding tool) now share one usage allowance, though quick text replies in Instant mode don't count against it.",
+          "why_it_matters": "If you pay for ChatGPT Plus, the screen you're used to is changing, and heavy use of the work tools could eat into one shared limit faster, so keep an eye on your usage meter.",
+          "link": "https://www.digitaltrends.com/computing/chatgpt-is-combining-chat-and-work-so-you-wont-need-to-switch-tabs-anymore/",
+          "source": "Digital Trends",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 4,
+            "social": 5,
+            "community": 6,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": [
+        {
+          "headline": "Adobe adds a single switch to turn off generative AI in Photoshop and Lightroom",
+          "summary": "A new preference, \"Enable generative AI features,\" lets you switch off tools like Generative Fill, Generative Remove and Prompt to Edit in Photoshop 28.1, Lightroom 10.1 and Lightroom Classic 16.1. Helpful non-generative tools like Select Subject and masking keep working, and AI stays on by default.",
+          "why_it_matters": "If a client, publication or contest requires no AI-generated content in your photos, you can now guarantee it with one checkbox instead of hoping you didn't click the wrong tool.",
+          "link": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+          "source": "Adobe Blog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 5,
+            "social": 7,
+            "community": 6,
+            "act_now": false,
+            "angle": "Adobe finally gave you an AI off switch, here's when you should actually flip it"
+          }
+        },
+        {
+          "headline": "Google's Flow can now plan, shoot, score and edit a full 60-second video from one chat",
+          "summary": "Google's Flow video tool got a redesigned AI agent that builds multi-shot videos up to a minute long, adds narration timed to the cuts and a music bed, and lets you swap a single shot without redoing the whole thing. It's in early access for Google AI Ultra subscribers on desktop, with a wider rollout planned for early 2027.",
+          "why_it_matters": "It's a preview of where quick promo and explainer videos are heading, but it's limited to Google's top-priced plan and uses credits per clip, so most small businesses can watch and wait.",
+          "link": "https://www.androidauthority.com/google-flow-agent-multi-shot-videos-3746988/",
+          "source": "Android Authority",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 6,
+            "social": 5,
+            "community": 4,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": [
+        {
+          "headline": "YouTube Create gets a built-in teleprompter and camera, plus GIFs arrive in mobile comments",
+          "summary": "YouTube CEO Neal Mohan says the free YouTube Create app now has a built-in camera and teleprompter, so you can script, film and edit in one app. GIF replies are also rolling out in comments on mobile across videos, Shorts and Posts. Rollout is staged, so you may not see it yet.",
+          "why_it_matters": "A free teleprompter-to-edit workflow on your phone makes talking-head Shorts much easier for anyone who freezes up on camera or hates memorizing lines.",
+          "link": "https://www.socialmediatoday.com/news/youtube-adds-gifs-in-comments-on-mobile/877177/",
+          "source": "Social Media Today",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 7,
+            "social": 5,
+            "community": 7,
+            "act_now": true,
+            "action_note": "Update the YouTube Create app this week and test the new teleprompter on one Short so you can demo it for the Sandbox at Saturday's Zoom.",
+            "angle": "I filmed a Short with YouTube's free built-in teleprompter, here's how it stacks up"
+          }
+        }
+      ]
+    }
+  ]
+}
