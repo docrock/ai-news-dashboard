@@ -1,0 +1,133 @@
+{
+  "generated_at_iso": "2026-12-18T03:09:25-10:00",
+  "generated_label": "Friday, December 18 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "Claude can now build real spreadsheets you edit together, and it's free for everyone",
+          "summary": "Claude Sheets is out of beta and rolling out on every plan, including Free. Ask for a budget, tracker or sponsor-rate sheet in any chat and Claude builds a working spreadsheet with tabs and formulas that you, your team and Claude can all edit.",
+          "why_it_matters": "If you've been copying Claude's tables into Google Sheets or Excel by hand, you can now skip that step and keep your numbers, formulas and charts in one place.",
+          "link": "https://claude.com/changelog/claude-sheets-is-generally-available",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 8,
+            "social": 6,
+            "community": 8,
+            "act_now": true,
+            "action_note": "Open Claude this week and ask it to build your 2027 content calendar or sponsor-rate sheet in Claude Sheets, so you can test it before your Saturday Zoom.",
+            "angle": "I asked Claude to build my whole 2027 content budget in one chat. Here's what came back"
+          }
+        },
+        {
+          "headline": "Talk instead of type: Claude Desktop can now dictate into any app on your computer",
+          "summary": "A new beta called Quick write lets you hold a key (Right Command on Mac, Right Ctrl on Windows and Linux) and speak, and your words appear wherever your cursor is: an email, a doc, a video description. Claude tidies up your ums and self-corrections unless you switch that off.",
+          "why_it_matters": "For anyone who'd rather talk than type, this turns Claude Desktop into a free dictation tool for emails, captions and show notes on Free, Pro, Max and Ultra plans.",
+          "link": "https://claude.com/changelog/dictate-with-quick-write",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 7,
+            "social": 6,
+            "community": 8,
+            "act_now": false,
+            "angle": "Stop typing your YouTube descriptions. Hold one key and talk"
+          }
+        },
+        {
+          "headline": "Claude Whiteboards leaves beta, so you can brainstorm with Claude on a shared board",
+          "summary": "Claude Whiteboards, a shared board for sticky-note style brainstorming, is now generally available on all plans. Claude can sort everyone's notes by theme, map out a plan, or turn the board into a doc or slide deck. Free users can't share boards by link.",
+          "why_it_matters": "Good for planning a launch or a video series: dump ideas on a board, let Claude group them, then turn the result into an outline you can actually use.",
+          "link": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 5,
+            "social": 4,
+            "community": 6,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "Claude Motion, which animates your charts and text, is now official for business plans",
+          "summary": "Claude Motion is out of beta on Team and Enterprise plans. It turns your charts, text, shapes and images into short animations, and because Claude writes them as code you can change any word, number or timing afterward.",
+          "why_it_matters": "If you're on a Team plan, this is a quick way to make animated stats or title cards for videos and presentations without opening an animation app.",
+          "link": "https://claude.com/changelog/claude-motion-is-now-generally-available",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 5,
+            "social": 4,
+            "community": 4,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "ChatGPT can now edit spreadsheets right in the chat, too",
+          "summary": "OpenAI's official release notes say ChatGPT now lets you change cells and formulas directly, or ask ChatGPT to make the edits, for Plus, Pro, Business and Enterprise users. Sheets are view-only on phones for now.",
+          "why_it_matters": "Claude and ChatGPT both shipped spreadsheet editing on the same day, so whichever assistant you already pay for, you can now try it for budgets and trackers without leaving the chat.",
+          "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source": "OpenAI Help Center",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 5,
+            "social": 6,
+            "community": 5,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": [
+        {
+          "headline": "Canva relaunches Dream Lab with 15+ AI models for images, video and audio in one place",
+          "summary": "Canva's Dream Lab now lets you make images from text, turn still photos into short videos, and create music and sound effects, choosing between more than 15 AI models from companies like OpenAI, ByteDance and ElevenLabs. It's available on Canva Free, Pro and Business.",
+          "why_it_matters": "If you already make thumbnails and social graphics in Canva, you can now make B-roll clips and background music in the same place and compare results side by side, though how credits work per plan isn't spelled out yet.",
+          "link": "https://www.analyticsinsight.net/press-release/canva-upgrades-dream-lab-with-15-ai-models-for-image-video-and-audio-creation",
+          "source": "Analytics Insight (Canva press release)",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 7,
+            "social": 5,
+            "community": 7,
+            "act_now": false,
+            "angle": "I made a thumbnail, a B-roll clip and an intro sting without leaving Canva"
+          }
+        }
+      ]
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": [
+        {
+          "headline": "TikTok adds Autocut highlight videos, a 2026 Recap clip and Close Friends for Stories",
+          "summary": "TikTok added holiday features including Autocut, which builds a highlight video from your photos and clips, a 2026 Recap clip of your uploads, and a Close Friends option so a Story only goes to people you pick.",
+          "why_it_matters": "Autocut is a quick way to turn a year of photos into a shareable recap post, and Close Friends Stories gives you a place for behind-the-scenes content for your most loyal followers.",
+          "link": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/",
+          "source": "Social Media Today",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 4,
+            "social": 5,
+            "community": 5,
+            "act_now": false
+          }
+        }
+      ]
+    }
+  ]
+}
