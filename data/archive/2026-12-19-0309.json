@@ -1,0 +1,134 @@
+{
+  "generated_at_iso": "2026-12-19T03:09:56-10:00",
+  "generated_label": "Saturday, December 19 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "Claude can now send files straight to your other apps, and pull files back in",
+          "summary": "Claude can now save a file it made (like a slide deck or spreadsheet) directly into a connected app such as your cloud storage, or grab a file from that app, without you downloading and re-uploading. It's on for Pro, Max and Ultra, still rolling out to Free, and Team and Enterprise owners have to switch it on.",
+          "why_it_matters": "Less shuffling files around: ask Claude for a sponsor deck or a budget and have it land right where you keep your work. Claude asks your OK before sending the first file to each app.",
+          "link": "https://claude.com/changelog/files-now-work-with-connectors",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 6,
+            "social": 5,
+            "community": 7,
+            "act_now": false,
+            "angle": "I had Claude build a deck and drop it in my cloud folder, no downloads needed"
+          }
+        },
+        {
+          "headline": "Claude can now translate a face-to-face conversation out loud on your phone",
+          "summary": "In beta on the Claude iPhone and Android apps for Pro, Max and Ultra plans, two people who speak different languages can share one phone while Claude translates out loud for both of them. It works in all 50 voice mode languages; just ask something like \"Help me talk with someone who speaks French.\"",
+          "why_it_matters": "Handy for travel, a customer who speaks another language, or interviewing a guest for your channel. Anthropic notes Claude can make mistakes, so double-check anything important.",
+          "link": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 7,
+            "social": 7,
+            "community": 8,
+            "act_now": false,
+            "angle": "Can Claude really be your live translator? I tested it on a real conversation"
+          }
+        },
+        {
+          "headline": "Claude's cloud browser can now remember your logins for repeat tasks",
+          "summary": "When Claude does a task in its cloud browser (a web browser it runs for you), you can now tick \"Save for next time\" so it can sign in to that site later. By default each sign-in waits for your approval and passkey, Claude can't see the password, and many banks and single sign-on logins can't be saved. It's a beta for Pro, Max and Ultra individual accounts, rolling out gradually in the US.",
+          "why_it_matters": "If you hand Claude chores on the same sites each week, it can stop asking you to log in every time. Keep the default approval setting unless you're comfortable with \"Always allow\".",
+          "link": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 4,
+            "social": 4,
+            "community": 5,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "Claude Code and Claude Desktop users need to update before February 16 to keep auto mode",
+          "summary": "Anthropic says that starting February 16, 2027, auto mode (where Claude carries out steps without asking you each time) will rely on safety checks run on Anthropic's servers. Anyone on older versions, or running Claude Code from scripts or automations, may lose auto mode or see jobs fail, sometimes without a clear error.",
+          "why_it_matters": "If you use Claude Code or the desktop app's auto mode for your business, a quick update now avoids a confusing breakdown in February.",
+          "link": "https://claude.com/changelog/auto-mode-changes-february-16",
+          "source": "Claude Changelog",
+          "tag": "Deprecation",
+          "opportunity": {
+            "video": 2,
+            "social": 3,
+            "community": 5,
+            "act_now": true,
+            "action_note": "Update Claude Desktop to 19.9903.1 or later and Claude Code to 2.1.345 or later on every machine you use, and update any scripts that run Claude Code, before the February 16 cutoff."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "ChatGPT's voice mode can now see through your camera and your screen while it talks",
+          "summary": "OpenAI's new GPT-Live-1.2 voice model is now the default for ChatGPT Plus, Pro, Business and Enterprise. It can listen, talk and watch your phone's camera or a shared screen at the same time, and adds 15 new voices. Free and Go users get a lighter version without the video features.",
+          "why_it_matters": "You can point your phone at a messy settings menu or a piece of gear and just ask out loud what to do, which is a real help for anyone who learns better by showing than typing.",
+          "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "source": "OpenAI",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 6,
+            "social": 7,
+            "community": 6,
+            "act_now": false,
+            "angle": "ChatGPT can now see my screen while we talk. Here's whether that actually helps"
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": [
+        {
+          "headline": "Meta's new Muse Video 2 makes 30-second AI clips with sound inside Instagram, Edits and WhatsApp",
+          "summary": "Meta released Muse Video 2 and Muse Image 2, AI models that make 4-to-30-second video clips with matching audio and sharper images. They're rolling into Instagram, the Edits video app, WhatsApp and Messenger, including a feature that turns one photo into a styled Story video.",
+          "why_it_matters": "Small businesses can whip up quick promo clips right where they already post, but expect a flood of AI video in feeds, and remember Instagram now expects realistic AI content to be labeled.",
+          "link": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "source": "Meta Newsroom",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 7,
+            "social": 6,
+            "community": 6,
+            "act_now": false,
+            "angle": "I made a 30-second promo with Instagram's new AI video tool. Is it good enough to post?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": [
+        {
+          "headline": "Disney+ is starting to show TikTok creators' fan videos in its app, starting with Avengers content",
+          "summary": "Disney's vertical video feed in the Disney+ app, called Verts, is starting to carry hand-picked, opt-in fan videos from TikTok creators, beginning with videos celebrating the upcoming Avengers: Doomsday. Disney also runs an invite-only Creator Ambassador program alongside it.",
+          "why_it_matters": "It's a sign that short-form creator videos are now being treated like TV content, and that fan-content niches can earn distribution beyond the original app.",
+          "link": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+          "source": "TechCrunch",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 3,
+            "social": 5,
+            "community": 4,
+            "act_now": false
+          }
+        }
+      ]
+    }
+  ]
+}
