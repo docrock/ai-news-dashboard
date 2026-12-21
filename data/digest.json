@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-20T03:09:51-10:00",
-  "generated_label": "Sunday, December 20 · 3:09 AM HST",
+  "generated_at_iso": "2026-12-21T03:09:42-10:00",
+  "generated_label": "Monday, December 21 · 3:09 AM HST",
   "edition": "morning",
   "categories": [
     {
@@ -8,59 +8,18 @@
       "title": "Claude & Anthropic",
       "items": [
         {
-          "headline": "Apps you connect to Claude can now teach it how to do their tasks well",
-          "summary": "When you connect an outside app to Claude through a connector (MCP, the standard way apps plug into Claude), that app can now also hand Claude \"skills\": written instructions for doing its jobs properly. It's on by default for Pro, Max and Ultra; Team and Enterprise get it switched on automatically on January 21, 2027 unless an admin opts out.",
-          "why_it_matters": "Your connected tools should get noticeably better results with no extra setup, because Claude now knows each app's best way of working instead of guessing.",
-          "link": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
+          "headline": "Claude can now fetch your two-step login codes during browser tasks, with your OK",
+          "summary": "When Claude is doing a task for you in a browser and a website asks for a two-step verification code (the six-digit code sent to your email or phone), Claude can now find that code in a connected app like your email and fill it in after you approve. It's now on by default for Team plans, was already available on Pro, Max and Ultra, and turns on for Enterprise January 19.",
+          "why_it_matters": "Those login codes are one of the main things that stop an AI helper mid-task, so errands like logging into a supplier portal or pulling an invoice can now finish without you babysitting them, while you still approve every code.",
+          "link": "https://claude.com/changelog/claude-finds-verification-codes",
           "source": "Claude Changelog",
           "tag": "Product Update",
           "opportunity": {
-            "video": 4,
-            "social": 4,
-            "community": 5,
-            "act_now": false
-          }
-        },
-        {
-          "headline": "Claude's browser helper now takes your PINs and secret keys in a secure form, not the chat",
-          "summary": "When Claude is doing a task in a web browser for you (in Claude in Chrome, Cowork's built-in browser or the cloud browser), it can now pop up a secure form for a PIN or API key (a secret code that connects one service to another) instead of you pasting it into the chat. On Team plans, Claude can also find a two-step verification code and enter it after you approve.",
-          "why_it_matters": "If you've been nervous about letting Claude log into accounts or set up tools for you, this keeps your secret codes out of the chat history.",
-          "link": "https://claude.com/changelog/secure-form-pins-and-api-keys",
-          "source": "Claude Changelog",
-          "tag": "Product Update",
-          "opportunity": {
-            "video": 4,
-            "social": 4,
-            "community": 6,
-            "act_now": false
-          }
-        },
-        {
-          "headline": "Claude's Personal Finance gets a privacy mode that hides your balances",
-          "summary": "The beta Personal Finance feature (US, Pro, Max and Ultra) can now open with your account balances hidden, so people looking over your shoulder can't see them. You unlock the numbers with Face ID, your fingerprint or your passcode; turn it on from the three-dot menu on web and desktop or in Settings on the phone apps.",
-          "why_it_matters": "Handy if you review business or household money with Claude in a coffee shop, on a shared screen or during a livestream.",
-          "link": "https://claude.com/changelog/personal-finance-privacy-mode",
-          "source": "Claude Changelog",
-          "tag": "Product Update",
-          "opportunity": {
-            "video": 2,
-            "social": 3,
-            "community": 4,
-            "act_now": false
-          }
-        },
-        {
-          "headline": "Anthropic will limit Claude's help with building large AI models, starting with its next Opus",
-          "summary": "Anthropic says its next Opus model will refuse requests about how to train large AI models (things like training data recipes and model designs), and those requests will quietly fall back to an older Claude in its apps. Everyday work like writing, coding, marketing and general data analysis isn't targeted.",
-          "why_it_matters": "For almost everyone reading this, nothing changes day to day; it's worth knowing in case you hear Claude is \"getting more restrictive.\" It isn't about your normal work.",
-          "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "source": "Anthropic News",
-          "tag": "Policy",
-          "opportunity": {
-            "video": 2,
+            "video": 6,
             "social": 5,
-            "community": 2,
-            "act_now": false
+            "community": 7,
+            "act_now": false,
+            "angle": "I let Claude log into my accounts with two-step codes. Here's where I'd draw the line"
           }
         }
       ]
@@ -70,16 +29,16 @@
       "title": "Wider AI World",
       "items": [
         {
-          "headline": "Google swaps in Gemini Helium, a faster, cheaper model, just five weeks after Hydrogen",
-          "summary": "Google released Gemini Helium on December 18 as its new fast, lower-cost model, replacing Gemini Hydrogen. It now powers the Gemini app for Google AI Pro and Ultra subscribers, reaches free users through automatic model picking, and is in Google's AI Studio for developers. Google is also dropping the \"4\" from its model names.",
-          "why_it_matters": "If you use Gemini, expect quicker answers at the same quality; the bigger lesson is that AI tools now change underneath you every few weeks, so don't get attached to one model name.",
-          "link": "https://9to5google.com/2026/12/18/gemini-helium/",
-          "source": "9to5Google",
+          "headline": "OpenAI launches ChatGPT for Marketing, which plugs ChatGPT into Canva, HubSpot and other marketing tools",
+          "summary": "OpenAI released ChatGPT for Marketing with a Marketing plugin (an add-on that connects ChatGPT to other apps) that links it to tools like Canva, Figma, HubSpot and Semrush, and uses your brand guidelines and past campaigns to help plan, create and measure campaigns. Adweek reports it's rolling out to paid plans (Plus and up), not Free or Go.",
+          "why_it_matters": "If you already pay for ChatGPT and use Canva or HubSpot, you can now plan a promo and draft its assets in one place, and it's a direct competitor to what Claude's connectors do, so it's worth comparing before you settle on one assistant for marketing work.",
+          "link": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/",
+          "source": "Adweek",
           "tag": "Product Update",
           "opportunity": {
-            "video": 3,
-            "social": 5,
-            "community": 3,
+            "video": 6,
+            "social": 6,
+            "community": 6,
             "act_now": false
           }
         }
@@ -88,43 +47,12 @@
     {
       "id": "creator-tools",
       "title": "Tools & Tips for Creators and Small Biz",
-      "items": [
-        {
-          "headline": "Descript can now fix a whole flubbed paragraph of video without a reshoot",
-          "summary": "Descript's Video Regenerate, which rebuilds your on-camera footage to match edited words, now handles up to 1,200 characters at once, up from 50, so you can rewrite whole paragraphs in the transcript and have the video follow. It's part of a December update that also adds Expand the frame for turning wide video into vertical Shorts and Reels.",
-          "why_it_matters": "Misspoke a price or a product name halfway through a take? You may be able to type the fix instead of setting up the lights and camera again.",
-          "link": "https://descript.canny.io/announcements/regenerate-full-paragraphs-of-video-without-reshooting",
-          "source": "Descript Changelog",
-          "tag": "Product Update",
-          "opportunity": {
-            "video": 7,
-            "social": 5,
-            "community": 6,
-            "act_now": false,
-            "angle": "I fixed a botched take by typing. Here's what AI video regenerate can and can't do"
-          }
-        }
-      ]
+      "items": []
     },
     {
       "id": "content-social",
       "title": "Content & Social Media Pulse",
-      "items": [
-        {
-          "headline": "Threads lets you sort saved posts into your own folders",
-          "summary": "Threads now lets you create and name folders for posts you save, on both the app and the web, instead of everything landing in one long pile.",
-          "why_it_matters": "If you save posts as content ideas or examples to study, you can now file them by topic, like \"video ideas\" or \"sponsor examples,\" and actually find them later.",
-          "link": "https://www.socialmediatoday.com/news/threads-adds-folders-for-saved-posts/877320/",
-          "source": "Social Media Today",
-          "tag": "Platform Change",
-          "opportunity": {
-            "video": 2,
-            "social": 3,
-            "community": 4,
-            "act_now": false
-          }
-        }
-      ]
+      "items": []
     }
   ]
 }
