@@ -1,0 +1,58 @@
+{
+  "generated_at_iso": "2026-12-21T03:09:42-10:00",
+  "generated_label": "Monday, December 21 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "Claude can now fetch your two-step login codes during browser tasks, with your OK",
+          "summary": "When Claude is doing a task for you in a browser and a website asks for a two-step verification code (the six-digit code sent to your email or phone), Claude can now find that code in a connected app like your email and fill it in after you approve. It's now on by default for Team plans, was already available on Pro, Max and Ultra, and turns on for Enterprise January 19.",
+          "why_it_matters": "Those login codes are one of the main things that stop an AI helper mid-task, so errands like logging into a supplier portal or pulling an invoice can now finish without you babysitting them, while you still approve every code.",
+          "link": "https://claude.com/changelog/claude-finds-verification-codes",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 6,
+            "social": 5,
+            "community": 7,
+            "act_now": false,
+            "angle": "I let Claude log into my accounts with two-step codes. Here's where I'd draw the line"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "OpenAI launches ChatGPT for Marketing, which plugs ChatGPT into Canva, HubSpot and other marketing tools",
+          "summary": "OpenAI released ChatGPT for Marketing with a Marketing plugin (an add-on that connects ChatGPT to other apps) that links it to tools like Canva, Figma, HubSpot and Semrush, and uses your brand guidelines and past campaigns to help plan, create and measure campaigns. Adweek reports it's rolling out to paid plans (Plus and up), not Free or Go.",
+          "why_it_matters": "If you already pay for ChatGPT and use Canva or HubSpot, you can now plan a promo and draft its assets in one place, and it's a direct competitor to what Claude's connectors do, so it's worth comparing before you settle on one assistant for marketing work.",
+          "link": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/",
+          "source": "Adweek",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 6,
+            "social": 6,
+            "community": 6,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": []
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": []
+    }
+  ]
+}
