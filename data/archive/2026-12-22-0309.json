@@ -1,0 +1,119 @@
+{
+  "generated_at_iso": "2026-12-22T03:09:16-10:00",
+  "generated_label": "Tuesday, December 22 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "Claude is giving paid plans up to double the usage through January 3, plus one free limit reset you must use by December 24",
+          "summary": "On Pro, Max, Ultra, Team and seat-based Enterprise plans, what you do in Claude now counts half as much against your limits until January 3 at 4 PM Pacific. If your plan started before the offer began on December 21, you also get one reset that clears your usage, but it expires December 24 at 11:59 PM Pacific if you don't use it.",
+          "why_it_matters": "The extra usage is automatic for eligible accounts, so the quiet holiday stretch is a good time to tackle that big project you've been rationing, but the free reset only helps if you go and use it yourself.",
+          "link": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+          "source": "Claude Help Center",
+          "tag": "Pricing",
+          "opportunity": {
+            "video": 5,
+            "social": 7,
+            "community": 8,
+            "act_now": true,
+            "action_note": "Go to Settings > Usage in Claude and use your one-time limit reset before December 24 at 11:59 PM Pacific, ideally after a heavy work session so it clears the most usage.",
+            "angle": "Claude left you a gift in your settings, and it expires Christmas Eve"
+          }
+        },
+        {
+          "headline": "Claude gets two new models, Opus 5.6 and Sonnet 5.6, and free users get one of them too",
+          "summary": "Anthropic says Opus 5.6 (for bigger, harder jobs) checks its own work more and is better at visual tasks like reading charts and building web pages, while Sonnet 5.6 (the everyday one) writes clearer answers. Both are on all paid plans, Sonnet 5.6 is now the default on the free plan, and developer prices match the previous versions.",
+          "why_it_matters": "You don't have to do anything to benefit if you're on the free plan, and if you pay, it's worth rerunning one task the older version fumbled to see whether the new one handles it better.",
+          "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "source": "Anthropic",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 7,
+            "social": 6,
+            "community": 7,
+            "act_now": false,
+            "angle": "I gave the new Claude the same jobs the old one messed up. Here's what changed"
+          }
+        },
+        {
+          "headline": "Claude can now design 3D objects you can print, starting from a description, photo or sketch",
+          "summary": "Claude 3D Builds, now in beta (an early public version) on Pro, Max and Ultra, turns a description, photo or sketch into a 3D model you can adjust and export for a 3D printer. It can also write parts lists and step-by-step build instructions, and estimate where a part might bend or break.",
+          "why_it_matters": "If you've wanted a custom mic mount, cable clip or product prototype but never learned 3D design software, you can now describe it in plain words, though anything that holds weight still needs real-world testing.",
+          "link": "https://claude.com/changelog/design-3d-parts-in-claude",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 7,
+            "social": 6,
+            "community": 6,
+            "act_now": false,
+            "angle": "I asked Claude to design a part for my studio, then tried to print it"
+          }
+        },
+        {
+          "headline": "You can now choose which Claude model runs Duet, the assistant that works ahead for you",
+          "summary": "Pro, Max and Ultra subscribers can pick the model and the effort level (how hard Claude thinks before answering) for Claude Duet in Settings. Team plans can too, if their organization allows it.",
+          "why_it_matters": "If you use Duet for routine errands, you can try a lighter setting for simple jobs and save the heavier one for work that needs more care.",
+          "link": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 3,
+            "social": 3,
+            "community": 5,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "OpenAI shows off GPT-Ada, but you can't use it in ChatGPT",
+          "summary": "OpenAI unveiled GPT-Ada, a new AI model aimed at hard technical work like chip design, robotics and game development. For now it's invite-only for selected partners through a program called Voyager, and OpenAI hasn't given a public release date.",
+          "why_it_matters": "You'll see a lot of headlines about this one, but nothing changes in your ChatGPT account today, so there's no reason to switch plans or pay anyone who claims to sell access.",
+          "link": "https://www.digitaltrends.com/computing/gpt-ada-can-build-chips-robots-and-games-openai-just-wont-let-you-near-it/",
+          "source": "Digital Trends",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 3,
+            "social": 6,
+            "community": 4,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": []
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": [
+        {
+          "headline": "YouTube lets you build your own Shorts effects by describing them to AI",
+          "summary": "YouTube's Effect Maker has a new 'Make with AI' option where you type the visual effect you want, then keep chatting to adjust it before you submit it. Other people can use your finished effect in their own Shorts, but the AI option isn't available in the EU or UK yet.",
+          "why_it_matters": "A custom effect with your own look used to take design skills, and now a small channel can make one that other people may use in their Shorts too.",
+          "link": "https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/",
+          "source": "Social Media Today",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 7,
+            "social": 5,
+            "community": 7,
+            "act_now": false,
+            "angle": "I made my own YouTube Shorts effect just by describing it, no design skills needed"
+          }
+        }
+      ]
+    }
+  ]
+}

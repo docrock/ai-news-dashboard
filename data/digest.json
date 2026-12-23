@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-22T03:09:16-10:00",
-  "generated_label": "Tuesday, December 22 · 3:09 AM HST",
+  "generated_at_iso": "2026-12-23T03:09:43-10:00",
+  "generated_label": "Wednesday, December 23 · 3:09 AM HST",
   "edition": "morning",
   "categories": [
     {
@@ -8,62 +8,31 @@
       "title": "Claude & Anthropic",
       "items": [
         {
-          "headline": "Claude is giving paid plans up to double the usage through January 3, plus one free limit reset you must use by December 24",
-          "summary": "On Pro, Max, Ultra, Team and seat-based Enterprise plans, what you do in Claude now counts half as much against your limits until January 3 at 4 PM Pacific. If your plan started before the offer began on December 21, you also get one reset that clears your usage, but it expires December 24 at 11:59 PM Pacific if you don't use it.",
-          "why_it_matters": "The extra usage is automatic for eligible accounts, so the quiet holiday stretch is a good time to tackle that big project you've been rationing, but the free reset only helps if you go and use it yourself.",
-          "link": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
-          "source": "Claude Help Center",
-          "tag": "Pricing",
-          "opportunity": {
-            "video": 5,
-            "social": 7,
-            "community": 8,
-            "act_now": true,
-            "action_note": "Go to Settings > Usage in Claude and use your one-time limit reset before December 24 at 11:59 PM Pacific, ideally after a heavy work session so it clears the most usage.",
-            "angle": "Claude left you a gift in your settings, and it expires Christmas Eve"
-          }
-        },
-        {
-          "headline": "Claude gets two new models, Opus 5.6 and Sonnet 5.6, and free users get one of them too",
-          "summary": "Anthropic says Opus 5.6 (for bigger, harder jobs) checks its own work more and is better at visual tasks like reading charts and building web pages, while Sonnet 5.6 (the everyday one) writes clearer answers. Both are on all paid plans, Sonnet 5.6 is now the default on the free plan, and developer prices match the previous versions.",
-          "why_it_matters": "You don't have to do anything to benefit if you're on the free plan, and if you pay, it's worth rerunning one task the older version fumbled to see whether the new one handles it better.",
-          "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-          "source": "Anthropic",
+          "headline": "Your Claude projects can now send messages to each other",
+          "summary": "In a new beta (an early public version) for Pro, Max and Ultra plans, one Claude project can message your other projects. Claude asks your permission the first time, and you can switch messaging off for any project in its settings.",
+          "why_it_matters": "If you keep separate projects for, say, your newsletter and your videos, one can now contact the other, so you may do less copying and pasting between them.",
+          "link": "https://claude.com/changelog/projects-can-message-each-other",
+          "source": "Claude Changelog",
           "tag": "Product Update",
           "opportunity": {
-            "video": 7,
-            "social": 6,
+            "video": 6,
+            "social": 5,
             "community": 7,
             "act_now": false,
-            "angle": "I gave the new Claude the same jobs the old one messed up. Here's what changed"
+            "angle": "I got my Claude projects talking to each other so I could stop being the messenger"
           }
         },
         {
-          "headline": "Claude can now design 3D objects you can print, starting from a description, photo or sketch",
-          "summary": "Claude 3D Builds, now in beta (an early public version) on Pro, Max and Ultra, turns a description, photo or sketch into a 3D model you can adjust and export for a 3D printer. It can also write parts lists and step-by-step build instructions, and estimate where a part might bend or break.",
-          "why_it_matters": "If you've wanted a custom mic mount, cable clip or product prototype but never learned 3D design software, you can now describe it in plain words, though anything that holds weight still needs real-world testing.",
-          "link": "https://claude.com/changelog/design-3d-parts-in-claude",
-          "source": "Claude Changelog",
-          "tag": "Product Update",
-          "opportunity": {
-            "video": 7,
-            "social": 6,
-            "community": 6,
-            "act_now": false,
-            "angle": "I asked Claude to design a part for my studio, then tried to print it"
-          }
-        },
-        {
-          "headline": "You can now choose which Claude model runs Duet, the assistant that works ahead for you",
-          "summary": "Pro, Max and Ultra subscribers can pick the model and the effort level (how hard Claude thinks before answering) for Claude Duet in Settings. Team plans can too, if their organization allows it.",
-          "why_it_matters": "If you use Duet for routine errands, you can try a lighter setting for simple jobs and save the heavier one for work that needs more care.",
-          "link": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
-          "source": "Claude Changelog",
-          "tag": "Product Update",
+          "headline": "Anthropic rewrites the rulebook that shapes how Claude behaves",
+          "summary": "Anthropic published a shorter second version of Claude's 'constitution,' the document describing the values and conduct it wants from Claude. New sections cover working alongside other AI agents (AI that carries out tasks for you) and when Claude should get a human's approval, though Anthropic says everyday behavior shouldn't change much.",
+          "why_it_matters": "You don't need to do anything, but if you're handing Claude real tasks, it's a readable look at when it is supposed to stop and check with a person.",
+          "link": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "source": "Anthropic",
+          "tag": "Policy",
           "opportunity": {
             "video": 3,
-            "social": 3,
-            "community": 5,
+            "social": 4,
+            "community": 4,
             "act_now": false
           }
         }
@@ -74,17 +43,47 @@
       "title": "Wider AI World",
       "items": [
         {
-          "headline": "OpenAI shows off GPT-Ada, but you can't use it in ChatGPT",
-          "summary": "OpenAI unveiled GPT-Ada, a new AI model aimed at hard technical work like chip design, robotics and game development. For now it's invite-only for selected partners through a program called Voyager, and OpenAI hasn't given a public release date.",
-          "why_it_matters": "You'll see a lot of headlines about this one, but nothing changes in your ChatGPT account today, so there's no reason to switch plans or pay anyone who claims to sell access.",
-          "link": "https://www.digitaltrends.com/computing/gpt-ada-can-build-chips-robots-and-games-openai-just-wont-let-you-near-it/",
-          "source": "Digital Trends",
+          "headline": "Meta's Muse assistant will share your interests with Facebook and Instagram, and ads could follow in 2027",
+          "summary": "Muse, Meta's personal AI agent, can now pass a summary of your interests and shopping preferences to Facebook and Instagram. It's on by default for new Muse users who have other profiles in their Meta account, existing users have to opt in, and Meta says it won't use the summaries to personalize ads before March 31, 2027.",
+          "why_it_matters": "If you use Muse, look for Interests in its settings, where you can review the summary or disconnect it, especially if you talk to it about clients or private business matters.",
+          "link": "https://thenextweb.com/news/meta-muse-interests-facebook-instagram-ads",
+          "source": "The Next Web",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 5,
+            "social": 7,
+            "community": 7,
+            "act_now": false,
+            "angle": "Your chats with Meta's AI could help pick your ads. Here's the setting to check"
+          }
+        },
+        {
+          "headline": "Meta's AI assistants can now talk to your friends' assistants to make plans",
+          "summary": "Meta launched Muse Network, which lets your Muse agent work with a friend's to compare calendars, pass along information and follow up. You must be Facebook friends or follow each other on Instagram, both people have to approve the connection, and you can read the whole conversation.",
+          "why_it_matters": "It's aimed at personal plans for now, but it's an early look at how booking a meeting could work when both sides have an AI helper.",
+          "link": "https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans",
+          "source": "The Next Web",
           "tag": "Product Update",
           "opportunity": {
-            "video": 3,
-            "social": 6,
+            "video": 4,
+            "social": 5,
             "community": 4,
             "act_now": false
+          }
+        },
+        {
+          "headline": "Google deletes a blog post that said AI answers mean 'far fewer people' click through to websites",
+          "summary": "A December 15 Google Cloud post said AI answers have changed how people reach websites and that far fewer click through to the source. Google took it down on December 20, saying it was framed too broadly and didn't reflect Google Search's guidance; its Search team has long disputed that AI summaries are cutting traffic.",
+          "why_it_matters": "If your business depends on people finding your website through Google, compare your own search traffic with last year's, and keep building an email list you control.",
+          "link": "https://ppc.land/google-pulls-cloud-post-saying-far-fewer-people-click-through-to-sources/",
+          "source": "PPC Land",
+          "tag": "Opinion/Analysis",
+          "opportunity": {
+            "video": 5,
+            "social": 7,
+            "community": 6,
+            "act_now": false,
+            "angle": "Google said the quiet part out loud about your website traffic, then hit delete"
           }
         }
       ]
@@ -92,25 +91,71 @@
     {
       "id": "creator-tools",
       "title": "Tools & Tips for Creators and Small Biz",
-      "items": []
+      "items": [
+        {
+          "headline": "ChatGPT's 'dot' assistant can now take meeting notes on a Mac without joining the call",
+          "summary": "With everyone's permission, your dot can listen through your computer's audio, transcribe the meeting, then hand you notes and a list of action items. It's rolling out in the Mac desktop app for eligible ChatGPT Business and Enterprise accounts, so it isn't on personal plans yet.",
+          "why_it_matters": "If your team pays for ChatGPT Business, this could replace a separate note-taking app for client calls, but because no bot shows up on screen, it's on you to tell people and get their OK first.",
+          "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source": "ChatGPT Release Notes",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 4,
+            "social": 4,
+            "community": 5,
+            "act_now": false
+          }
+        }
+      ]
     },
     {
       "id": "content-social",
       "title": "Content & Social Media Pulse",
       "items": [
         {
-          "headline": "YouTube lets you build your own Shorts effects by describing them to AI",
-          "summary": "YouTube's Effect Maker has a new 'Make with AI' option where you type the visual effect you want, then keep chatting to adjust it before you submit it. Other people can use your finished effect in their own Shorts, but the AI option isn't available in the EU or UK yet.",
-          "why_it_matters": "A custom effect with your own look used to take design skills, and now a small channel can make one that other people may use in their Shorts too.",
-          "link": "https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/",
-          "source": "Social Media Today",
+          "headline": "Starting in January, YouTube will show collab videos on every collaborator's channel, including old ones",
+          "summary": "Videos where you've accepted a collaborator credit will appear in your Videos, Shorts and Live tabs by default, sorted by their original publish date. The off switch is already in YouTube Studio; using it keeps your credit but hides those videos from your tabs.",
+          "why_it_matters": "Guest spots could give your channel page free extra content, but past collabs that no longer fit your brand will show up too unless you turn the setting off.",
+          "link": "https://www.tubefilter.com/2026/12/21/youtube-collaboration-visibility-default-setting/",
+          "source": "Tubefilter",
           "tag": "Platform Change",
           "opportunity": {
             "video": 7,
-            "social": 5,
+            "social": 6,
+            "community": 8,
+            "act_now": true,
+            "action_note": "Open YouTube Studio on desktop, go to Customization > Profile > Collaborations, and decide whether past collabs should show in your channel tabs before the default kicks in this January.",
+            "angle": "Your old YouTube collabs are about to show up on your channel. Check this setting first"
+          }
+        },
+        {
+          "headline": "X plans to hide likes, replies and reposts from the main feed",
+          "summary": "Elon Musk says X will remove engagement counts from the main feed, though you'll still see them when you open a post, and he says you'll be able to turn them back on. He hasn't given a date.",
+          "why_it_matters": "Small accounts may benefit if people judge a post by what it says instead of its like count, but nothing has changed yet, so there's no need to adjust how you post.",
+          "link": "https://www.storyboard18.com/digital/x-plans-to-remove-engagement-metrics-from-main-feed-in-redesign-ws-l-117176.htm",
+          "source": "Storyboard18",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 3,
+            "social": 7,
+            "community": 4,
+            "act_now": false,
+            "angle": "Would you post differently if nobody could see your like count?"
+          }
+        },
+        {
+          "headline": "Instagram's boss says it again: writing 'link in bio' won't hurt your reach",
+          "summary": "Adam Mosseri, who runs Instagram, posted a new explainer saying the phrase 'link in bio' doesn't limit how many people see your post. He did caution that overly promotional posts might not do as well.",
+          "why_it_matters": "You can stop using odd spellings and workarounds, and put that effort into making the post worth reading even if nobody taps the link.",
+          "link": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/",
+          "source": "Social Media Today",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 3,
+            "social": 6,
             "community": 7,
             "act_now": false,
-            "angle": "I made my own YouTube Shorts effect just by describing it, no design skills needed"
+            "angle": "You can say 'link in bio' again. Instagram's boss just said so"
           }
         }
       ]
