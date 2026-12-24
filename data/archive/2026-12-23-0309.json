@@ -1,0 +1,164 @@
+{
+  "generated_at_iso": "2026-12-23T03:09:43-10:00",
+  "generated_label": "Wednesday, December 23 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "Your Claude projects can now send messages to each other",
+          "summary": "In a new beta (an early public version) for Pro, Max and Ultra plans, one Claude project can message your other projects. Claude asks your permission the first time, and you can switch messaging off for any project in its settings.",
+          "why_it_matters": "If you keep separate projects for, say, your newsletter and your videos, one can now contact the other, so you may do less copying and pasting between them.",
+          "link": "https://claude.com/changelog/projects-can-message-each-other",
+          "source": "Claude Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 6,
+            "social": 5,
+            "community": 7,
+            "act_now": false,
+            "angle": "I got my Claude projects talking to each other so I could stop being the messenger"
+          }
+        },
+        {
+          "headline": "Anthropic rewrites the rulebook that shapes how Claude behaves",
+          "summary": "Anthropic published a shorter second version of Claude's 'constitution,' the document describing the values and conduct it wants from Claude. New sections cover working alongside other AI agents (AI that carries out tasks for you) and when Claude should get a human's approval, though Anthropic says everyday behavior shouldn't change much.",
+          "why_it_matters": "You don't need to do anything, but if you're handing Claude real tasks, it's a readable look at when it is supposed to stop and check with a person.",
+          "link": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "source": "Anthropic",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 3,
+            "social": 4,
+            "community": 4,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "Meta's Muse assistant will share your interests with Facebook and Instagram, and ads could follow in 2027",
+          "summary": "Muse, Meta's personal AI agent, can now pass a summary of your interests and shopping preferences to Facebook and Instagram. It's on by default for new Muse users who have other profiles in their Meta account, existing users have to opt in, and Meta says it won't use the summaries to personalize ads before March 31, 2027.",
+          "why_it_matters": "If you use Muse, look for Interests in its settings, where you can review the summary or disconnect it, especially if you talk to it about clients or private business matters.",
+          "link": "https://thenextweb.com/news/meta-muse-interests-facebook-instagram-ads",
+          "source": "The Next Web",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 5,
+            "social": 7,
+            "community": 7,
+            "act_now": false,
+            "angle": "Your chats with Meta's AI could help pick your ads. Here's the setting to check"
+          }
+        },
+        {
+          "headline": "Meta's AI assistants can now talk to your friends' assistants to make plans",
+          "summary": "Meta launched Muse Network, which lets your Muse agent work with a friend's to compare calendars, pass along information and follow up. You must be Facebook friends or follow each other on Instagram, both people have to approve the connection, and you can read the whole conversation.",
+          "why_it_matters": "It's aimed at personal plans for now, but it's an early look at how booking a meeting could work when both sides have an AI helper.",
+          "link": "https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans",
+          "source": "The Next Web",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 4,
+            "social": 5,
+            "community": 4,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "Google deletes a blog post that said AI answers mean 'far fewer people' click through to websites",
+          "summary": "A December 15 Google Cloud post said AI answers have changed how people reach websites and that far fewer click through to the source. Google took it down on December 20, saying it was framed too broadly and didn't reflect Google Search's guidance; its Search team has long disputed that AI summaries are cutting traffic.",
+          "why_it_matters": "If your business depends on people finding your website through Google, compare your own search traffic with last year's, and keep building an email list you control.",
+          "link": "https://ppc.land/google-pulls-cloud-post-saying-far-fewer-people-click-through-to-sources/",
+          "source": "PPC Land",
+          "tag": "Opinion/Analysis",
+          "opportunity": {
+            "video": 5,
+            "social": 7,
+            "community": 6,
+            "act_now": false,
+            "angle": "Google said the quiet part out loud about your website traffic, then hit delete"
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": [
+        {
+          "headline": "ChatGPT's 'dot' assistant can now take meeting notes on a Mac without joining the call",
+          "summary": "With everyone's permission, your dot can listen through your computer's audio, transcribe the meeting, then hand you notes and a list of action items. It's rolling out in the Mac desktop app for eligible ChatGPT Business and Enterprise accounts, so it isn't on personal plans yet.",
+          "why_it_matters": "If your team pays for ChatGPT Business, this could replace a separate note-taking app for client calls, but because no bot shows up on screen, it's on you to tell people and get their OK first.",
+          "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source": "ChatGPT Release Notes",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 4,
+            "social": 4,
+            "community": 5,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": [
+        {
+          "headline": "Starting in January, YouTube will show collab videos on every collaborator's channel, including old ones",
+          "summary": "Videos where you've accepted a collaborator credit will appear in your Videos, Shorts and Live tabs by default, sorted by their original publish date. The off switch is already in YouTube Studio; using it keeps your credit but hides those videos from your tabs.",
+          "why_it_matters": "Guest spots could give your channel page free extra content, but past collabs that no longer fit your brand will show up too unless you turn the setting off.",
+          "link": "https://www.tubefilter.com/2026/12/21/youtube-collaboration-visibility-default-setting/",
+          "source": "Tubefilter",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 7,
+            "social": 6,
+            "community": 8,
+            "act_now": true,
+            "action_note": "Open YouTube Studio on desktop, go to Customization > Profile > Collaborations, and decide whether past collabs should show in your channel tabs before the default kicks in this January.",
+            "angle": "Your old YouTube collabs are about to show up on your channel. Check this setting first"
+          }
+        },
+        {
+          "headline": "X plans to hide likes, replies and reposts from the main feed",
+          "summary": "Elon Musk says X will remove engagement counts from the main feed, though you'll still see them when you open a post, and he says you'll be able to turn them back on. He hasn't given a date.",
+          "why_it_matters": "Small accounts may benefit if people judge a post by what it says instead of its like count, but nothing has changed yet, so there's no need to adjust how you post.",
+          "link": "https://www.storyboard18.com/digital/x-plans-to-remove-engagement-metrics-from-main-feed-in-redesign-ws-l-117176.htm",
+          "source": "Storyboard18",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 3,
+            "social": 7,
+            "community": 4,
+            "act_now": false,
+            "angle": "Would you post differently if nobody could see your like count?"
+          }
+        },
+        {
+          "headline": "Instagram's boss says it again: writing 'link in bio' won't hurt your reach",
+          "summary": "Adam Mosseri, who runs Instagram, posted a new explainer saying the phrase 'link in bio' doesn't limit how many people see your post. He did caution that overly promotional posts might not do as well.",
+          "why_it_matters": "You can stop using odd spellings and workarounds, and put that effort into making the post worth reading even if nobody taps the link.",
+          "link": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/",
+          "source": "Social Media Today",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 3,
+            "social": 6,
+            "community": 7,
+            "act_now": false,
+            "angle": "You can say 'link in bio' again. Instagram's boss just said so"
+          }
+        }
+      ]
+    }
+  ]
+}
