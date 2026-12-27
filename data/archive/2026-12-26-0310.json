@@ -1,0 +1,105 @@
+{
+  "generated_at_iso": "2026-12-26T03:10:04-10:00",
+  "generated_label": "Saturday, December 26 · 3:10 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "Some users are quitting Claude over its new AI research limits",
+          "summary": "A protest called \"deClaude\" has AI researchers and others publicly canceling their plans. They object to Anthropic blocking Claude from helping train large AI models, and to its admission that a safeguard launched in June weakened some answers without telling users. Anthropic called hiding it \"the wrong choice\" and says people now see a notice when Claude switches to an older model.",
+          "why_it_matters": "Anthropic says everyday jobs like writing and brainstorming aren't the target, so there's no need to switch in a panic, but it's a good reminder to keep copies of your key prompts and files outside any one AI tool.",
+          "link": "https://www.tomsguide.com/ai/claude/anthropic-facing-declaude-boycott-over-claude-opus-5-6-limits-and-secret-downgrades-to-older-ai-models",
+          "source": "Tom's Guide",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 5,
+            "social": 7,
+            "community": 5,
+            "act_now": false,
+            "angle": "People are quitting Claude. Here's what the fight is about, and whether it touches your work"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "ChatGPT retires GPT-5.6 Sol, and some fans aren't happy",
+          "summary": "On December 23, OpenAI removed the older GPT-5.6 Sol model from regular chats for eligible paid users. Your old conversations stay put, and your next message in one simply uses a newer model. On OpenAI's own forum, some users are asking for Sol back, saying the replacements don't feel the same.",
+          "why_it_matters": "If ChatGPT suddenly sounds different, this may be why; rerun the prompts you rely on most and adjust the wording if the results have drifted.",
+          "link": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "source": "OpenAI Help Center",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 4,
+            "social": 5,
+            "community": 6,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "AI is speeding up hackers, but they still get in with fake emails and stolen passwords",
+          "summary": "CNBC reports that attackers are using AI to move faster and write more convincing scam emails, yet the way in is often the same as ever: phishing (messages that trick you into handing over a login) and stolen passwords. Security experts say the basics still apply, including a second login step on your accounts.",
+          "why_it_matters": "You don't need fancy security software to start: turn on two-step login for your email, bank and YouTube accounts, and be suspicious of even well-written messages asking you to sign in.",
+          "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+          "source": "CNBC",
+          "tag": "Opinion/Analysis",
+          "opportunity": {
+            "video": 4,
+            "social": 5,
+            "community": 7,
+            "act_now": false,
+            "angle": "Scam emails don't have typos anymore. Do this 10-minute account checkup before New Year's"
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": [
+        {
+          "headline": "You can now edit Descript videos without leaving ChatGPT",
+          "summary": "Descript, the app that lets you edit video by editing its transcript, can now open your projects in a panel beside your ChatGPT conversation. You can play the video, cut it by deleting words, add captions, and publish or share. Descript says you need ChatGPT Plus or higher, and if you connected the two before, you have to disconnect and reconnect under Settings > Plugins.",
+          "why_it_matters": "If you already pay for both, you can go from brainstorming to a captioned clip in one window instead of bouncing between apps.",
+          "link": "https://feedback.descript.com/changelog",
+          "source": "Descript Changelog",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 7,
+            "social": 5,
+            "community": 6,
+            "act_now": false,
+            "angle": "I edited a whole video inside ChatGPT. Here's where it helped and where it got in the way"
+          }
+        }
+      ]
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": [
+        {
+          "headline": "Creators say YouTube is cutting off ad money over its 'inauthentic content' rule",
+          "summary": "Creators on Reddit and X say their channels lost ad revenue under YouTube's rule against repetitive, mass-produced videos, and that appeals were rejected without a clear reason. Some say they didn't use AI at all. These are individual accounts that haven't been independently verified, and YouTube hasn't said how many channels are affected. Its guidance says using AI doesn't automatically disqualify you.",
+          "why_it_matters": "Using AI to help is still allowed, but make sure your own voice, face or point of view is obvious in every video, and go easy on near-identical template uploads.",
+          "link": "https://www.newsbytesapp.com/news/science/youtubes-inauthentic-content-rule-cuts-many-creators-ad-revenue/tldr",
+          "source": "NewsBytes",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 8,
+            "social": 7,
+            "community": 8,
+            "act_now": false,
+            "angle": "Is your AI-assisted channel at risk? What YouTube's rule says and how I'd check my own videos"
+          }
+        }
+      ]
+    }
+  ]
+}
