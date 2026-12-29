@@ -1,0 +1,106 @@
+{
+  "generated_at_iso": "2026-12-28T03:09:44-10:00",
+  "generated_label": "Monday, December 28 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "Anthropic switches off a hidden check inside the Claude Desktop app",
+          "summary": "Outside developers found that Claude's desktop app could quietly collect details about a computer, such as its antivirus status and user names. Anthropic's Addy Osmani says it was a test on some accounts to catch people reselling Claude access, that it did not read chats, and that it's now off. He didn't say how many accounts were included or what was kept.",
+          "why_it_matters": "Your chats reportedly weren't touched, but it's a good reminder that a desktop app can see more of your computer than a website can, so install only the AI apps you really use and keep them updated.",
+          "link": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+          "source": "The Next Web",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 5,
+            "social": 7,
+            "community": 6,
+            "act_now": false,
+            "angle": "Claude's desktop app was quietly checking some people's computers. Here's what we know and what we don't"
+          }
+        },
+        {
+          "headline": "Update on Sunday's Claude outage: which files to check, and what not to delete",
+          "summary": "Anthropic now says to check files from any Claude Cowork or Claude Code web session used between 5:40 and 6:30 AM Eastern (2:40 to 3:30 AM Pacific) on December 27. If something looks missing or damaged, carry on in a new session, but don't delete or archive the old one. The outage itself is marked resolved.",
+          "why_it_matters": "If you weren't using Claude's cloud sessions in that window, you can relax; if you were, keep the old session, because reports say deleting it also removes its saved copies.",
+          "link": "https://status.claude.com/",
+          "source": "Claude Status",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 2,
+            "social": 3,
+            "community": 6,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "California starts taxing software and AI subscriptions on January 1",
+          "summary": "California's sales tax will now cover ready-made software you download or use online, including software with AI built in. Monthly plans that renew in January or later are included. Digital books, music and video are left out of the new tax.",
+          "why_it_matters": "If you're in California, expect roughly $1.45 more a month on a $20 AI plan at the 7.25% base rate; if you sell software or apps to Californians, ask your tax pro whether you need to collect it.",
+          "link": "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/",
+          "source": "California Dept. of Tax and Fee Administration",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 4,
+            "social": 6,
+            "community": 7,
+            "act_now": false,
+            "angle": "Your AI subscriptions are about to cost more in California. Good excuse to cancel the ones you forgot about"
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": [
+        {
+          "headline": "Letting AI run your apps through Zapier stops being free on January 5",
+          "summary": "Zapier MCP is the connection that lets assistants like Claude take actions in your other apps, such as adding a row to a spreadsheet. Those actions are free until noon Eastern on January 5. After that, each successful one uses one task from your Zapier plan's allowance. Failed ones don't count.",
+          "why_it_matters": "If you've connected Claude or another assistant to Zapier, a chatty automation could start eating your monthly allowance, so find out now how many actions it takes.",
+          "link": "https://docs.zapier.com/mcp/overview/usage",
+          "source": "Zapier",
+          "tag": "Pricing",
+          "opportunity": {
+            "video": 5,
+            "social": 4,
+            "community": 7,
+            "act_now": true,
+            "action_note": "If you use Zapier with Claude or another AI assistant, review your recent tool calls in Zapier's MCP history before noon Eastern on January 5 and trim any automation that would burn through your plan's tasks.",
+            "angle": "Your AI assistant is about to start spending your Zapier tasks. Check this before January 5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": [
+        {
+          "headline": "TikTok's January 14 'agree or delete' terms aren't for US accounts, but the AI part already is",
+          "summary": "New TikTok terms that let the company use posts to train its AI are getting attention ahead of January 14. Snopes reports they cover people outside the US, because US users have been under similar terms since January 2026. It found no setting to opt out.",
+          "why_it_matters": "Treat anything you post on TikTok as something its AI may learn from, and keep client work or unreleased material off the app.",
+          "link": "https://www.snopes.com/fact-check/tiktok-ai-training-user-content/",
+          "source": "Snopes",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 5,
+            "social": 7,
+            "community": 6,
+            "act_now": false,
+            "angle": "Everyone's worried about TikTok's January 14 terms. If you're in the US, you already agreed"
+          }
+        }
+      ]
+    }
+  ]
+}

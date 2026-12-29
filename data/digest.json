@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-28T03:09:44-10:00",
-  "generated_label": "Monday, December 28 · 3:09 AM HST",
+  "generated_at_iso": "2026-12-29T03:09:44-10:00",
+  "generated_label": "Tuesday, December 29 · 3:09 AM HST",
   "edition": "morning",
   "categories": [
     {
@@ -8,32 +8,18 @@
       "title": "Claude & Anthropic",
       "items": [
         {
-          "headline": "Anthropic switches off a hidden check inside the Claude Desktop app",
-          "summary": "Outside developers found that Claude's desktop app could quietly collect details about a computer, such as its antivirus status and user names. Anthropic's Addy Osmani says it was a test on some accounts to catch people reselling Claude access, that it did not read chats, and that it's now off. He didn't say how many accounts were included or what was kept.",
-          "why_it_matters": "Your chats reportedly weren't touched, but it's a good reminder that a desktop app can see more of your computer than a website can, so install only the AI apps you really use and keep them updated.",
-          "link": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
-          "source": "The Next Web",
+          "headline": "Update: Claude's phone apps had a device check too, and Anthropic says it's deleting the data",
+          "summary": "Anthropic now says the iPhone and Android apps carried a check similar to the one found in Claude Desktop, and that both are off. The desktop test ran December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts. Anthropic says it didn't read chats and is deleting what it collected, except where the law requires keeping it. It hasn't said how many phone users were included.",
+          "why_it_matters": "You don't need to do anything for the data to be deleted, but keep the Claude app updated, because the switched-off code only goes away in a future version.",
+          "link": "https://www.neowin.net/news/claude-android-and-ios-apps-were-collecting-data-too-anthropic-admits/",
+          "source": "Neowin",
           "tag": "Policy",
           "opportunity": {
-            "video": 5,
+            "video": 4,
             "social": 7,
             "community": 6,
             "act_now": false,
-            "angle": "Claude's desktop app was quietly checking some people's computers. Here's what we know and what we don't"
-          }
-        },
-        {
-          "headline": "Update on Sunday's Claude outage: which files to check, and what not to delete",
-          "summary": "Anthropic now says to check files from any Claude Cowork or Claude Code web session used between 5:40 and 6:30 AM Eastern (2:40 to 3:30 AM Pacific) on December 27. If something looks missing or damaged, carry on in a new session, but don't delete or archive the old one. The outage itself is marked resolved.",
-          "why_it_matters": "If you weren't using Claude's cloud sessions in that window, you can relax; if you were, keep the old session, because reports say deleting it also removes its saved copies.",
-          "link": "https://status.claude.com/",
-          "source": "Claude Status",
-          "tag": "Platform Change",
-          "opportunity": {
-            "video": 2,
-            "social": 3,
-            "community": 6,
-            "act_now": false
+            "angle": "Claude's phone apps were checking devices too. Here's what Anthropic admitted and what it still hasn't said"
           }
         }
       ]
@@ -43,18 +29,32 @@
       "title": "Wider AI World",
       "items": [
         {
-          "headline": "California starts taxing software and AI subscriptions on January 1",
-          "summary": "California's sales tax will now cover ready-made software you download or use online, including software with AI built in. Monthly plans that renew in January or later are included. Digital books, music and video are left out of the new tax.",
-          "why_it_matters": "If you're in California, expect roughly $1.45 more a month on a $20 AI plan at the 7.25% base rate; if you sell software or apps to Californians, ask your tax pro whether you need to collect it.",
-          "link": "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/",
-          "source": "California Dept. of Tax and Fee Administration",
+          "headline": "From January 1, big companies' chatbots in California can't pretend to be human",
+          "summary": "A new California law, AB 1609, covers private companies with more than $500 million in yearly revenue. Their customer service chatbots can't pose as people, and customers must have a clear way to ask for a human during business hours. The company then has to make a good-faith effort to connect them within 15 minutes or offer an appointment.",
+          "why_it_matters": "Your small business is almost certainly under the size limit, but telling people when they're talking to a bot and giving them an easy way to reach you is a smart habit to copy.",
+          "link": "https://www.quarles.com/newsroom/publications/please-hold-for-no-longer-than-fifteen-minutes-new-customer-service-requirements-for-ai-chatbots",
+          "source": "Quarles Law Firm",
           "tag": "Policy",
           "opportunity": {
-            "video": 4,
-            "social": 6,
-            "community": 7,
+            "video": 3,
+            "social": 7,
+            "community": 6,
             "act_now": false,
-            "angle": "Your AI subscriptions are about to cost more in California. Good excuse to cancel the ones you forgot about"
+            "angle": "Stuck arguing with a chatbot? In California, big companies soon have to let you ask for a human"
+          }
+        },
+        {
+          "headline": "Reported software security holes have more than tripled in a year",
+          "summary": "Research group Epoch AI counted nearly 19,000 newly reported software flaws so far this December, up from about 5,400 a year earlier. TechCrunch links the rise to AI, though the count itself doesn't show how many flaws AI found.",
+          "why_it_matters": "More known holes means more updates that matter, so turn on automatic updates for your computer, phone, browser and website plugins.",
+          "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "source": "TechCrunch",
+          "tag": "Research",
+          "opportunity": {
+            "video": 3,
+            "social": 4,
+            "community": 6,
+            "act_now": false
           }
         }
       ]
@@ -64,19 +64,17 @@
       "title": "Tools & Tips for Creators and Small Biz",
       "items": [
         {
-          "headline": "Letting AI run your apps through Zapier stops being free on January 5",
-          "summary": "Zapier MCP is the connection that lets assistants like Claude take actions in your other apps, such as adding a row to a spreadsheet. Those actions are free until noon Eastern on January 5. After that, each successful one uses one task from your Zapier plan's allowance. Failed ones don't count.",
-          "why_it_matters": "If you've connected Claude or another assistant to Zapier, a chatty automation could start eating your monthly allowance, so find out now how many actions it takes.",
-          "link": "https://docs.zapier.com/mcp/overview/usage",
-          "source": "Zapier",
-          "tag": "Pricing",
+          "headline": "Flova's new Koda app adds visual effects to your video when you describe them",
+          "summary": "Koda is a new desktop video editor for Windows PCs and newer Macs with Apple's own chips. You pause on a frame, mark an area and type what you want, and its AI builds the effect or motion graphic. These details come from the company's own announcement, and we couldn't find a published price.",
+          "why_it_matters": "It could make fancy titles and effects possible without learning After Effects, but try it on a spare clip and check the cost before using it for client work.",
+          "link": "https://www.globenewswire.com/news-release/2026/12/28/3427583/0/en/flova-launches-koda-an-ai-video-editor-for-creating-professional-visual-effects-without-opening-after-effects.html",
+          "source": "Flova (press release)",
+          "tag": "Product Update",
           "opportunity": {
-            "video": 5,
+            "video": 6,
             "social": 4,
-            "community": 7,
-            "act_now": true,
-            "action_note": "If you use Zapier with Claude or another AI assistant, review your recent tool calls in Zapier's MCP history before noon Eastern on January 5 and trim any automation that would burn through your plan's tasks.",
-            "angle": "Your AI assistant is about to start spending your Zapier tasks. Check this before January 5"
+            "community": 5,
+            "act_now": false
           }
         }
       ]
@@ -84,23 +82,7 @@
     {
       "id": "content-social",
       "title": "Content & Social Media Pulse",
-      "items": [
-        {
-          "headline": "TikTok's January 14 'agree or delete' terms aren't for US accounts, but the AI part already is",
-          "summary": "New TikTok terms that let the company use posts to train its AI are getting attention ahead of January 14. Snopes reports they cover people outside the US, because US users have been under similar terms since January 2026. It found no setting to opt out.",
-          "why_it_matters": "Treat anything you post on TikTok as something its AI may learn from, and keep client work or unreleased material off the app.",
-          "link": "https://www.snopes.com/fact-check/tiktok-ai-training-user-content/",
-          "source": "Snopes",
-          "tag": "Policy",
-          "opportunity": {
-            "video": 5,
-            "social": 7,
-            "community": 6,
-            "act_now": false,
-            "angle": "Everyone's worried about TikTok's January 14 terms. If you're in the US, you already agreed"
-          }
-        }
-      ]
+      "items": []
     }
   ]
 }
