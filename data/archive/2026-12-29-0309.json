@@ -1,0 +1,88 @@
+{
+  "generated_at_iso": "2026-12-29T03:09:44-10:00",
+  "generated_label": "Tuesday, December 29 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "Update: Claude's phone apps had a device check too, and Anthropic says it's deleting the data",
+          "summary": "Anthropic now says the iPhone and Android apps carried a check similar to the one found in Claude Desktop, and that both are off. The desktop test ran December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts. Anthropic says it didn't read chats and is deleting what it collected, except where the law requires keeping it. It hasn't said how many phone users were included.",
+          "why_it_matters": "You don't need to do anything for the data to be deleted, but keep the Claude app updated, because the switched-off code only goes away in a future version.",
+          "link": "https://www.neowin.net/news/claude-android-and-ios-apps-were-collecting-data-too-anthropic-admits/",
+          "source": "Neowin",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 4,
+            "social": 7,
+            "community": 6,
+            "act_now": false,
+            "angle": "Claude's phone apps were checking devices too. Here's what Anthropic admitted and what it still hasn't said"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "From January 1, big companies' chatbots in California can't pretend to be human",
+          "summary": "A new California law, AB 1609, covers private companies with more than $500 million in yearly revenue. Their customer service chatbots can't pose as people, and customers must have a clear way to ask for a human during business hours. The company then has to make a good-faith effort to connect them within 15 minutes or offer an appointment.",
+          "why_it_matters": "Your small business is almost certainly under the size limit, but telling people when they're talking to a bot and giving them an easy way to reach you is a smart habit to copy.",
+          "link": "https://www.quarles.com/newsroom/publications/please-hold-for-no-longer-than-fifteen-minutes-new-customer-service-requirements-for-ai-chatbots",
+          "source": "Quarles Law Firm",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 3,
+            "social": 7,
+            "community": 6,
+            "act_now": false,
+            "angle": "Stuck arguing with a chatbot? In California, big companies soon have to let you ask for a human"
+          }
+        },
+        {
+          "headline": "Reported software security holes have more than tripled in a year",
+          "summary": "Research group Epoch AI counted nearly 19,000 newly reported software flaws so far this December, up from about 5,400 a year earlier. TechCrunch links the rise to AI, though the count itself doesn't show how many flaws AI found.",
+          "why_it_matters": "More known holes means more updates that matter, so turn on automatic updates for your computer, phone, browser and website plugins.",
+          "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "source": "TechCrunch",
+          "tag": "Research",
+          "opportunity": {
+            "video": 3,
+            "social": 4,
+            "community": 6,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": [
+        {
+          "headline": "Flova's new Koda app adds visual effects to your video when you describe them",
+          "summary": "Koda is a new desktop video editor for Windows PCs and newer Macs with Apple's own chips. You pause on a frame, mark an area and type what you want, and its AI builds the effect or motion graphic. These details come from the company's own announcement, and we couldn't find a published price.",
+          "why_it_matters": "It could make fancy titles and effects possible without learning After Effects, but try it on a spare clip and check the cost before using it for client work.",
+          "link": "https://www.globenewswire.com/news-release/2026/12/28/3427583/0/en/flova-launches-koda-an-ai-video-editor-for-creating-professional-visual-effects-without-opening-after-effects.html",
+          "source": "Flova (press release)",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 6,
+            "social": 4,
+            "community": 5,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": []
+    }
+  ]
+}

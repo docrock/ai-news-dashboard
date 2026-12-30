@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-29T03:09:44-10:00",
-  "generated_label": "Tuesday, December 29 · 3:09 AM HST",
+  "generated_at_iso": "2026-12-30T03:09:29-10:00",
+  "generated_label": "Wednesday, December 30 · 3:09 AM HST",
   "edition": "morning",
   "categories": [
     {
@@ -8,18 +8,31 @@
       "title": "Claude & Anthropic",
       "items": [
         {
-          "headline": "Update: Claude's phone apps had a device check too, and Anthropic says it's deleting the data",
-          "summary": "Anthropic now says the iPhone and Android apps carried a check similar to the one found in Claude Desktop, and that both are off. The desktop test ran December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts. Anthropic says it didn't read chats and is deleting what it collected, except where the law requires keeping it. It hasn't said how many phone users were included.",
-          "why_it_matters": "You don't need to do anything for the data to be deleted, but keep the Claude app updated, because the switched-off code only goes away in a future version.",
-          "link": "https://www.neowin.net/news/claude-android-and-ios-apps-were-collecting-data-too-anthropic-admits/",
-          "source": "Neowin",
+          "headline": "Update: the hidden device check is now gone from Claude Desktop, not just switched off",
+          "summary": "Outside developers report that version 20.3155.2 of Claude Desktop, dated December 28, no longer contains the device-checking code that caused this week's privacy backlash. The similar code in the iPhone and Android apps is switched off, with removal due in later updates.",
+          "why_it_matters": "If you use Claude on your computer, installing the latest version is how you get the copy without that code.",
+          "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+          "source": "BleepingComputer",
           "tag": "Policy",
           "opportunity": {
-            "video": 4,
-            "social": 7,
+            "video": 3,
+            "social": 5,
             "community": 6,
-            "act_now": false,
-            "angle": "Claude's phone apps were checking devices too. Here's what Anthropic admitted and what it still hasn't said"
+            "act_now": false
+          }
+        },
+        {
+          "headline": "New Claude Desktop update fixes lost drafts and messages, and warns you to check pasted units",
+          "summary": "The December 29 update stops unsent drafts from disappearing on some Windows PCs, and fixes most cases where editing or retrying a message made another one vanish. It also improves pasting from Word, Excel and PowerPoint, but Anthropic says some symbols can still change, such as 25 μg (micrograms) turning into 25 mg (milligrams).",
+          "why_it_matters": "If you paste recipes, product specs or health information into Claude, compare the numbers and units with your original before you rely on the answer.",
+          "link": "https://claude.com/docs/cowork/changelog",
+          "source": "Claude Docs",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 2,
+            "social": 4,
+            "community": 6,
+            "act_now": false
           }
         }
       ]
@@ -29,31 +42,31 @@
       "title": "Wider AI World",
       "items": [
         {
-          "headline": "From January 1, big companies' chatbots in California can't pretend to be human",
-          "summary": "A new California law, AB 1609, covers private companies with more than $500 million in yearly revenue. Their customer service chatbots can't pose as people, and customers must have a clear way to ask for a human during business hours. The company then has to make a good-faith effort to connect them within 15 minutes or offer an appointment.",
-          "why_it_matters": "Your small business is almost certainly under the size limit, but telling people when they're talking to a bot and giving them an easy way to reach you is a smart habit to copy.",
-          "link": "https://www.quarles.com/newsroom/publications/please-hold-for-no-longer-than-fifteen-minutes-new-customer-service-requirements-for-ai-chatbots",
-          "source": "Quarles Law Firm",
+          "headline": "Google says a hacker stole code from two of its Gemini AI models over Christmas",
+          "summary": "Google disclosed Tuesday that someone used a weakness involving an employee's login to enter a testing system on December 24 and 25. They copied code for Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it found no sign that customer or user data was accessed, and it hasn't said whether the models' inner workings, known as weights, were taken too.",
+          "why_it_matters": "Nothing reported so far suggests Gemini users need to act, but it's a good reminder to turn on two-step login for the accounts your business depends on.",
+          "link": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
+          "source": "CBS News",
           "tag": "Policy",
           "opportunity": {
-            "video": 3,
+            "video": 4,
             "social": 7,
-            "community": 6,
+            "community": 5,
             "act_now": false,
-            "angle": "Stuck arguing with a chatbot? In California, big companies soon have to let you ask for a human"
+            "angle": "A hacker got into Google through a login problem. Here's the two-minute fix for your own accounts"
           }
         },
         {
-          "headline": "Reported software security holes have more than tripled in a year",
-          "summary": "Research group Epoch AI counted nearly 19,000 newly reported software flaws so far this December, up from about 5,400 a year earlier. TechCrunch links the rise to AI, though the count itself doesn't show how many flaws AI found.",
-          "why_it_matters": "More known holes means more updates that matter, so turn on automatic updates for your computer, phone, browser and website plugins.",
-          "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-          "source": "TechCrunch",
-          "tag": "Research",
+          "headline": "Congress invites the heads of five big AI companies to a February 9 hearing",
+          "summary": "Rep. Frank Pallone, who is about to chair the House Energy and Commerce Committee, has invited Elon Musk, Sam Altman, Dario Amodei, Mark Zuckerberg and Sundar Pichai to testify together. He wants their input on national AI rules. Reports differ on whether all five have agreed to come.",
+          "why_it_matters": "Nothing changes for your business yet, but national rules could eventually affect the AI tools you use every day.",
+          "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+          "source": "CNBC",
+          "tag": "Policy",
           "opportunity": {
-            "video": 3,
-            "social": 4,
-            "community": 6,
+            "video": 2,
+            "social": 5,
+            "community": 3,
             "act_now": false
           }
         }
@@ -64,15 +77,31 @@
       "title": "Tools & Tips for Creators and Small Biz",
       "items": [
         {
-          "headline": "Flova's new Koda app adds visual effects to your video when you describe them",
-          "summary": "Koda is a new desktop video editor for Windows PCs and newer Macs with Apple's own chips. You pause on a frame, mark an area and type what you want, and its AI builds the effect or motion graphic. These details come from the company's own announcement, and we couldn't find a published price.",
-          "why_it_matters": "It could make fancy titles and effects possible without learning After Effects, but try it on a spare clip and check the cost before using it for client work.",
-          "link": "https://www.globenewswire.com/news-release/2026/12/28/3427583/0/en/flova-launches-koda-an-ai-video-editor-for-creating-professional-visual-effects-without-opening-after-effects.html",
-          "source": "Flova (press release)",
+          "headline": "Last days to try ChatGPT's Skydive computer control without paying for Pro",
+          "summary": "Skydive lets ChatGPT see your screen and do the clicking and typing while you talk or type instructions. It now works on Windows as well as Mac, and ChatGPT Plus members get up to one free hour a week until January 2 at 10 a.m. Pacific. The Plus trial isn't offered in the EU, UK or Switzerland, and it's rolling out gradually, so you may not see it yet.",
+          "why_it_matters": "It's a low-risk way to see if talking to your computer saves you time before considering a Pro plan, but close banking and private files first because it can see your whole screen.",
+          "link": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo",
+          "source": "OpenAI Help Center",
           "tag": "Product Update",
           "opportunity": {
-            "video": 6,
-            "social": 4,
+            "video": 8,
+            "social": 7,
+            "community": 8,
+            "act_now": true,
+            "action_note": "Open the latest ChatGPT desktop app and record your free Skydive hour before it ends January 2 at 10 a.m. Pacific.",
+            "angle": "I let ChatGPT drive my computer for an hour. Here's what it did well and where I grabbed the mouse back"
+          }
+        },
+        {
+          "headline": "Bandicut's new Windows video cutter lets you trim clips by deleting words",
+          "summary": "Bandicut 2027 turns speech into a transcript, and deleting a sentence there removes that part of the video. It also adds automatic captions and AI upscaling, which enlarges low-resolution footage. The free version adds a watermark and only saves the first three AI caption sentences per video.",
+          "why_it_matters": "If a full editor feels like too much for simple talking-head clips, this is an easier way to cut mistakes, and you can test it free before paying.",
+          "link": "https://www.einpresswire.com/article/965246906/bandicut-2027-adds-ai-powered-video-editing-and-auto-captions",
+          "source": "Bandicut (press release)",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 4,
+            "social": 3,
             "community": 5,
             "act_now": false
           }
@@ -82,7 +111,22 @@
     {
       "id": "content-social",
       "title": "Content & Social Media Pulse",
-      "items": []
+      "items": [
+        {
+          "headline": "X now lets free accounts publish long articles",
+          "summary": "X has opened its Articles feature, previously limited to Premium+ subscribers and verified organizations, to everyone. Articles can include photos and video. Free accounts can't earn money from them, and X hasn't said whether they'll get the same reach as paid ones.",
+          "why_it_matters": "If you already have an audience on X, you can repurpose a blog post or newsletter there at no cost, but keep the original on a site or email list you own.",
+          "link": "https://siliconangle.com/2026/12/27/once-a-premium-perk-xs-long-form-articles-are-now-free-for-anyone-to-publish/",
+          "source": "SiliconANGLE",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 3,
+            "social": 5,
+            "community": 5,
+            "act_now": false
+          }
+        }
+      ]
     }
   ]
 }
