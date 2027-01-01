@@ -1,0 +1,132 @@
+{
+  "generated_at_iso": "2026-12-31T03:09:36-10:00",
+  "generated_label": "Thursday, December 31 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "Two Claude subscribers sue Anthropic over the hidden device check",
+          "summary": "A proposed class action filed December 30 in federal court in California says Claude Desktop inspected customers' computers without proper notice or consent. These are unproven claims and no class has been approved. Anthropic has said the check was a fraud-prevention test that went further than it needed to, and that it is off and the data is being deleted.",
+          "why_it_matters": "There's nothing to sign up for or pay right now. If you use Claude on your computer, the useful step is still to keep the app updated, since the newest versions no longer include the check.",
+          "link": "https://officechai.com/ai/anthropic-hit-with-class-action-lawsuit-over-umber-finch-device-checks-in-claude-desktop/",
+          "source": "OfficeChai",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 3,
+            "social": 5,
+            "community": 4,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "Last days: Claude's double holiday usage ends Sunday, January 3",
+          "summary": "On paid Claude plans (Pro, Max, Ultra, Team and seat-based Enterprise), your work counts only half as much against your limits until January 3 at 4 PM Pacific. It applies automatically. The separate one-time limit reset has already expired.",
+          "why_it_matters": "A long weekend is a good time to finish the big project you've been rationing, such as organizing files or planning January's content, before normal limits return.",
+          "link": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+          "source": "Claude Help Center",
+          "tag": "Pricing",
+          "opportunity": {
+            "video": 3,
+            "social": 5,
+            "community": 7,
+            "act_now": true,
+            "action_note": "Run your biggest planned Claude project before Sunday, January 3 at 4 PM Pacific, while paid-plan usage still counts at half rate.",
+            "angle": "Your Claude plan goes twice as far until Sunday. Here's the one project I'd hand it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "Colorado's new AI decision law starts tomorrow, January 1",
+          "summary": "If a business uses AI to help make a big decision about someone, such as hiring, lending, housing or insurance, and the answer is no, Colorado now requires a plain-English explanation within 30 days. People can also ask to fix wrong information and request a human review. Only the state attorney general can enforce it, generally after giving a business 60 days to fix the problem.",
+          "why_it_matters": "Using AI to write posts or edit video isn't the target. If you use AI to screen job applicants or approve customers in Colorado, ask your software provider how it handles these notices.",
+          "link": "https://leg.colorado.gov/bills/sb26-189",
+          "source": "Colorado General Assembly",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 2,
+            "social": 4,
+            "community": 5,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "PlayStation's privacy policy lets Sony train AI on player data, with no clear way to opt out",
+          "summary": "Sony emailed players around Christmas about a policy that took effect September 29 and lists AI training among the uses of personal information. It doesn't say which data is used, and none of its listed privacy choices is described as stopping AI training.",
+          "why_it_matters": "If there's a PlayStation in your house, it's worth reviewing the console's privacy settings. It's also a good reminder to read those dull 'policy update' emails from the services your business depends on.",
+          "link": "https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out",
+          "source": "The Next Web",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 2,
+            "social": 6,
+            "community": 4,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": [
+        {
+          "headline": "Videoo, an AI video editor for Mac and Windows, starts opening to the public today",
+          "summary": "Videoo has an AI assistant that can find shots, trim clips, balance sound and sync captions, alongside a normal timeline you can edit by hand. The company says hand editing is free, while the AI features use credits. It's opening in stages, so you may have to wait for access.",
+          "why_it_matters": "It could be a low-cost way to try AI-assisted rough cuts, but these are the company's own claims with no independent tests yet. Try it on a throwaway project before trusting it with client work.",
+          "link": "https://finance.yahoo.com/technology/ai/articles/videoo-agentic-ai-video-editor-031000016.html",
+          "source": "Yahoo Finance (company press release)",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 6,
+            "social": 4,
+            "community": 5,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "Reminder: apps built with Anything go offline Monday, January 4",
+          "summary": "Anything, the service that built apps from plain-English descriptions, stops hosting them on January 4 as part of its shutdown. You can still export your project after that, until early March, but the live app will stop working.",
+          "why_it_matters": "If a booking page, form or small tool for your business runs on Anything, export it and move it this weekend so customers don't hit a dead link on Monday.",
+          "link": "https://www.techrepublic.com/article/news-anything-ai-app-builder-shutdown/",
+          "source": "TechRepublic",
+          "tag": "Shutdown",
+          "opportunity": {
+            "video": 3,
+            "social": 4,
+            "community": 5,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": [
+        {
+          "headline": "YouTube is testing 'Levels,' a five-minute team challenge for live streams",
+          "summary": "The streamer starts a level, and viewers have five minutes to fill a shared progress bar by chatting, sending Super Chats or gifting memberships. Reaching certain levels unlocks permanent channel emojis for the people who took part. It began this month with a small group of creators, and YouTube plans to expand it to eligible channels.",
+          "why_it_matters": "It gives small live audiences a reason to chat, and free chat messages count, not just paid ones. You need to be in the YouTube Partner Program, with Super Chat or gifts and the Top Fans leaderboard turned on.",
+          "link": "https://support.google.com/youtube/answer/18857413?hl=en",
+          "source": "YouTube Help",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 7,
+            "social": 6,
+            "community": 6,
+            "act_now": false,
+            "angle": "YouTube wants to turn your live chat into a team game. Here's how Levels works and what to switch on first."
+          }
+        }
+      ]
+    }
+  ]
+}

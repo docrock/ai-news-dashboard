@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-31T03:09:36-10:00",
-  "generated_label": "Thursday, December 31 · 3:09 AM HST",
+  "generated_at_iso": "2027-01-01T03:09:31-10:00",
+  "generated_label": "Friday, January 1 · 3:09 AM HST",
   "edition": "morning",
   "categories": [
     {
@@ -8,33 +8,19 @@
       "title": "Claude & Anthropic",
       "items": [
         {
-          "headline": "Two Claude subscribers sue Anthropic over the hidden device check",
-          "summary": "A proposed class action filed December 30 in federal court in California says Claude Desktop inspected customers' computers without proper notice or consent. These are unproven claims and no class has been approved. Anthropic has said the check was a fraud-prevention test that went further than it needed to, and that it is off and the data is being deleted.",
-          "why_it_matters": "There's nothing to sign up for or pay right now. If you use Claude on your computer, the useful step is still to keep the app updated, since the newest versions no longer include the check.",
-          "link": "https://officechai.com/ai/anthropic-hit-with-class-action-lawsuit-over-umber-finch-device-checks-in-claude-desktop/",
-          "source": "OfficeChai",
+          "headline": "Anthropic says it sent Claude chat titles to an outside fraud-checking company by mistake",
+          "summary": "Since June 2024, the titles of chats, projects and artifacts (documents and mini apps Claude makes) went to Sift, a company Anthropic uses to spot fake accounts. Full conversations weren't shared, but a title can quote what you typed, and some phone users' location was sent too. Anthropic says Sift didn't train AI on the titles and is working with it to delete the data.",
+          "why_it_matters": "Chat titles can give away a client's name or a private topic. This is separate from the device check in the news earlier this week, and the fix needs a quick step from you: update the phone app and restart the desktop one.",
+          "link": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "source": "Claude Help Center",
           "tag": "Policy",
           "opportunity": {
-            "video": 3,
-            "social": 5,
-            "community": 4,
-            "act_now": false
-          }
-        },
-        {
-          "headline": "Last days: Claude's double holiday usage ends Sunday, January 3",
-          "summary": "On paid Claude plans (Pro, Max, Ultra, Team and seat-based Enterprise), your work counts only half as much against your limits until January 3 at 4 PM Pacific. It applies automatically. The separate one-time limit reset has already expired.",
-          "why_it_matters": "A long weekend is a good time to finish the big project you've been rationing, such as organizing files or planning January's content, before normal limits return.",
-          "link": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
-          "source": "Claude Help Center",
-          "tag": "Pricing",
-          "opportunity": {
-            "video": 3,
-            "social": 5,
+            "video": 5,
+            "social": 6,
             "community": 7,
             "act_now": true,
-            "action_note": "Run your biggest planned Claude project before Sunday, January 3 at 4 PM Pacific, while paid-plan usage still counts at half rate.",
-            "angle": "Your Claude plan goes twice as far until Sunday. Here's the one project I'd hand it."
+            "action_note": "Update Claude on your phone to version 1.260709 or later, refresh any open Claude browser tabs and restart Claude Desktop today, so you're running the fixed versions.",
+            "angle": "Your Claude chat titles went somewhere they shouldn't have. Here's the two-minute fix."
           }
         }
       ]
@@ -44,30 +30,45 @@
       "title": "Wider AI World",
       "items": [
         {
-          "headline": "Colorado's new AI decision law starts tomorrow, January 1",
-          "summary": "If a business uses AI to help make a big decision about someone, such as hiring, lending, housing or insurance, and the answer is no, Colorado now requires a plain-English explanation within 30 days. People can also ask to fix wrong information and request a human review. Only the state attorney general can enforce it, generally after giving a business 60 days to fix the problem.",
-          "why_it_matters": "Using AI to write posts or edit video isn't the target. If you use AI to screen job applicants or approve customers in Colorado, ask your software provider how it handles these notices.",
-          "link": "https://leg.colorado.gov/bills/sb26-189",
-          "source": "Colorado General Assembly",
+          "headline": "Starting today, California ads starring a realistic AI person or voice must say so",
+          "summary": "A new law, SB 1050, covers ads where a realistic AI-generated person or voice plays a prominent part, such as showing the product or reading the sales pitch. The ad needs a clear notice along the lines of 'this performance features a synthetic performer.' It applies to made-up people, not someone viewers would recognize as a real person, and there are exceptions, including AI used only for translation.",
+          "why_it_matters": "If you make ads or sponsored posts with a stock AI avatar or AI narrator, and Californians may see them, add the disclosure. If a big campaign depends on it, check the details with a lawyer.",
+          "link": "https://www.coblentzlaw.com/news/california-adds-a-synthetic-performer-disclosure-rule-what-sb-1050-means-for-influencer-marketing/",
+          "source": "Coblentz Law",
           "tag": "Policy",
           "opportunity": {
+            "video": 7,
+            "social": 7,
+            "community": 7,
+            "act_now": false,
+            "angle": "Using an AI avatar or AI voice in your ads? California has a new rule as of today, and it's one line of text."
+          }
+        },
+        {
+          "headline": "About 200 Italian banks' websites and apps are offline until Monday after a Christmas cyberattack",
+          "summary": "CSE, a company that runs technology for more than 200 Italian banks, switched off online and app banking from December 31 until the morning of January 4 as a precaution. It says the Christmas Eve attack used AI, was blocked, and that no customer data or money was taken. Cards are expected to keep working.",
+          "why_it_matters": "One supplier's trouble can lock you out of your money for days. Keep a second way to pay and get paid, especially around payroll or a launch.",
+          "link": "https://www.yahoo.com/news/world/articles/italian-banks-face-four-day-171125960.html",
+          "source": "Yahoo News",
+          "tag": "Security",
+          "opportunity": {
             "video": 2,
-            "social": 4,
-            "community": 5,
+            "social": 5,
+            "community": 4,
             "act_now": false
           }
         },
         {
-          "headline": "PlayStation's privacy policy lets Sony train AI on player data, with no clear way to opt out",
-          "summary": "Sony emailed players around Christmas about a policy that took effect September 29 and lists AI training among the uses of personal information. It doesn't say which data is used, and none of its listed privacy choices is described as stopping AI training.",
-          "why_it_matters": "If there's a PlayStation in your house, it's worth reviewing the console's privacy settings. It's also a good reminder to read those dull 'policy update' emails from the services your business depends on.",
-          "link": "https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out",
-          "source": "The Next Web",
+          "headline": "New York's AI safety law takes effect, giving the biggest AI companies 72 hours to report serious incidents",
+          "summary": "The RAISE Act requires the largest AI developers to publish safety plans and tell the state about critical safety incidents within three days. CNBC reports that Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX have registered. Repeat violations can cost up to $3 million.",
+          "why_it_matters": "There's nothing for you to file. The rules fall on the companies that build tools like ChatGPT and Claude, not on the people and small businesses that use them.",
+          "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "source": "CNBC",
           "tag": "Policy",
           "opportunity": {
             "video": 2,
-            "social": 6,
-            "community": 4,
+            "social": 4,
+            "community": 3,
             "act_now": false
           }
         }
@@ -76,54 +77,25 @@
     {
       "id": "creator-tools",
       "title": "Tools & Tips for Creators and Small Biz",
-      "items": [
-        {
-          "headline": "Videoo, an AI video editor for Mac and Windows, starts opening to the public today",
-          "summary": "Videoo has an AI assistant that can find shots, trim clips, balance sound and sync captions, alongside a normal timeline you can edit by hand. The company says hand editing is free, while the AI features use credits. It's opening in stages, so you may have to wait for access.",
-          "why_it_matters": "It could be a low-cost way to try AI-assisted rough cuts, but these are the company's own claims with no independent tests yet. Try it on a throwaway project before trusting it with client work.",
-          "link": "https://finance.yahoo.com/technology/ai/articles/videoo-agentic-ai-video-editor-031000016.html",
-          "source": "Yahoo Finance (company press release)",
-          "tag": "Product Update",
-          "opportunity": {
-            "video": 6,
-            "social": 4,
-            "community": 5,
-            "act_now": false
-          }
-        },
-        {
-          "headline": "Reminder: apps built with Anything go offline Monday, January 4",
-          "summary": "Anything, the service that built apps from plain-English descriptions, stops hosting them on January 4 as part of its shutdown. You can still export your project after that, until early March, but the live app will stop working.",
-          "why_it_matters": "If a booking page, form or small tool for your business runs on Anything, export it and move it this weekend so customers don't hit a dead link on Monday.",
-          "link": "https://www.techrepublic.com/article/news-anything-ai-app-builder-shutdown/",
-          "source": "TechRepublic",
-          "tag": "Shutdown",
-          "opportunity": {
-            "video": 3,
-            "social": 4,
-            "community": 5,
-            "act_now": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "id": "content-social",
       "title": "Content & Social Media Pulse",
       "items": [
         {
-          "headline": "YouTube is testing 'Levels,' a five-minute team challenge for live streams",
-          "summary": "The streamer starts a level, and viewers have five minutes to fill a shared progress bar by chatting, sending Super Chats or gifting memberships. Reaching certain levels unlocks permanent channel emojis for the people who took part. It began this month with a small group of creators, and YouTube plans to expand it to eligible channels.",
-          "why_it_matters": "It gives small live audiences a reason to chat, and free chat messages count, not just paid ones. You need to be in the YouTube Partner Program, with Super Chat or gifts and the Top Fans leaderboard turned on.",
-          "link": "https://support.google.com/youtube/answer/18857413?hl=en",
+          "headline": "One month to go: on February 1, YouTube gets harder to join for ad money, and Shorts pay gets a new minimum",
+          "summary": "New applicants for ad revenue will need 8,000 qualified watch hours in a year, or 20 million qualified Shorts views in 90 days, double today's bar. Channels already in the program stay in, but they'll only earn from the shared Shorts ad pool in months when they have 10 million qualified Shorts views over the previous 90 days. Long-form video earnings aren't affected by that Shorts rule.",
+          "why_it_matters": "If you already earn from YouTube but your Shorts are small, expect that slice of income to stop and plan around long videos, memberships and live streams. If you're close to 4,000 hours and haven't joined, January is the month to push.",
+          "link": "https://support.google.com/youtube/answer/12843009?hl=en",
           "source": "YouTube Help",
           "tag": "Platform Change",
           "opportunity": {
-            "video": 7,
-            "social": 6,
-            "community": 6,
+            "video": 8,
+            "social": 7,
+            "community": 8,
             "act_now": false,
-            "angle": "YouTube wants to turn your live chat into a team game. Here's how Levels works and what to switch on first."
+            "angle": "Your Shorts money could stop on February 1, even if you're already monetized. Here's how to check where you stand."
           }
         }
       ]
