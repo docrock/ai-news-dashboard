@@ -1,0 +1,104 @@
+{
+  "generated_at_iso": "2027-01-01T03:09:31-10:00",
+  "generated_label": "Friday, January 1 · 3:09 AM HST",
+  "edition": "morning",
+  "categories": [
+    {
+      "id": "claude-anthropic",
+      "title": "Claude & Anthropic",
+      "items": [
+        {
+          "headline": "Anthropic says it sent Claude chat titles to an outside fraud-checking company by mistake",
+          "summary": "Since June 2024, the titles of chats, projects and artifacts (documents and mini apps Claude makes) went to Sift, a company Anthropic uses to spot fake accounts. Full conversations weren't shared, but a title can quote what you typed, and some phone users' location was sent too. Anthropic says Sift didn't train AI on the titles and is working with it to delete the data.",
+          "why_it_matters": "Chat titles can give away a client's name or a private topic. This is separate from the device check in the news earlier this week, and the fix needs a quick step from you: update the phone app and restart the desktop one.",
+          "link": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "source": "Claude Help Center",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 5,
+            "social": 6,
+            "community": 7,
+            "act_now": true,
+            "action_note": "Update Claude on your phone to version 1.260709 or later, refresh any open Claude browser tabs and restart Claude Desktop today, so you're running the fixed versions.",
+            "angle": "Your Claude chat titles went somewhere they shouldn't have. Here's the two-minute fix."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-industry",
+      "title": "Wider AI World",
+      "items": [
+        {
+          "headline": "Starting today, California ads starring a realistic AI person or voice must say so",
+          "summary": "A new law, SB 1050, covers ads where a realistic AI-generated person or voice plays a prominent part, such as showing the product or reading the sales pitch. The ad needs a clear notice along the lines of 'this performance features a synthetic performer.' It applies to made-up people, not someone viewers would recognize as a real person, and there are exceptions, including AI used only for translation.",
+          "why_it_matters": "If you make ads or sponsored posts with a stock AI avatar or AI narrator, and Californians may see them, add the disclosure. If a big campaign depends on it, check the details with a lawyer.",
+          "link": "https://www.coblentzlaw.com/news/california-adds-a-synthetic-performer-disclosure-rule-what-sb-1050-means-for-influencer-marketing/",
+          "source": "Coblentz Law",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 7,
+            "social": 7,
+            "community": 7,
+            "act_now": false,
+            "angle": "Using an AI avatar or AI voice in your ads? California has a new rule as of today, and it's one line of text."
+          }
+        },
+        {
+          "headline": "About 200 Italian banks' websites and apps are offline until Monday after a Christmas cyberattack",
+          "summary": "CSE, a company that runs technology for more than 200 Italian banks, switched off online and app banking from December 31 until the morning of January 4 as a precaution. It says the Christmas Eve attack used AI, was blocked, and that no customer data or money was taken. Cards are expected to keep working.",
+          "why_it_matters": "One supplier's trouble can lock you out of your money for days. Keep a second way to pay and get paid, especially around payroll or a launch.",
+          "link": "https://www.yahoo.com/news/world/articles/italian-banks-face-four-day-171125960.html",
+          "source": "Yahoo News",
+          "tag": "Security",
+          "opportunity": {
+            "video": 2,
+            "social": 5,
+            "community": 4,
+            "act_now": false
+          }
+        },
+        {
+          "headline": "New York's AI safety law takes effect, giving the biggest AI companies 72 hours to report serious incidents",
+          "summary": "The RAISE Act requires the largest AI developers to publish safety plans and tell the state about critical safety incidents within three days. CNBC reports that Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX have registered. Repeat violations can cost up to $3 million.",
+          "why_it_matters": "There's nothing for you to file. The rules fall on the companies that build tools like ChatGPT and Claude, not on the people and small businesses that use them.",
+          "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "source": "CNBC",
+          "tag": "Policy",
+          "opportunity": {
+            "video": 2,
+            "social": 4,
+            "community": 3,
+            "act_now": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "creator-tools",
+      "title": "Tools & Tips for Creators and Small Biz",
+      "items": []
+    },
+    {
+      "id": "content-social",
+      "title": "Content & Social Media Pulse",
+      "items": [
+        {
+          "headline": "One month to go: on February 1, YouTube gets harder to join for ad money, and Shorts pay gets a new minimum",
+          "summary": "New applicants for ad revenue will need 8,000 qualified watch hours in a year, or 20 million qualified Shorts views in 90 days, double today's bar. Channels already in the program stay in, but they'll only earn from the shared Shorts ad pool in months when they have 10 million qualified Shorts views over the previous 90 days. Long-form video earnings aren't affected by that Shorts rule.",
+          "why_it_matters": "If you already earn from YouTube but your Shorts are small, expect that slice of income to stop and plan around long videos, memberships and live streams. If you're close to 4,000 hours and haven't joined, January is the month to push.",
+          "link": "https://support.google.com/youtube/answer/12843009?hl=en",
+          "source": "YouTube Help",
+          "tag": "Platform Change",
+          "opportunity": {
+            "video": 8,
+            "social": 7,
+            "community": 8,
+            "act_now": false,
+            "angle": "Your Shorts money could stop on February 1, even if you're already monetized. Here's how to check where you stand."
+          }
+        }
+      ]
+    }
+  ]
+}

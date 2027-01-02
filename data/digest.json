@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2027-01-01T03:09:31-10:00",
-  "generated_label": "Friday, January 1 · 3:09 AM HST",
+  "generated_at_iso": "2027-01-02T03:09:57-10:00",
+  "generated_label": "Saturday, January 2 · 3:09 AM HST",
   "edition": "morning",
   "categories": [
     {
@@ -8,19 +8,17 @@
       "title": "Claude & Anthropic",
       "items": [
         {
-          "headline": "Anthropic says it sent Claude chat titles to an outside fraud-checking company by mistake",
-          "summary": "Since June 2024, the titles of chats, projects and artifacts (documents and mini apps Claude makes) went to Sift, a company Anthropic uses to spot fake accounts. Full conversations weren't shared, but a title can quote what you typed, and some phone users' location was sent too. Anthropic says Sift didn't train AI on the titles and is working with it to delete the data.",
-          "why_it_matters": "Chat titles can give away a client's name or a private topic. This is separate from the device check in the news earlier this week, and the fix needs a quick step from you: update the phone app and restart the desktop one.",
-          "link": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "Claude Help Center",
+          "headline": "Update: Anthropic apologizes for its Claude privacy slips and promises to audit every outside vendor",
+          "summary": "Anthropic's technology chief, Rahul Patil, apologized on January 1 for the hidden device check and for sending chat titles to an outside fraud-checking company. Anthropic says it will publish privacy principles over the coming days and weeks, audit all its vendor relationships and its own data collection, and report what it finds.",
+          "why_it_matters": "These are promises so far, not finished work. Until the principles are out, keep client names and private details out of your chat and project titles.",
+          "link": "https://www.business-standard.com/technology/artificial-intelligence/claude-privacy-lapses-anthropic-promises-data-safeguards-vendor-audits-127010100252_1.html",
+          "source": "Business Standard",
           "tag": "Policy",
           "opportunity": {
-            "video": 5,
-            "social": 6,
-            "community": 7,
-            "act_now": true,
-            "action_note": "Update Claude on your phone to version 1.260709 or later, refresh any open Claude browser tabs and restart Claude Desktop today, so you're running the fixed versions.",
-            "angle": "Your Claude chat titles went somewhere they shouldn't have. Here's the two-minute fix."
+            "video": 4,
+            "social": 5,
+            "community": 5,
+            "act_now": false
           }
         }
       ]
@@ -30,45 +28,16 @@
       "title": "Wider AI World",
       "items": [
         {
-          "headline": "Starting today, California ads starring a realistic AI person or voice must say so",
-          "summary": "A new law, SB 1050, covers ads where a realistic AI-generated person or voice plays a prominent part, such as showing the product or reading the sales pitch. The ad needs a clear notice along the lines of 'this performance features a synthetic performer.' It applies to made-up people, not someone viewers would recognize as a real person, and there are exceptions, including AI used only for translation.",
-          "why_it_matters": "If you make ads or sponsored posts with a stock AI avatar or AI narrator, and Californians may see them, add the disclosure. If a big campaign depends on it, check the details with a lawyer.",
-          "link": "https://www.coblentzlaw.com/news/california-adds-a-synthetic-performer-disclosure-rule-what-sb-1050-means-for-influencer-marketing/",
-          "source": "Coblentz Law",
-          "tag": "Policy",
-          "opportunity": {
-            "video": 7,
-            "social": 7,
-            "community": 7,
-            "act_now": false,
-            "angle": "Using an AI avatar or AI voice in your ads? California has a new rule as of today, and it's one line of text."
-          }
-        },
-        {
-          "headline": "About 200 Italian banks' websites and apps are offline until Monday after a Christmas cyberattack",
-          "summary": "CSE, a company that runs technology for more than 200 Italian banks, switched off online and app banking from December 31 until the morning of January 4 as a precaution. It says the Christmas Eve attack used AI, was blocked, and that no customer data or money was taken. Cards are expected to keep working.",
-          "why_it_matters": "One supplier's trouble can lock you out of your money for days. Keep a second way to pay and get paid, especially around payroll or a launch.",
-          "link": "https://www.yahoo.com/news/world/articles/italian-banks-face-four-day-171125960.html",
-          "source": "Yahoo News",
+          "headline": "OpenAI's desktop app uploaded people's unfinished code for months, even with data sharing turned off",
+          "summary": "A bug dating to June made Codex, the coding tool inside OpenAI's desktop app, send copies of code changes and new project files to OpenAI even when users had opted out of analytics. In one researcher's test, passwords and access keys went along too. OpenAI has switched the feature off, says it respected people's AI training settings, and is deleting the data.",
+          "why_it_matters": "If you only chat with ChatGPT, this isn't about you. If you used Codex on your computer to build a website or app since June, replace any passwords or API keys (the codes that let apps connect to each other) that were saved in those project files.",
+          "link": "https://thenewstack.io/openai-codex-analytics-bug/",
+          "source": "The New Stack",
           "tag": "Security",
           "opportunity": {
-            "video": 2,
-            "social": 5,
-            "community": 4,
-            "act_now": false
-          }
-        },
-        {
-          "headline": "New York's AI safety law takes effect, giving the biggest AI companies 72 hours to report serious incidents",
-          "summary": "The RAISE Act requires the largest AI developers to publish safety plans and tell the state about critical safety incidents within three days. CNBC reports that Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX have registered. Repeat violations can cost up to $3 million.",
-          "why_it_matters": "There's nothing for you to file. The rules fall on the companies that build tools like ChatGPT and Claude, not on the people and small businesses that use them.",
-          "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-          "source": "CNBC",
-          "tag": "Policy",
-          "opportunity": {
-            "video": 2,
-            "social": 4,
-            "community": 3,
+            "video": 4,
+            "social": 6,
+            "community": 6,
             "act_now": false
           }
         }
@@ -77,25 +46,57 @@
     {
       "id": "creator-tools",
       "title": "Tools & Tips for Creators and Small Biz",
-      "items": []
+      "items": [
+        {
+          "headline": "Plaud says an intruder got into some customers' recordings, transcripts and AI summaries",
+          "summary": "Plaud, which makes small AI recorders for meetings and calls, spotted the break-in on December 15 and confirmed on December 31 that some customers' files were accessed. It says the access is shut off and there's no sign of misuse so far, but it hasn't said how many people are affected. Affected customers are being told by email.",
+          "why_it_matters": "If you record client calls or interviews with Plaud, check your inbox and spam folder, and go to security.plaud.ai/notice yourself rather than clicking a link in an email. With any AI note taker, delete sensitive recordings you no longer need.",
+          "link": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/",
+          "source": "9to5Mac",
+          "tag": "Security",
+          "opportunity": {
+            "video": 6,
+            "social": 7,
+            "community": 8,
+            "act_now": false,
+            "angle": "Your AI note taker is holding your clients' private conversations. Here's what to check after the Plaud breach."
+          }
+        },
+        {
+          "headline": "Two January deadlines for ChatGPT on your computer: Intel Macs on the 15th, the old app on the 30th",
+          "summary": "OpenAI stops officially supporting its ChatGPT desktop app on older Macs with Intel chips on January 15. Installed copies won't be switched off, but fixes are no longer guaranteed. Separately, the old desktop app, now labeled ChatGPT Classic, is due to retire on Mac and Windows on January 30.",
+          "why_it_matters": "If the app on your computer says 'Classic,' move to the new one before the 30th. On an Intel Mac, you can still use ChatGPT in your web browser for regular chats, so you don't need to buy a new computer just for this.",
+          "link": "https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app",
+          "source": "OpenAI Help Center",
+          "tag": "Product Update",
+          "opportunity": {
+            "video": 5,
+            "social": 4,
+            "community": 7,
+            "act_now": true,
+            "action_note": "Check which ChatGPT app is on each of your computers this week, and install the new one anywhere you still see ChatGPT Classic before it retires on January 30.",
+            "angle": "Still using the old ChatGPT app? Here's how to tell, and what to do before January 30."
+          }
+        }
+      ]
     },
     {
       "id": "content-social",
       "title": "Content & Social Media Pulse",
       "items": [
         {
-          "headline": "One month to go: on February 1, YouTube gets harder to join for ad money, and Shorts pay gets a new minimum",
-          "summary": "New applicants for ad revenue will need 8,000 qualified watch hours in a year, or 20 million qualified Shorts views in 90 days, double today's bar. Channels already in the program stay in, but they'll only earn from the shared Shorts ad pool in months when they have 10 million qualified Shorts views over the previous 90 days. Long-form video earnings aren't affected by that Shorts rule.",
-          "why_it_matters": "If you already earn from YouTube but your Shorts are small, expect that slice of income to stop and plan around long videos, memberships and live streams. If you're close to 4,000 hours and haven't joined, January is the month to push.",
-          "link": "https://support.google.com/youtube/answer/12843009?hl=en",
-          "source": "YouTube Help",
-          "tag": "Platform Change",
+          "headline": "Now in effect: grown children of California family vloggers can demand their old videos come down",
+          "summary": "A California law, SB 1247, took effect January 1. Adults who appeared as kids in a family member's paid content can ask for it to be deleted, or for themselves to be edited out. It applies when the child was in at least 30% of what that person shared, and the family member has 10 business days to act or can be sued for $3,000 a day.",
+          "why_it_matters": "An occasional family cameo is unlikely to reach the 30% mark. If kids or grandkids are a regular part of a channel that earns money, keep your original project files so you can edit someone out later, and ask a lawyer how the law applies to you.",
+          "link": "https://www.nixonpeabody.com/insights/alerts/2026/10/27/california-law-gives-child-influencers-a-new-right-to-remove-paid-content",
+          "source": "Nixon Peabody",
+          "tag": "Policy",
           "opportunity": {
-            "video": 8,
+            "video": 4,
             "social": 7,
-            "community": 8,
+            "community": 5,
             "act_now": false,
-            "angle": "Your Shorts money could stop on February 1, even if you're already monetized. Here's how to check where you stand."
+            "angle": "If your kids are in your videos, they may be able to make you take them down one day. Would you be ready?"
           }
         }
       ]
